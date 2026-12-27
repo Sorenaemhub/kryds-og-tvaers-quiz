@@ -92,6 +92,8 @@ test(
         await click(h, "Genoptag");
         await button(x, "Vi har et svar").waitFor();
         await x.reload();
+        await wait(x, "Pause · Hold X");
+        await wait(h, "<b>Anna</b> · leder");
         await click(h, "Genoptag");
         await wait(s, "Hold X har turen");
         assert.equal(await s.getByText(/Oslo|Stockholm/).count(), 0);
