@@ -105,3 +105,35 @@ test("T06 T14 D5 genstart fra SQLite og genspilning med samme version", async (t
     await checkFinal(p);
   }
 });
+
+test("Kun testmiljøet kan lukke spillet én gang pr. valgt udgivelse", async (t) => {
+  const dir = mkdtempSync(join(tmpdir(), "quiz-close-"));
+  let instance;
+  t.after(async () => {
+    await instance?.mf.dispose();
+    rmSync(dir, { recursive: true, force: true });
+  });
+  async function launch(mode, run) {
+    await instance?.mf.dispose();
+    instance = await local(8820, false, dir, {
+      MODE: mode,
+      CLOSE_TEST_RUN: run,
+    });
+    return (await (await fetch(instance.url + "/health")).json()).active;
+  }
+  async function create() {
+    const res = await fetch(instance.url + "/games", {
+      method: "POST",
+      headers: { origin: instance.url },
+      body: "{}",
+    });
+    assert.ok((await res.json()).gameId);
+  }
+  assert.equal(await launch("test", ""), false);
+  await create();
+  assert.equal(await launch("production", "42"), true);
+  assert.equal(await launch("test", ""), true);
+  assert.equal(await launch("test", "42"), false);
+  await create();
+  assert.equal(await launch("test", "42"), true);
+});

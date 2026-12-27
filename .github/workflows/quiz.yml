@@ -8,6 +8,10 @@ on:
         type: choice
         required: true
         options: [test, production]
+      close_test_game:
+        description: Luk det gemte spil ved testudgivelse
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -42,6 +46,7 @@ jobs:
       - run: npm ci
       - run: npm run deploy:worker -- "${{ inputs.target }}"
         env:
+          CLOSE_TEST_GAME: ${{ inputs.close_test_game }}
           QUIZ_CONFIG: ${{ vars.QUIZ_CONFIG }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

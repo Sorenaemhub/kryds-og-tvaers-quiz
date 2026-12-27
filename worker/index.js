@@ -74,6 +74,20 @@ export class GameRoom {
         : [],
     );
     this.limits = new Map();
+    // En genstart eller tilbageførsel må aldrig lukke det næste spil.
+    if (env.MODE === "test" && /^\d+$/.test(env.CLOSE_TEST_RUN)) {
+      this.sql.exec(
+        "CREATE TABLE IF NOT EXISTS closed_runs(run_id TEXT PRIMARY KEY)",
+      );
+      if (
+        !this.sql
+          .exec("SELECT 1 FROM closed_runs WHERE run_id=?", env.CLOSE_TEST_RUN)
+          .toArray().length
+      ) {
+        if (this.g) this.clear();
+        this.sql.exec("INSERT INTO closed_runs VALUES (?)", env.CLOSE_TEST_RUN);
+      }
+    }
     this.refresh(clock());
     this.schedule();
   }
@@ -231,7 +245,9 @@ export class GameRoom {
           version: "1.0.3",
           bank: bank.version,
           mode: this.env.MODE,
-          active: !!this.g,
+          active:
+            !!this.g &&
+            (this.env.MODE !== "test" || this.g.phase !== "FINISHED"),
           ...(this.env.MODE === "local"
             ? { bytes: this.sql.databaseSize }
             : {}),

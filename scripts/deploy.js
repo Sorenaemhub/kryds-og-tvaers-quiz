@@ -39,6 +39,12 @@ const health = async () => {
   assert.ok(r.ok);
   return r.json();
 };
+const closeTest = env.CLOSE_TEST_GAME === "true";
+if (closeTest) {
+  assert.equal(mode, "test");
+  assert.equal(name, "kryds-quiz-test");
+  assert.match(env.GITHUB_RUN_ID, /^\d+$/);
+}
 if (c.firstDeploy === true) {
   const list = await fetch(
     "https://api.cloudflare.com/client/v4/accounts/" +
@@ -55,7 +61,8 @@ if (c.firstDeploy === true) {
   );
 } else {
   const old = await health();
-  assert.equal(old.active, false, "Afvent udløb af det eksisterende spil");
+  if (!closeTest)
+    assert.equal(old.active, false, "Afvent udløb af det eksisterende spil");
   assert.equal(old.mode, mode);
 }
 writeFileSync(
@@ -76,6 +83,7 @@ execFileSync(
     "ORIGIN:" + origin,
     "--var",
     "MODE:" + mode,
+    ...(closeTest ? ["--var", "CLOSE_TEST_RUN:" + env.GITHUB_RUN_ID] : []),
   ],
   { stdio: "inherit" },
 );
