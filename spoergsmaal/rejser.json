@@ -1,0 +1,609 @@
+{
+  "kategori": "Rejser",
+  "let": [
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Belémtårnet?",
+      "svar": "Portugal"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Kheopspyramiden?",
+      "svar": "Egypten"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Atomium?",
+      "svar": "Belgien"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Gateway Arch?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "I hvilket land eller område finder du Sensō-ji?",
+      "svar": "Japan"
+    },
+    {
+      "sporgsmaal": "I hvilket land eller område finder du operaen ved Bennelong Point?",
+      "svar": "Australien"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Ponte Vecchio?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Anne Franks Hus?",
+      "svar": "Nederlandene"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Kinkaku-ji?",
+      "svar": "Japan"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Den Lille Havfrue?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Brandenburger Tor?",
+      "svar": "Tyskland"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Hallgrímskirken?",
+      "svar": "Island"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Vasamuseet?",
+      "svar": "Sverige"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Frihedsgudinden?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Wawelslottet?",
+      "svar": "Polen"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge CN Tower?",
+      "svar": "Canada"
+    },
+    {
+      "sporgsmaal": "I hvilket land eller område finder du Nationalpaladset ved Zócalo?",
+      "svar": "Mexico"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Sky Tower?",
+      "svar": "New Zealand"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Parthenon?",
+      "svar": "Grækenland"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Karlsbroen?",
+      "svar": "Tjekkiet"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Vigelandsanlægget?",
+      "svar": "Norge"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Hagia Sophia?",
+      "svar": "Tyrkiet"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Eiffeltårnet?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Markuskirken?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Den Blå Moské?",
+      "svar": "Tyrkiet"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Petronas Towers?",
+      "svar": "Malaysia"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Colosseum?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Wat Arun?",
+      "svar": "Thailand"
+    },
+    {
+      "sporgsmaal": "I hvilket land eller område finder du Guggenheim-museet ved Nervión?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "I hvilket land eller område finder du Taipei 101?",
+      "svar": "Taiwan"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Fiskerbastionen?",
+      "svar": "Ungarn"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Trevi-fontænen?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Hassan 2.s moské?",
+      "svar": "Marokko"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Schönbrunn?",
+      "svar": "Østrig"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Burj Khalifa?",
+      "svar": "De Forenede Arabiske Emirater"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Golden Gate Bridge?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "I hvilket land eller område finder du Royal Mile?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Space Needle?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Taffelbjerget?",
+      "svar": "Sydafrika"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Casa Rosada?",
+      "svar": "Argentina"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Sagrada Família?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Kristusstatuen på Corcovado?",
+      "svar": "Brasilien"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Manneken Pis?",
+      "svar": "Belgien"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Taj Mahal?",
+      "svar": "Indien"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Louvre?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Tower Bridge?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Alhambra?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "I hvilken bystat ligger Marina Bay Sands?",
+      "svar": "Singapore"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Den Forbudte By?",
+      "svar": "Kina"
+    },
+    {
+      "sporgsmaal": "Hvilket land skal du rejse til for at besøge Det Skæve Tårn?",
+      "svar": "Italien"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "I hvilken by finder du Louvre?",
+      "svar": "Paris"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Burj Khalifa?",
+      "svar": "Dubai"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Gateway Arch?",
+      "svar": "St. Louis"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Kinkaku-ji?",
+      "svar": "Kyoto"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Alhambra?",
+      "svar": "Granada"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Fiskerbastionen?",
+      "svar": "Budapest"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Hassan 2.s moské?",
+      "svar": "Casablanca"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Trevi-fontænen?",
+      "svar": "Rom"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Den Forbudte By?",
+      "svar": "Beijing"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Sagrada Família?",
+      "svar": "Barcelona"
+    },
+    {
+      "sporgsmaal": "Hvilken by ligger Nationalpaladset ved Zócalo i?",
+      "svar": "Mexico City"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Hallgrímskirken?",
+      "svar": "Reykjavík"
+    },
+    {
+      "sporgsmaal": "Hvilken by ligger Guggenheim-museet ved Nervión i?",
+      "svar": "Bilbao"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Space Needle?",
+      "svar": "Seattle"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Hagia Sophia?",
+      "svar": "Istanbul"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Parthenon?",
+      "svar": "Athen"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Schönbrunn?",
+      "svar": "Wien"
+    },
+    {
+      "sporgsmaal": "Hvilken by ligger operaen ved Bennelong Point i?",
+      "svar": "Sydney"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Eiffeltårnet?",
+      "svar": "Paris"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Golden Gate Bridge?",
+      "svar": "San Francisco"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Wawelslottet?",
+      "svar": "Kraków"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Wat Arun?",
+      "svar": "Bangkok"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Belémtårnet?",
+      "svar": "Lissabon"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Sky Tower?",
+      "svar": "Auckland"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Taffelbjerget?",
+      "svar": "Cape Town"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Kristusstatuen på Corcovado?",
+      "svar": "Rio de Janeiro"
+    },
+    {
+      "sporgsmaal": "Hvor mange etager over jorden har skyskraberen Taipei 101 ifølge sit navn?",
+      "svar": "101"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Anne Franks Hus?",
+      "svar": "Amsterdam"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Manneken Pis?",
+      "svar": "Bruxelles"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Colosseum?",
+      "svar": "Rom"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Det Skæve Tårn?",
+      "svar": "Pisa"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Brandenburger Tor?",
+      "svar": "Berlin"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Atomium?",
+      "svar": "Bruxelles"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Vasamuseet?",
+      "svar": "Stockholm"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Tower Bridge?",
+      "svar": "London"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Casa Rosada?",
+      "svar": "Buenos Aires"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Petronas Towers?",
+      "svar": "Kuala Lumpur"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Kheopspyramiden?",
+      "svar": "Giza"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se CN Tower?",
+      "svar": "Toronto"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Den Blå Moské?",
+      "svar": "Istanbul"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Karlsbroen?",
+      "svar": "Prag"
+    },
+    {
+      "sporgsmaal": "Hvilken by ligger Sensō-ji i?",
+      "svar": "Tokyo"
+    },
+    {
+      "sporgsmaal": "Hvilken by ligger Royal Mile i?",
+      "svar": "Edinburgh"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Frihedsgudinden?",
+      "svar": "New York"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Den Lille Havfrue?",
+      "svar": "København"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Ponte Vecchio?",
+      "svar": "Firenze"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Taj Mahal?",
+      "svar": "Agra"
+    },
+    {
+      "sporgsmaal": "Hvilken arkitekt med efternavnet Safdie tegnede Marina Bay Sands?",
+      "svar": "Moshe Safdie"
+    },
+    {
+      "sporgsmaal": "Hvilken by skal du besøge for at se Markuskirken?",
+      "svar": "Venedig"
+    },
+    {
+      "sporgsmaal": "I hvilken by finder du Vigelandsanlægget?",
+      "svar": "Oslo"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilken seværdighed i Rom er en barokfontæne med Oceanus foran Palazzo Poli?",
+      "svar": "Trevi-fontænen"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Bruxelles er en lille bronzedreng der tisser i en fontæne?",
+      "svar": "Manneken Pis"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Singapore har en skibsformet tagterrasse over tre hoteltårne?",
+      "svar": "Marina Bay Sands"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Kraków er et kongeslot på højen ved Wisła?",
+      "svar": "Wawelslottet"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Casablanca er en stor moské med en minaret ved Atlanterhavet?",
+      "svar": "Hassan 2.s moské"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i London har to tårne og en bevægelig vejbane over Themsen?",
+      "svar": "Tower Bridge"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i San Francisco er en hængebro til Marin County malet International Orange?",
+      "svar": "Golden Gate Bridge"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Tokyo er et buddhistisk tempel med Kaminarimon-porten i Asakusa?",
+      "svar": "Sensō-ji"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Istanbul blev indviet i 537 under kejser Justinian?",
+      "svar": "Hagia Sophia"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Dubai hed Burj Dubai under byggeriet og åbnede i 2010?",
+      "svar": "Burj Khalifa"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Kyoto kaldes Den Gyldne Pavillon?",
+      "svar": "Kinkaku-ji"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Taipei er en skyskraber med en synlig gylden pendulkugle?",
+      "svar": "Taipei 101"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Bilbao er tegnet af Frank Gehry og har skulpturen Puppy udenfor?",
+      "svar": "Guggenheim-museet ved Nervión"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Bangkok kaldes Daggryets Tempel?",
+      "svar": "Wat Arun"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Lissabon er et manuelinsk forsvarstårn i Tejo?",
+      "svar": "Belémtårnet"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Wien var habsburgernes sommerresidens med Glorietten?",
+      "svar": "Schönbrunn"
+    },
+    {
+      "sporgsmaal": "Hvilken australsk kulturbygning på Bennelong Point blev tegnet af Jørn Utzon?",
+      "svar": "Operahuset i Sydney"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Bruxelles består af ni kugler og blev bygget til Expo 58?",
+      "svar": "Atomium"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i København blev udført af Edvard Eriksen til Langelinie?",
+      "svar": "Den Lille Havfrue"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Seattle er et udsigtstårn fra verdensudstillingen i 1962?",
+      "svar": "Space Needle"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Paris blev opført til verdensudstillingen i 1889?",
+      "svar": "Eiffeltårnet"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Berlin krones af en quadriga med sejrsgudinden?",
+      "svar": "Brandenburger Tor"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Beijing var kejserligt paladsområde for Ming og Qing?",
+      "svar": "Den Forbudte By"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Budapest har syv tårne ved Matthiaskirken?",
+      "svar": "Fiskerbastionen"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Rom hed også Det Flaviske Amfiteater?",
+      "svar": "Colosseum"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Toronto er et 553 meter højt tårn opkaldt efter Canadian National?",
+      "svar": "CN Tower"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Kuala Lumpur er to skyskrabere forbundet af en gangbro på etage 41 og 42?",
+      "svar": "Petronas Towers"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Paris er et tidligere kongeslot med en glaspyramide af I.M. Pei?",
+      "svar": "Louvre"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Giza blev bygget til faraoen Khufu?",
+      "svar": "Kheopspyramiden"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Oslo omfatter Monolitten og skulpturen Sinnataggen?",
+      "svar": "Vigelandsanlægget"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Pisa er et fritstående klokketårn på Mirakelpladsen?",
+      "svar": "Det Skæve Tårn"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Firenze er en bro over Arno med guldsmedebutikker?",
+      "svar": "Ponte Vecchio"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Mexico City er et præsidentpalads med vægmalerier af Diego Rivera?",
+      "svar": "Nationalpaladset ved Zócalo"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Buenos Aires er det lyserøde præsidentpalads på Plaza de Mayo?",
+      "svar": "Casa Rosada"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Reykjavík er kirken med en statue af Leif Eriksson foran?",
+      "svar": "Hallgrímskirken"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i St. Louis er en stålsat bue af Eero Saarinen ved Mississippi?",
+      "svar": "Gateway Arch"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Barcelona er en basilika med en fødselsfacade af Gaudí?",
+      "svar": "Sagrada Família"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Venedig er basilikaen med altertavlen Pala d’Oro?",
+      "svar": "Markuskirken"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Stockholm huser et krigsskib der sank i 1628?",
+      "svar": "Vasamuseet"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Granada rummer Løvegården og nasridernes paladser?",
+      "svar": "Alhambra"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i New York står på Liberty Island og er skabt af Bartholdi?",
+      "svar": "Frihedsgudinden"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Rio de Janeiro er en art deco-skulptur med udstrakte arme på Corcovado?",
+      "svar": "Kristusstatuen på Corcovado"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Agra blev bygget som mausoleum for Mumtaz Mahal?",
+      "svar": "Taj Mahal"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Istanbul kaldes også Sultan Ahmed-moskéen?",
+      "svar": "Den Blå Moské"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Cape Town har en flad top og en svævebane fra Tafelberg Road?",
+      "svar": "Taffelbjerget"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Auckland er det 328 meter høje tårn i SkyCity?",
+      "svar": "Sky Tower"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Athen er et tempel på Akropolis indviet til Athena Parthenos?",
+      "svar": "Parthenon"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Edinburgh forbinder slottet på Castle Rock med Holyroodhouse?",
+      "svar": "Royal Mile"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Amsterdam rummer et skjulested på Prinsengracht 263?",
+      "svar": "Anne Franks Hus"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Prag forbinder den gamle bydel med Malá Strana over Moldau?",
+      "svar": "Karlsbroen"
+    }
+  ]
+}

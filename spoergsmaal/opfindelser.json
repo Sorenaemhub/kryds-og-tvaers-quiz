@@ -1,0 +1,609 @@
+{
+  "kategori": "Opfindelser",
+  "let": [
+    {
+      "sporgsmaal": "Hvad forbindes John Logie Baird især med i teknologihistorien – vinduesviskeren, den mekaniske tv-demonstration i London eller den integrerede kreds hos Texas Instruments?",
+      "svar": "den mekaniske tv-demonstration i London"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Robert Goddard især med i teknologihistorien – velcrolukningen, Polaroids straksbilledkamera eller den første flyvning med en raket med flydende brændstof?",
+      "svar": "den første flyvning med en raket med flydende brændstof"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Alexander Graham Bell især med i teknologihistorien – varmluftballonen, telefonen eller jacquardvæven?",
+      "svar": "telefonen"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Elisha Otis især med i teknologihistorien – sikkerhedselevatoren, den mekaniske regnemaskine Pascaline eller bomuldsrensemaskinen cotton gin?",
+      "svar": "sikkerhedselevatoren"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Louis Braille især med i teknologihistorien – World Wide Web, den separate kondensator til dampmaskinen eller punktskrift?",
+      "svar": "punktskrift"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Walter Hunt især med i teknologihistorien – sikkerhedsnålen, den første offentlige håndholdte mobiltelefonsamtale eller bakelit?",
+      "svar": "sikkerhedsnålen"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Charles Goodyear især med i teknologihistorien – den mekaniske tv-demonstration i London, vulkanisering af gummi eller velcrolukningen?",
+      "svar": "vulkanisering af gummi"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Edwin Land især med i teknologihistorien – mikrobølgeovnen, den første fungerende laser eller Polaroids straksbilledkamera?",
+      "svar": "Polaroids straksbilledkamera"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Mary Anderson især med i teknologihistorien – koppevaccination med kokopper, den første flyvning med en raket med flydende brændstof eller vinduesviskeren?",
+      "svar": "vinduesviskeren"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes James Watt især med i teknologihistorien – sikkerhedselevatoren, den separate kondensator til dampmaskinen eller vekselstrømsmotoren?",
+      "svar": "den separate kondensator til dampmaskinen"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Wallace Carothers især med i teknologihistorien – den første offentlige håndholdte mobiltelefonsamtale, bakelit eller nylon?",
+      "svar": "nylon"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes László Bíró især med i teknologihistorien – pasteurisering, den moderne kuglepen eller stetoskopet?",
+      "svar": "den moderne kuglepen"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Carl Benz især med i teknologihistorien – programmeringssproget Python, den analytiske maskine eller den benzindrevne Patent-Motorwagen?",
+      "svar": "den benzindrevne Patent-Motorwagen"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Edward Jenner især med i teknologihistorien – vinduesviskeren, koppevaccination med kokopper eller den første fungerende laser?",
+      "svar": "koppevaccination med kokopper"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes André-Jacques Garnerin især med i teknologihistorien – en berømt faldskærmsnedstigning i Paris i 1797, den første fungerende laser eller den roterende trykpresse?",
+      "svar": "en berømt faldskærmsnedstigning i Paris i 1797"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Joseph Marie Jacquard især med i teknologihistorien – jacquardvæven, den analytiske maskine eller dynamit?",
+      "svar": "jacquardvæven"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Guido van Rossum især med i teknologihistorien – programmeringssproget Python, jacquardvæven eller vekselstrømsmotoren?",
+      "svar": "programmeringssproget Python"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Rudolf Diesel især med i teknologihistorien – dieselmotoren, varmluftballonen eller vekselstrømsmotoren?",
+      "svar": "dieselmotoren"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Stephanie Kwolek især med i teknologihistorien – bakelit, Kevlar eller en berømt faldskærmsnedstigning i Paris i 1797?",
+      "svar": "Kevlar"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Jack Kilby især med i teknologihistorien – den moderne kuglepen, den integrerede kreds hos Texas Instruments eller den første fungerende laser?",
+      "svar": "den integrerede kreds hos Texas Instruments"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Eli Whitney især med i teknologihistorien – bomuldsrensemaskinen cotton gin, den separate kondensator til dampmaskinen eller telefonen?",
+      "svar": "bomuldsrensemaskinen cotton gin"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Nikola Tesla især med i teknologihistorien – den elektriske søjle, varmluftballonen eller vekselstrømsmotoren?",
+      "svar": "vekselstrømsmotoren"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Brendan Eich især med i teknologihistorien – den benzindrevne Patent-Motorwagen, vekselstrømsmotoren eller programmeringssproget JavaScript?",
+      "svar": "programmeringssproget JavaScript"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes brødrene Wright især med i teknologihistorien – det stive luftskib LZ 1, Wright Flyer eller dynamit?",
+      "svar": "Wright Flyer"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Ferdinand von Zeppelin især med i teknologihistorien – fonografen, programmeringssproget Python eller det stive luftskib LZ 1?",
+      "svar": "det stive luftskib LZ 1"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Willis Carrier især med i teknologihistorien – den moderne aircondition, sikkerhedsnålen eller den første offentlige håndholdte mobiltelefonsamtale?",
+      "svar": "den moderne aircondition"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Alfred Nobel især med i teknologihistorien – dynamit, bomuldsrensemaskinen cotton gin eller jacquardvæven?",
+      "svar": "dynamit"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Thomas Edison især med i teknologihistorien – varmluftballonen, telefonen eller fonografen?",
+      "svar": "fonografen"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes James Hargreaves især med i teknologihistorien – bomuldsrensemaskinen cotton gin, sikkerhedselevatoren eller spindemaskinen Spinning Jenny?",
+      "svar": "spindemaskinen Spinning Jenny"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Richard March Hoe især med i teknologihistorien – den første offentlige håndholdte mobiltelefonsamtale, den første flyvning med en raket med flydende brændstof eller den roterende trykpresse?",
+      "svar": "den roterende trykpresse"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Douglas Engelbart især med i teknologihistorien – vekselstrømsmotoren, computermusen eller den mekaniske regnemaskine Pascaline?",
+      "svar": "computermusen"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Louis Daguerre især med i teknologihistorien – daguerreotypi, bakelit eller velcrolukningen?",
+      "svar": "daguerreotypi"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Samuel Morse især med i teknologihistorien – daguerreotypi, velcrolukningen eller den elektriske telegraf med morsekode?",
+      "svar": "den elektriske telegraf med morsekode"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Bjarne Stroustrup især med i teknologihistorien – den analytiske maskine, programmeringssproget C++ eller fonografen?",
+      "svar": "programmeringssproget C++"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes George de Mestral især med i teknologihistorien – Kodak-kameraet, den moderne kuglepen eller velcrolukningen?",
+      "svar": "velcrolukningen"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Charles Babbage især med i teknologihistorien – den analytiske maskine, vekselstrømsmotoren eller varmluftballonen?",
+      "svar": "den analytiske maskine"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Theodore Maiman især med i teknologihistorien – den integrerede kreds hos Texas Instruments, den første fungerende laser eller den elektriske telegraf med morsekode?",
+      "svar": "den første fungerende laser"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes René Laennec især med i teknologihistorien – Kodak-kameraet, stetoskopet eller den roterende trykpresse?",
+      "svar": "stetoskopet"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Percy Spencer især med i teknologihistorien – daguerreotypi, mikrobølgeovnen eller velcrolukningen?",
+      "svar": "mikrobølgeovnen"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Linus Torvalds især med i teknologihistorien – bomuldsrensemaskinen cotton gin, jacquardvæven eller Linux-kernen?",
+      "svar": "Linux-kernen"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Tim Berners-Lee især med i teknologihistorien – bomuldsrensemaskinen cotton gin, programmeringssproget C++ eller World Wide Web?",
+      "svar": "World Wide Web"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes brødrene Montgolfier især med i teknologihistorien – varmluftballonen, punktskrift eller den trepunktssele som Volvo indførte?",
+      "svar": "varmluftballonen"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Nils Bohlin især med i teknologihistorien – den trepunktssele som Volvo indførte, den mekaniske regnemaskine Pascaline eller den benzindrevne Patent-Motorwagen?",
+      "svar": "den trepunktssele som Volvo indførte"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Louis Pasteur især med i teknologihistorien – pasteurisering, den første fungerende laser eller daguerreotypi?",
+      "svar": "pasteurisering"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes George Eastman især med i teknologihistorien – den mekaniske tv-demonstration i London, den moderne kuglepen eller Kodak-kameraet?",
+      "svar": "Kodak-kameraet"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Blaise Pascal især med i teknologihistorien – den mekaniske regnemaskine Pascaline, den elektriske søjle eller dynamit?",
+      "svar": "den mekaniske regnemaskine Pascaline"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Alessandro Volta især med i teknologihistorien – Wright Flyer, den elektriske søjle eller den separate kondensator til dampmaskinen?",
+      "svar": "den elektriske søjle"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Josephine Cochrane især med i teknologihistorien – den mekaniske opvaskemaskine, en berømt faldskærmsnedstigning i Paris i 1797 eller mikrobølgeovnen?",
+      "svar": "den mekaniske opvaskemaskine"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Martin Cooper især med i teknologihistorien – den integrerede kreds hos Texas Instruments, den første offentlige håndholdte mobiltelefonsamtale eller nylon?",
+      "svar": "den første offentlige håndholdte mobiltelefonsamtale"
+    },
+    {
+      "sporgsmaal": "Hvad forbindes Leo Baekeland især med i teknologihistorien – nylon, Polaroids straksbilledkamera eller bakelit?",
+      "svar": "bakelit"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvem demonstrerede en mus under The Mother of All Demos?",
+      "svar": "Douglas Engelbart"
+    },
+    {
+      "sporgsmaal": "Hvem fik amerikansk patent på en vinduesrenser til køretøjer?",
+      "svar": "Mary Anderson"
+    },
+    {
+      "sporgsmaal": "Hvilke franske brødre stod bag ballonopstigningen i Annonay i 1783?",
+      "svar": "Brødrene Montgolfier"
+    },
+    {
+      "sporgsmaal": "Hvem foretog en berømt faldskærmsnedstigning fra en ballon over Paris?",
+      "svar": "André-Jacques Garnerin"
+    },
+    {
+      "sporgsmaal": "Hvem patenterede Spinning Jenny i England?",
+      "svar": "James Hargreaves"
+    },
+    {
+      "sporgsmaal": "Hvem grundlagde Kodak og lancerede et kamera?",
+      "svar": "George Eastman"
+    },
+    {
+      "sporgsmaal": "Hvilke to brødre byggede det motorfly som fløj ved Kitty Hawk i 1903?",
+      "svar": "Orville og Wilbur Wright"
+    },
+    {
+      "sporgsmaal": "Hvem konstruerede et klimaanlæg til et trykkeri i Brooklyn?",
+      "svar": "Willis Carrier"
+    },
+    {
+      "sporgsmaal": "Hvem fik det amerikanske patent 381968 på en elektromotor?",
+      "svar": "Nikola Tesla"
+    },
+    {
+      "sporgsmaal": "Hvem byggede den første fungerende rubinlaser?",
+      "svar": "Theodore Maiman"
+    },
+    {
+      "sporgsmaal": "Hvem offentliggjorde den første Linux-kerne?",
+      "svar": "Linus Torvalds"
+    },
+    {
+      "sporgsmaal": "Hvem byggede Pascaline til hjælp for sin far?",
+      "svar": "Blaise Pascal"
+    },
+    {
+      "sporgsmaal": "Hvem fik i USA patent på en roterende trykpresse?",
+      "svar": "Richard March Hoe"
+    },
+    {
+      "sporgsmaal": "Hvem ledede DuPonts forskerhold bag nylon?",
+      "svar": "Wallace Carothers"
+    },
+    {
+      "sporgsmaal": "Hvem beskrev det elektriske batteri i et brev til Joseph Banks?",
+      "svar": "Alessandro Volta"
+    },
+    {
+      "sporgsmaal": "Hvem udførte det kendte kokoppeforsøg på James Phipps?",
+      "svar": "Edward Jenner"
+    },
+    {
+      "sporgsmaal": "Hvem lagde navn til plastmaterialet bakelit?",
+      "svar": "Leo Baekeland"
+    },
+    {
+      "sporgsmaal": "Hvem skrev forslaget Information Management: A Proposal på CERN?",
+      "svar": "Tim Berners-Lee"
+    },
+    {
+      "sporgsmaal": "Hvem opdagede fibermaterialet der blev til Kevlar?",
+      "svar": "Stephanie Kwolek"
+    },
+    {
+      "sporgsmaal": "Hvem fik patent på forbedringen med separat kondensator?",
+      "svar": "James Watt"
+    },
+    {
+      "sporgsmaal": "Hvem fik amerikansk patent på sikkerhedsnålen?",
+      "svar": "Walter Hunt"
+    },
+    {
+      "sporgsmaal": "Hvem udviklede blindeskriften med seks punkter?",
+      "svar": "Louis Braille"
+    },
+    {
+      "sporgsmaal": "Hvem skabte C++ ved Bell Labs?",
+      "svar": "Bjarne Stroustrup"
+    },
+    {
+      "sporgsmaal": "Hvem opsendte en raket med flydende brændstof i Auburn i Massachusetts?",
+      "svar": "Robert Goddard"
+    },
+    {
+      "sporgsmaal": "Hvem viste en fungerende integreret kreds hos Texas Instruments?",
+      "svar": "Jack Kilby"
+    },
+    {
+      "sporgsmaal": "Hvem fik i USA patent på vulkanisering af gummi?",
+      "svar": "Charles Goodyear"
+    },
+    {
+      "sporgsmaal": "Hvem fik idéen til velcro ved at studere burrer?",
+      "svar": "George de Mestral"
+    },
+    {
+      "sporgsmaal": "Hvem udviklede JavaScript hos Netscape?",
+      "svar": "Brendan Eich"
+    },
+    {
+      "sporgsmaal": "Hvem udviklede mikrobølgeovnen hos Raytheon?",
+      "svar": "Percy Spencer"
+    },
+    {
+      "sporgsmaal": "Hvem fik det amerikanske telefonpatent 174465?",
+      "svar": "Alexander Graham Bell"
+    },
+    {
+      "sporgsmaal": "Hvem tog patent på dynamit?",
+      "svar": "Alfred Nobel"
+    },
+    {
+      "sporgsmaal": "Hvem lagde navn til varmebehandlingen pasteurisering?",
+      "svar": "Louis Pasteur"
+    },
+    {
+      "sporgsmaal": "Hvem demonstrerede en sikkerhedsbremse til elevatorer i New York?",
+      "svar": "Elisha Otis"
+    },
+    {
+      "sporgsmaal": "Hvem opfandt det første monaurale stetoskop i Paris?",
+      "svar": "René Laennec"
+    },
+    {
+      "sporgsmaal": "Hvem præsenterede fonografen?",
+      "svar": "Thomas Edison"
+    },
+    {
+      "sporgsmaal": "Hvem skabte programmeringssproget opkaldt efter Monty Python?",
+      "svar": "Guido van Rossum"
+    },
+    {
+      "sporgsmaal": "Hvem fik det amerikanske patent 355139 på en opvaskemaskine?",
+      "svar": "Josephine Cochrane"
+    },
+    {
+      "sporgsmaal": "Hvem sendte den berømte telegrafbesked fra Washington til Baltimore?",
+      "svar": "Samuel Morse"
+    },
+    {
+      "sporgsmaal": "Hvem lagde efternavn til dieselmotoren?",
+      "svar": "Rudolf Diesel"
+    },
+    {
+      "sporgsmaal": "Hvem grundlagde Polaroid og demonstrerede et straksbillede?",
+      "svar": "Edwin Land"
+    },
+    {
+      "sporgsmaal": "Hvem tegnede den analytiske maskine i 1800-tallet?",
+      "svar": "Charles Babbage"
+    },
+    {
+      "sporgsmaal": "Hvem lagde navn til den engelske betegnelse biro?",
+      "svar": "László Bíró"
+    },
+    {
+      "sporgsmaal": "Hvem udviklede Volvos moderne trepunktssele?",
+      "svar": "Nils Bohlin"
+    },
+    {
+      "sporgsmaal": "Hvem indleverede det tyske motorvognspatent DRP 37435?",
+      "svar": "Carl Benz"
+    },
+    {
+      "sporgsmaal": "Hvem lagde navn til væven styret med hulkort?",
+      "svar": "Joseph Marie Jacquard"
+    },
+    {
+      "sporgsmaal": "Hvem lagde navn til den fotografiske teknik daguerreotypi?",
+      "svar": "Louis Daguerre"
+    },
+    {
+      "sporgsmaal": "Hvem lagde navn til zeppelineren?",
+      "svar": "Ferdinand von Zeppelin"
+    },
+    {
+      "sporgsmaal": "Hvem demonstrerede bevægelige tv-billeder for Royal Institution-medlemmer?",
+      "svar": "John Logie Baird"
+    },
+    {
+      "sporgsmaal": "Hvem foretog Motorolas berømte håndholdte mobilopkald i New York?",
+      "svar": "Martin Cooper"
+    },
+    {
+      "sporgsmaal": "Hvem fik amerikansk patent på en cotton gin?",
+      "svar": "Eli Whitney"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "I hvilket år ringede Cooper til Joel Engel fra en håndholdt mobiltelefon?",
+      "svar": "1973"
+    },
+    {
+      "sporgsmaal": "I hvilket år fik sproget C with Classes navnet C++?",
+      "svar": "1983"
+    },
+    {
+      "sporgsmaal": "I hvilket år fløj Wright Flyer første gang med motor?",
+      "svar": "1903"
+    },
+    {
+      "sporgsmaal": "I hvilket år fik Josephine Cochrane sit patent på en opvaskemaskine?",
+      "svar": "1886"
+    },
+    {
+      "sporgsmaal": "I hvilket år tog Walter Hunt patent på sikkerhedsnålen?",
+      "svar": "1849"
+    },
+    {
+      "sporgsmaal": "I hvilket år opsendte Goddard sin første raket med flydende brændstof?",
+      "svar": "1926"
+    },
+    {
+      "sporgsmaal": "I hvilket år sprang Garnerin ud med faldskærm over Parc Monceau?",
+      "svar": "1797"
+    },
+    {
+      "sporgsmaal": "I hvilket år demonstrerede Maiman sin rubinlaser?",
+      "svar": "1960"
+    },
+    {
+      "sporgsmaal": "I hvilket år holdt Baird sin berømte tv-demonstration i Frith Street?",
+      "svar": "1926"
+    },
+    {
+      "sporgsmaal": "I hvilket år fik de Mestral amerikansk patent på sin burrelukning?",
+      "svar": "1955"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Braille sin første bog om sit skriftsystem?",
+      "svar": "1829"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev Python første gang frigivet offentligt?",
+      "svar": "1991"
+    },
+    {
+      "sporgsmaal": "I hvilket år indleverede Benz sit patent på Patent-Motorwagen?",
+      "svar": "1886"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev Diesels vellykkede forsøgsmotor prøvet i Augsburg?",
+      "svar": "1897"
+    },
+    {
+      "sporgsmaal": "I hvilket år fik Whitney amerikansk patent på sin bomuldsrensemaskine?",
+      "svar": "1794"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev nylon 6,6 første gang fremstillet hos DuPont?",
+      "svar": "1935"
+    },
+    {
+      "sporgsmaal": "I hvilket år åbnede Morses telegraflinje mellem Washington og Baltimore?",
+      "svar": "1844"
+    },
+    {
+      "sporgsmaal": "I hvilket år byggede Carrier sit klimaanlæg til trykkeriet i Brooklyn?",
+      "svar": "1902"
+    },
+    {
+      "sporgsmaal": "I hvilket år fik Goodyear amerikansk patent på vulkanisering?",
+      "svar": "1844"
+    },
+    {
+      "sporgsmaal": "I hvilket år annoncerede Torvalds Linux-projektet på Usenet?",
+      "svar": "1991"
+    },
+    {
+      "sporgsmaal": "I hvilket år udviklede Baekeland bakelit?",
+      "svar": "1907"
+    },
+    {
+      "sporgsmaal": "I hvilket år kom Polaroid Land Camera Model 95 i handelen?",
+      "svar": "1948"
+    },
+    {
+      "sporgsmaal": "I hvilket år demonstrerede Otis elevatorbremsen på udstillingen i New York?",
+      "svar": "1854"
+    },
+    {
+      "sporgsmaal": "I hvilket år viste Kilby sin første integrerede kreds?",
+      "svar": "1958"
+    },
+    {
+      "sporgsmaal": "I hvilket år indførte Volvo Bohlins trepunktssele i serieproducerede biler?",
+      "svar": "1959"
+    },
+    {
+      "sporgsmaal": "I hvilket år skrev Eich den første udgave af JavaScript?",
+      "svar": "1995"
+    },
+    {
+      "sporgsmaal": "I hvilket år viste Jacquard en væv ved industriudstillingen i Paris?",
+      "svar": "1801"
+    },
+    {
+      "sporgsmaal": "I hvilket år tog Alfred Nobel patent på dynamit?",
+      "svar": "1867"
+    },
+    {
+      "sporgsmaal": "I hvilket år fik Watt patent på den separate kondensator?",
+      "svar": "1769"
+    },
+    {
+      "sporgsmaal": "I hvilket år demonstrerede Montgolfier-brødrene deres ballon i Annonay?",
+      "svar": "1783"
+    },
+    {
+      "sporgsmaal": "I hvilket år søgte Bíró britisk patent på sin kuglepen?",
+      "svar": "1938"
+    },
+    {
+      "sporgsmaal": "I hvilket år fik Tesla sit amerikanske motorpatent 381968?",
+      "svar": "1888"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev daguerreotypiens metode offentliggjort i Paris?",
+      "svar": "1839"
+    },
+    {
+      "sporgsmaal": "I hvilket år udviklede Laennec stetoskopet?",
+      "svar": "1816"
+    },
+    {
+      "sporgsmaal": "I hvilket år fik Hargreaves patent på Spinning Jenny?",
+      "svar": "1770"
+    },
+    {
+      "sporgsmaal": "I hvilket år meddelte Volta Royal Society sin opfindelse af voltasøjlen?",
+      "svar": "1800"
+    },
+    {
+      "sporgsmaal": "I hvilket år fik Hoe amerikansk patent på sin rotationspresse?",
+      "svar": "1847"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt Engelbarts The Mother of All Demos sted?",
+      "svar": "1968"
+    },
+    {
+      "sporgsmaal": "I hvilket år fremlagde Babbage sit forslag om en differensmaskine for Royal Astronomical Society?",
+      "svar": "1822"
+    },
+    {
+      "sporgsmaal": "I hvilket år gjorde Kwolek opdagelsen bag Kevlar?",
+      "svar": "1965"
+    },
+    {
+      "sporgsmaal": "I hvilket år fik Bell sit berømte amerikanske telefonpatent?",
+      "svar": "1876"
+    },
+    {
+      "sporgsmaal": "I hvilket år udførte Jenner sit forsøg på James Phipps?",
+      "svar": "1796"
+    },
+    {
+      "sporgsmaal": "I hvilket år kom det første Kodak-kamera på markedet?",
+      "svar": "1888"
+    },
+    {
+      "sporgsmaal": "I hvilket år begyndte Pascal arbejdet på sin regnemaskine?",
+      "svar": "1642"
+    },
+    {
+      "sporgsmaal": "I hvilket år fik Mary Anderson patent på sin vinduesvisker?",
+      "svar": "1903"
+    },
+    {
+      "sporgsmaal": "I hvilket år fløj LZ 1 første gang over Bodensøen?",
+      "svar": "1900"
+    },
+    {
+      "sporgsmaal": "I hvilket år afleverede Berners-Lee sit første webforslag?",
+      "svar": "1989"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev Joseph Meister behandlet med Pasteurs rabiesvaccine?",
+      "svar": "1885"
+    },
+    {
+      "sporgsmaal": "I hvilket år udviklede Edison sin første fonograf?",
+      "svar": "1877"
+    },
+    {
+      "sporgsmaal": "I hvilket år indgav Spencer sin amerikanske patentansøgning om madlavning med mikrobølger?",
+      "svar": "1945"
+    }
+  ]
+}

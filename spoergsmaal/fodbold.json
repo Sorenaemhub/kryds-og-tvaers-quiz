@@ -1,0 +1,609 @@
+{
+  "kategori": "Fodbold",
+  "let": [
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1954 i herrefodbold – Grækenland, Vesttyskland eller Argentina?",
+      "svar": "Vesttyskland"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1978 i herrefodbold – Portugal, Argentina eller Brasilien?",
+      "svar": "Argentina"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 2022 spillet – Qatar, Brasilien eller Frankrig?",
+      "svar": "Qatar"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1938 spillet – Frankrig, Chile eller Brasilien?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1970 spillet – Mexico, Japan eller Frankrig?",
+      "svar": "Mexico"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 2014 i herrefodbold – Danmark, Tyskland eller Frankrig?",
+      "svar": "Tyskland"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 2010 spillet – Sydafrika, Sverige eller Japan?",
+      "svar": "Sydafrika"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1978 spillet – Sverige, Brasilien eller Argentina?",
+      "svar": "Argentina"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 2002 spillet – Sverige, Chile eller Japan?",
+      "svar": "Japan"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1990 i herrefodbold – Argentina, Vesttyskland eller Spanien?",
+      "svar": "Vesttyskland"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt EM 2004 i herrefodbold – Grækenland, England eller Portugal?",
+      "svar": "Grækenland"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt EM 2024 i herrefodbold – Uruguay, Portugal eller Spanien?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1934 i herrefodbold – Italien, Portugal eller Spanien?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1958 spillet – Sverige, Brasilien eller Sydafrika?",
+      "svar": "Sverige"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1958 i herrefodbold – Danmark, Argentina eller Brasilien?",
+      "svar": "Brasilien"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 2022 i herrefodbold – Italien, Argentina eller Uruguay?",
+      "svar": "Argentina"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved EM 2016 spillet – Chile, Japan eller Frankrig?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1962 i herrefodbold – Grækenland, Italien eller Brasilien?",
+      "svar": "Brasilien"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 2006 i herrefodbold – Danmark, Italien eller Argentina?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1930 spillet – Brasilien, Uruguay eller Italien?",
+      "svar": "Uruguay"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt EM 2016 i herrefodbold – Portugal, Uruguay eller Brasilien?",
+      "svar": "Portugal"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1994 spillet – Japan, USA eller Sverige?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1966 i herrefodbold – Brasilien, England eller Grækenland?",
+      "svar": "England"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 2014 spillet – Chile, Sydafrika eller Brasilien?",
+      "svar": "Brasilien"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1938 i herrefodbold – Spanien, Vesttyskland eller Italien?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1986 i herrefodbold – Argentina, Brasilien eller Uruguay?",
+      "svar": "Argentina"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1962 spillet – Frankrig, Chile eller Mexico?",
+      "svar": "Chile"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 2006 spillet – Tyskland, Japan eller Mexico?",
+      "svar": "Tyskland"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved EM 1992 spillet – Japan, Sverige eller Sydafrika?",
+      "svar": "Sverige"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved EM 2004 spillet – Italien, Portugal eller Sverige?",
+      "svar": "Portugal"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved EM 2024 spillet – Tyskland, Brasilien eller Sverige?",
+      "svar": "Tyskland"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1974 i herrefodbold – Portugal, Argentina eller Vesttyskland?",
+      "svar": "Vesttyskland"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1966 spillet – England, Japan eller Frankrig?",
+      "svar": "England"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1990 spillet – Japan, Sverige eller Italien?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1934 spillet – Brasilien, Frankrig eller Italien?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1954 spillet – Schweiz, Japan eller Chile?",
+      "svar": "Schweiz"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1998 spillet – Chile, Mexico eller Frankrig?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 2018 spillet – Chile, Frankrig eller Rusland?",
+      "svar": "Rusland"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 2018 i herrefodbold – Frankrig, Portugal eller England?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1994 i herrefodbold – Tyskland, Brasilien eller Spanien?",
+      "svar": "Brasilien"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1982 i herrefodbold – Frankrig, Danmark eller Italien?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 2002 i herrefodbold – Brasilien, Argentina eller Spanien?",
+      "svar": "Brasilien"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1930 i herrefodbold – Argentina, England eller Uruguay?",
+      "svar": "Uruguay"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt EM 1992 i herrefodbold – Danmark, Frankrig eller Portugal?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1970 i herrefodbold – Danmark, Brasilien eller Argentina?",
+      "svar": "Brasilien"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1982 spillet – Spanien, Sydafrika eller Chile?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1986 spillet – Brasilien, Japan eller Mexico?",
+      "svar": "Mexico"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 2010 i herrefodbold – Uruguay, Spanien eller Argentina?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "Hvilket land vandt VM 1998 i herrefodbold – England, Frankrig eller Danmark?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "I hvilket land blev herrefinalen ved VM 1974 spillet – Sydafrika, Mexico eller Vesttyskland?",
+      "svar": "Vesttyskland"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvem tabte til Brasilien i herrefinalen ved VM 1994 i fodbold?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Italien i herrefinalen ved VM 1938 i fodbold?",
+      "svar": "Ungarn"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Brasilien i herrefinalen ved VM 1970 i fodbold?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1966 i fodbold spillet?",
+      "svar": "London"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 2022 i fodbold spillet?",
+      "svar": "Lusail"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Vesttyskland i herrefinalen ved VM 1990 i fodbold?",
+      "svar": "Argentina"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1990 i fodbold spillet?",
+      "svar": "Rom"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1982 i fodbold spillet?",
+      "svar": "Madrid"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Italien i herrefinalen ved VM 1982 i fodbold?",
+      "svar": "Vesttyskland"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Grækenland i herrefinalen ved EM 2004 i fodbold?",
+      "svar": "Portugal"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved EM 1992 i fodbold spillet?",
+      "svar": "Göteborg"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Argentina i herrefinalen ved VM 1986 i fodbold?",
+      "svar": "Vesttyskland"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1970 i fodbold spillet?",
+      "svar": "Mexico City"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1994 i fodbold spillet?",
+      "svar": "Pasadena"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved EM 2004 i fodbold spillet?",
+      "svar": "Lissabon"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1958 i fodbold spillet?",
+      "svar": "Solna"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1974 i fodbold spillet?",
+      "svar": "München"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Argentina i herrefinalen ved VM 1978 i fodbold?",
+      "svar": "Nederlandene"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Vesttyskland i herrefinalen ved VM 1954 i fodbold?",
+      "svar": "Ungarn"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 2018 i fodbold spillet?",
+      "svar": "Moskva"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1938 i fodbold spillet?",
+      "svar": "Colombes"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 2014 i fodbold spillet?",
+      "svar": "Rio de Janeiro"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Uruguay i den første VM-finale i herrefodbold?",
+      "svar": "Argentina"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1962 i fodbold spillet?",
+      "svar": "Santiago"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 2010 i fodbold spillet?",
+      "svar": "Johannesburg"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1934 i fodbold spillet?",
+      "svar": "Rom"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Danmark i herrefinalen ved EM 1992 i fodbold?",
+      "svar": "Tyskland"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til England i herrefinalen ved VM 1966 i fodbold?",
+      "svar": "Vesttyskland"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1986 i fodbold spillet?",
+      "svar": "Mexico City"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Argentina i herrefinalen ved VM 2022 i fodbold?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1930 i fodbold spillet?",
+      "svar": "Montevideo"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Vesttyskland i herrefinalen ved VM 1974 i fodbold?",
+      "svar": "Nederlandene"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1978 i fodbold spillet?",
+      "svar": "Buenos Aires"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 2006 i fodbold spillet?",
+      "svar": "Berlin"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Portugal i herrefinalen ved EM 2016 i fodbold?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Frankrig i herrefinalen ved VM 2018 i fodbold?",
+      "svar": "Kroatien"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved EM 2024 i fodbold spillet?",
+      "svar": "Berlin"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1954 i fodbold spillet?",
+      "svar": "Bern"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Spanien i herrefinalen ved VM 2010 i fodbold?",
+      "svar": "Nederlandene"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Brasilien i herrefinalen ved VM 1958 i fodbold?",
+      "svar": "Sverige"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Tyskland i herrefinalen ved VM 2014 i fodbold?",
+      "svar": "Argentina"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Spanien i herrefinalen ved EM 2024 i fodbold?",
+      "svar": "England"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved EM 2016 i fodbold spillet?",
+      "svar": "Saint-Denis"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Brasilien i herrefinalen ved VM 2002 i fodbold?",
+      "svar": "Tyskland"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 2002 i fodbold spillet?",
+      "svar": "Yokohama"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Italien i herrefinalen ved VM 1934 i fodbold?",
+      "svar": "Tjekkoslovakiet"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Brasilien i herrefinalen ved VM 1962 i fodbold?",
+      "svar": "Tjekkoslovakiet"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Italien i herrefinalen ved VM 2006 i fodbold?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev herrefinalen ved VM 1998 i fodbold spillet?",
+      "svar": "Saint-Denis"
+    },
+    {
+      "sporgsmaal": "Hvem tabte til Frankrig i herrefinalen ved VM 1998 i fodbold?",
+      "svar": "Brasilien"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Tyskland og Argentina i herrefinalen ved VM 2014 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "1-0"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Italien og Frankrig i herrefinalen ved VM 2006 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "1-1"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Vesttyskland og Nederlandene i herrefinalen ved VM 1974 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "2-1"
+    },
+    {
+      "sporgsmaal": "Hvem scorede åbningsmålet i EM-finalen i 1992?",
+      "svar": "John Jensen"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Italien og Ungarn i herrefinalen ved VM 1938 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "4-2"
+    },
+    {
+      "sporgsmaal": "Hvem scorede Tjekkoslovakiets eneste mål i VM-finalen i 1962?",
+      "svar": "Josef Masopust"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Grækenland og Portugal i herrefinalen ved EM 2004 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "1-0"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Frankrig og Brasilien i herrefinalen ved VM 1998 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "3-0"
+    },
+    {
+      "sporgsmaal": "Hvem scorede VM-finalens eneste mål i 2014?",
+      "svar": "Mario Götze"
+    },
+    {
+      "sporgsmaal": "Hvem var Italiens landstræner ved både VM-triumfen i 1934 og i 1938?",
+      "svar": "Vittorio Pozzo"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Brasilien og Tyskland i herrefinalen ved VM 2002 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "2-0"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Vesttyskland og Argentina i herrefinalen ved VM 1990 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "1-0"
+    },
+    {
+      "sporgsmaal": "Hvem lavede hattrick i VM-finalen i 2022?",
+      "svar": "Kylian Mbappé"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Brasilien og Tjekkoslovakiet i herrefinalen ved VM 1962 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "3-1"
+    },
+    {
+      "sporgsmaal": "Hvem lavede hattrick i VM-finalen i 1966?",
+      "svar": "Geoff Hurst"
+    },
+    {
+      "sporgsmaal": "Hvem scorede det eneste mål i VM-finalen i 1990?",
+      "svar": "Andreas Brehme"
+    },
+    {
+      "sporgsmaal": "Hvem blev VM-topscorer i 1982 med seks mål?",
+      "svar": "Paolo Rossi"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Frankrig og Kroatien i herrefinalen ved VM 2018 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "4-2"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Argentina og Frankrig i herrefinalen ved VM 2022 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "3-3"
+    },
+    {
+      "sporgsmaal": "Hvem scorede det eneste mål i VM-finalen i 2010?",
+      "svar": "Andrés Iniesta"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem England og Vesttyskland i herrefinalen ved VM 1966 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "4-2"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Brasilien og Italien i herrefinalen ved VM 1970 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "4-1"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Italien og Tjekkoslovakiet i herrefinalen ved VM 1934 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "2-1"
+    },
+    {
+      "sporgsmaal": "Hvem scorede sejrsmålet i VM-finalen 1974?",
+      "svar": "Gerd Müller"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Brasilien og Italien i herrefinalen ved VM 1994 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "0-0"
+    },
+    {
+      "sporgsmaal": "Hvem scorede sejrsmålet i EM-finalen i 2016?",
+      "svar": "Éder"
+    },
+    {
+      "sporgsmaal": "Hvem scorede det afgørende 3-2-mål i miraklet i Bern?",
+      "svar": "Helmut Rahn"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Brasilien og Sverige i herrefinalen ved VM 1958 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "5-2"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Italien og Vesttyskland i herrefinalen ved VM 1982 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "3-1"
+    },
+    {
+      "sporgsmaal": "Hvem scorede Brasiliens sidste mål i VM-finalen i 1970?",
+      "svar": "Carlos Alberto"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Spanien og Nederlandene i herrefinalen ved VM 2010 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "1-0"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Argentina og Vesttyskland i herrefinalen ved VM 1986 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "3-2"
+    },
+    {
+      "sporgsmaal": "Hvem scorede både selvmål og mål for sit eget hold i VM-finalen i 2018?",
+      "svar": "Mario Mandžukić"
+    },
+    {
+      "sporgsmaal": "Hvem scorede det afgørende 3-2-mål i VM-finalen i 1986?",
+      "svar": "Jorge Burruchaga"
+    },
+    {
+      "sporgsmaal": "Hvem scorede to gange i VM-finalen i 1978?",
+      "svar": "Mario Kempes"
+    },
+    {
+      "sporgsmaal": "Hvem scorede to hovedstødsmål i VM-finalen i 1998?",
+      "svar": "Zinédine Zidane"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Vesttyskland og Ungarn i herrefinalen ved VM 1954 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "3-2"
+    },
+    {
+      "sporgsmaal": "Hvem blev i 1958 den første 17-årige målscorer i en VM-finale?",
+      "svar": "Pelé"
+    },
+    {
+      "sporgsmaal": "Hvem scorede det første mål i VM-finalen i 1930?",
+      "svar": "Pablo Dorado"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Portugal og Frankrig i herrefinalen ved EM 2016 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "1-0"
+    },
+    {
+      "sporgsmaal": "Hvem scorede begge mål i VM-finalen 2002?",
+      "svar": "Ronaldo Nazário"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Uruguay og Argentina i herrefinalen ved VM 1930 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "4-2"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Spanien og England i herrefinalen ved EM 2024 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "2-1"
+    },
+    {
+      "sporgsmaal": "Hvem sparkede over på Italiens sidste forsøg i VM-finalens straffesparkskonkurrence i 1994?",
+      "svar": "Roberto Baggio"
+    },
+    {
+      "sporgsmaal": "Hvem scorede det eneste mål i EM-finalen i 2004?",
+      "svar": "Angelos Charisteas"
+    },
+    {
+      "sporgsmaal": "Hvem scorede sejrsmålet i EM-finalen i 2024?",
+      "svar": "Mikel Oyarzabal"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Argentina og Nederlandene i herrefinalen ved VM 1978 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "3-1"
+    },
+    {
+      "sporgsmaal": "Hvem sparkede det afgørende straffespark i VM-finalen i 2006?",
+      "svar": "Fabio Grosso"
+    },
+    {
+      "sporgsmaal": "Hvem scorede sejrsmålet i den forlængede spilletid i VM-finalen 1934?",
+      "svar": "Angelo Schiavio"
+    },
+    {
+      "sporgsmaal": "Hvad var stillingen mellem Danmark og Tyskland i herrefinalen ved EM 1992 efter spilletid inkl. eventuel forlængelse, før straffesparkskonkurrence?",
+      "svar": "2-0"
+    }
+  ]
+}

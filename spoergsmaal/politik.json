@@ -1,0 +1,609 @@
+{
+  "kategori": "Politik",
+  "let": [
+    {
+      "sporgsmaal": "Hvilket land havde Clement Attlee som premierminister – Frankrig, Storbritannien eller Sydafrika?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Gro Harlem Brundtland som statsminister – Norge, Tyrkiet eller Canada?",
+      "svar": "Norge"
+    },
+    {
+      "sporgsmaal": "Hvilket land blev genforenet med Helmut Kohl som kansler i 1990?",
+      "svar": "Tyskland"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Benazir Bhutto som premierminister – Pakistan, Sverige eller Island?",
+      "svar": "Pakistan"
+    },
+    {
+      "sporgsmaal": "Hvilket land regerede Angela Merkel fra Berlin i 2010?",
+      "svar": "Tyskland"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Poul Schlüter som statsminister – Danmark, New Zealand eller Polen?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Tarja Halonen som præsident – Finland, Tjekkiet eller Danmark?",
+      "svar": "Finland"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Yitzhak Rabin som premierminister – Tjekkiet, Sovjetunionen eller Israel?",
+      "svar": "Israel"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Boris Jeltsin som præsident – Egypten, Rusland eller Tyrkiet?",
+      "svar": "Rusland"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Franklin D. Roosevelt som præsident – Tyskland, Sydafrika eller USA?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Harry S. Truman som præsident – USA, Storbritannien eller Tyskland?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Thorvald Stauning som statsminister – Danmark, Island eller Finland?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Erik Eriksen som statsminister – Danmark, Rusland eller Norge?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde F.W. de Klerk som præsident – USA, Vesttyskland eller Sydafrika?",
+      "svar": "Sydafrika"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde George Washington som præsident – Sydafrika, Storbritannien eller USA?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Anker Jørgensen som statsminister – Rusland, Sovjetunionen eller Danmark?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Pierre Trudeau som premierminister – Canada, Egypten eller Tjekkiet?",
+      "svar": "Canada"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde John F. Kennedy som præsident – Tyskland, Vesttyskland eller USA?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Anders Fogh Rasmussen som statsminister – Pakistan, Sverige eller Danmark?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Jacinda Ardern som premierminister – New Zealand, Sverige eller Indien?",
+      "svar": "New Zealand"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Theodore Roosevelt som præsident – USA, Vesttyskland eller Tyskland?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Vigdís Finnbogadóttir som præsident – Island, New Zealand eller Sverige?",
+      "svar": "Island"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Jawaharlal Nehru som premierminister – Tjekkiet, Egypten eller Indien?",
+      "svar": "Indien"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Olof Palme som statsminister – Sverige, Egypten eller Danmark?",
+      "svar": "Sverige"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Willy Brandt som forbundskansler – Frankrig, Vesttyskland eller Sydafrika?",
+      "svar": "Vesttyskland"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Richard Nixon som præsident – Storbritannien, USA eller Vesttyskland?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Konrad Adenauer som forbundskansler – Storbritannien, USA eller Vesttyskland?",
+      "svar": "Vesttyskland"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Anwar Sadat som præsident – Egypten, Canada eller Finland?",
+      "svar": "Egypten"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Mustafa Kemal Atatürk som præsident – Tyrkiet, Canada eller Island?",
+      "svar": "Tyrkiet"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Ronald Reagan som præsident – Tyskland, Frankrig eller USA?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Tony Blair som premierminister – Storbritannien, Frankrig eller Vesttyskland?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Lech Wałęsa som præsident – Pakistan, Polen eller Rusland?",
+      "svar": "Polen"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Helle Thorning-Schmidt som statsminister – Island, Danmark eller Canada?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Lyndon B. Johnson som præsident – Vesttyskland, USA eller Frankrig?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Mikhail Gorbatjov som præsident – New Zealand, Island eller Sovjetunionen?",
+      "svar": "Sovjetunionen"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Jacques Chirac som præsident – Vesttyskland, USA eller Frankrig?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Poul Nyrup Rasmussen som statsminister – Danmark, Indien eller Egypten?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Nelson Mandela som præsident – Frankrig, USA eller Sydafrika?",
+      "svar": "Sydafrika"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Golda Meir som premierminister – Egypten, Sovjetunionen eller Israel?",
+      "svar": "Israel"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Margaret Thatcher som premierminister – Storbritannien, USA eller Sydafrika?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Woodrow Wilson som præsident – USA, Frankrig eller Vesttyskland?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Winston Churchill som premierminister – Frankrig, Storbritannien eller Sydafrika?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde François Mitterrand som præsident – Frankrig, Sydafrika eller Vesttyskland?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Jens Otto Krag som statsminister – Norge, Danmark eller Egypten?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Václav Havel som præsident i 1995 – Indien, Tjekkiet eller Canada?",
+      "svar": "Tjekkiet"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Charles de Gaulle som præsident – Storbritannien, USA eller Frankrig?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Indira Gandhi som premierminister – Indien, Island eller New Zealand?",
+      "svar": "Indien"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Barack Obama som præsident – Vesttyskland, USA eller Frankrig?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Abraham Lincoln som præsident – Storbritannien, Frankrig eller USA?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land havde Jimmy Carter som præsident – Frankrig, Storbritannien eller USA?",
+      "svar": "USA"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvilken premierminister i Storbritannien afløste Churchill ved valget i 1945?",
+      "svar": "Clement Attlee"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i Sydafrika delte Nobels fredspris med Mandela?",
+      "svar": "F.W. de Klerk"
+    },
+    {
+      "sporgsmaal": "Hvilken forbundskansler i Vesttyskland knælede ved mindesmærket i Warszawa?",
+      "svar": "Willy Brandt"
+    },
+    {
+      "sporgsmaal": "Hvilken forbundskansler i Tyskland blev den første kvinde i embedet?",
+      "svar": "Angela Merkel"
+    },
+    {
+      "sporgsmaal": "Hvilken premierminister i Israel stod i spidsen under Yom Kippur-krigen?",
+      "svar": "Golda Meir"
+    },
+    {
+      "sporgsmaal": "Hvilken egyptisk præsident talte i det israelske parlament i 1977?",
+      "svar": "Anwar Sadat"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i USA fremlagde de fjorten punkter?",
+      "svar": "Woodrow Wilson"
+    },
+    {
+      "sporgsmaal": "Hvilken forbundskansler i Vesttyskland blev den første efter grundlæggelsen i 1949?",
+      "svar": "Konrad Adenauer"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i USA gik af på grund af Watergate?",
+      "svar": "Richard Nixon"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i Finland var den første kvinde i embedet?",
+      "svar": "Tarja Halonen"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i Frankrig afløste Valéry Giscard d’Estaing?",
+      "svar": "François Mitterrand"
+    },
+    {
+      "sporgsmaal": "Hvilken forbundskansler i Tyskland sad ved genforeningen i 1990?",
+      "svar": "Helmut Kohl"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i Tjekkiet også var dramatiker og medstifter af Charta 77?",
+      "svar": "Václav Havel"
+    },
+    {
+      "sporgsmaal": "Hvilken statsminister i Norge ledede FN-kommissionen bag Vor fælles fremtid?",
+      "svar": "Gro Harlem Brundtland"
+    },
+    {
+      "sporgsmaal": "Hvilken premierminister i Israel blev myrdet efter et fredsmøde i Tel Aviv?",
+      "svar": "Yitzhak Rabin"
+    },
+    {
+      "sporgsmaal": "Hvilken statsminister i Danmark blev den første kvindelige regeringsleder?",
+      "svar": "Helle Thorning-Schmidt"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i USA holdt Gettysburg-talen?",
+      "svar": "Abraham Lincoln"
+    },
+    {
+      "sporgsmaal": "Hvilken premierminister i Canada var far til Justin Trudeau?",
+      "svar": "Pierre Trudeau"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i Polen tidligere var elektriker og ledede Solidaritet?",
+      "svar": "Lech Wałęsa"
+    },
+    {
+      "sporgsmaal": "Hvilken statsminister i Sverige blev skudt på Sveavägen?",
+      "svar": "Olof Palme"
+    },
+    {
+      "sporgsmaal": "Hvilken statsminister i Danmark gik af dagen efter EF-afstemningen i 1972?",
+      "svar": "Jens Otto Krag"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i USA blev landets første afroamerikanske præsident?",
+      "svar": "Barack Obama"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i Frankrig besejrede Jean-Marie Le Pen i anden valgrunde i 2002?",
+      "svar": "Jacques Chirac"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i USA blev dræbt i Dallas?",
+      "svar": "John F. Kennedy"
+    },
+    {
+      "sporgsmaal": "Hvilken premierminister i New Zealand stod i spidsen under terrorangrebet i Christchurch i 2019?",
+      "svar": "Jacinda Ardern"
+    },
+    {
+      "sporgsmaal": "Hvilken premierminister i Indien blev landets første kvindelige regeringsleder?",
+      "svar": "Indira Gandhi"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i Rusland gik af nytårsaften 1999?",
+      "svar": "Boris Jeltsin"
+    },
+    {
+      "sporgsmaal": "Hvilken statsminister i Danmark sad ved grundlovsændringen i 1953?",
+      "svar": "Erik Eriksen"
+    },
+    {
+      "sporgsmaal": "Hvilken premierminister i Storbritannien afløste Neville Chamberlain i 1940?",
+      "svar": "Winston Churchill"
+    },
+    {
+      "sporgsmaal": "Hvilken premierminister i Indien blev den første efter uafhængigheden?",
+      "svar": "Jawaharlal Nehru"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i Sydafrika var den første sorte i embedet?",
+      "svar": "Nelson Mandela"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i USA forlangte Berlinmuren revet ned i en tale i 1987?",
+      "svar": "Ronald Reagan"
+    },
+    {
+      "sporgsmaal": "Hvem blev i 1789 USA’s første præsident?",
+      "svar": "George Washington"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i USA fik Nobels fredspris for mægling i den russisk-japanske krig?",
+      "svar": "Theodore Roosevelt"
+    },
+    {
+      "sporgsmaal": "Hvem var Danmarks første socialdemokratiske statsminister?",
+      "svar": "Thorvald Stauning"
+    },
+    {
+      "sporgsmaal": "Hvilken statsminister i Danmark afløste Jens Otto Krag i 1972?",
+      "svar": "Anker Jørgensen"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i Frankrig var den første i Den Femte Republik?",
+      "svar": "Charles de Gaulle"
+    },
+    {
+      "sporgsmaal": "Hvilken statsminister i Danmark ledede Firkløverregeringen?",
+      "svar": "Poul Schlüter"
+    },
+    {
+      "sporgsmaal": "Hvilken statsminister i Danmark afløste Poul Schlüter?",
+      "svar": "Poul Nyrup Rasmussen"
+    },
+    {
+      "sporgsmaal": "Hvilken premierminister i Pakistan var datter af Zulfikar Ali Bhutto?",
+      "svar": "Benazir Bhutto"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i USA mæglede ved Camp David-aftalerne i 1978?",
+      "svar": "Jimmy Carter"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i Island var den første kvinde valgt til embedet i landet?",
+      "svar": "Vigdís Finnbogadóttir"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i USA underskrev Civil Rights Act i 1964?",
+      "svar": "Lyndon B. Johnson"
+    },
+    {
+      "sporgsmaal": "Hvilken statsminister i Danmark forlod posten for at blive NATO-generalsekretær?",
+      "svar": "Anders Fogh Rasmussen"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i Tyrkiet grundlagde den moderne tyrkiske republik?",
+      "svar": "Mustafa Kemal Atatürk"
+    },
+    {
+      "sporgsmaal": "Hvilken premierminister i Storbritannien førte New Labour til sejr i 1997?",
+      "svar": "Tony Blair"
+    },
+    {
+      "sporgsmaal": "Hvilken premierminister i Storbritannien fik tilnavnet Jerndamen?",
+      "svar": "Margaret Thatcher"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i USA efterfulgte Roosevelt i 1945?",
+      "svar": "Harry S. Truman"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i Sovjetunionen forbindes med glasnost og perestrojka?",
+      "svar": "Mikhail Gorbatjov"
+    },
+    {
+      "sporgsmaal": "Hvilken præsident i USA lancerede New Deal?",
+      "svar": "Franklin D. Roosevelt"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilket år vandt Vigdís Finnbogadóttir sit første præsidentvalg?",
+      "svar": "1980"
+    },
+    {
+      "sporgsmaal": "Hvilket år dannede Helle Thorning-Schmidt sin første regering?",
+      "svar": "2011"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Gro Harlem Brundtland første gang statsminister?",
+      "svar": "1981"
+    },
+    {
+      "sporgsmaal": "Hvilket år fremlagde Woodrow Wilson sine fjorten punkter?",
+      "svar": "1918"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Pierre Trudeau første gang premierminister?",
+      "svar": "1968"
+    },
+    {
+      "sporgsmaal": "Hvilket år fratrådte Konrad Adenauer som forbundskansler?",
+      "svar": "1963"
+    },
+    {
+      "sporgsmaal": "Hvilket år delte Anwar Sadat fredsprisen med Menachem Begin?",
+      "svar": "1978"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Jens Otto Krag første gang statsminister?",
+      "svar": "1962"
+    },
+    {
+      "sporgsmaal": "Hvilket år trak Richard Nixon sig som præsident?",
+      "svar": "1974"
+    },
+    {
+      "sporgsmaal": "Hvilket år tiltrådte Tarja Halonen som præsident?",
+      "svar": "2000"
+    },
+    {
+      "sporgsmaal": "Hvilket år overlod Anker Jørgensen regeringsmagten til Poul Schlüter?",
+      "svar": "1982"
+    },
+    {
+      "sporgsmaal": "Hvilket år modtog F.W. de Klerk fredsprisen sammen med Mandela?",
+      "svar": "1993"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Mustafa Kemal Atatürk republikkens første præsident?",
+      "svar": "1923"
+    },
+    {
+      "sporgsmaal": "Hvilket år dannede Clement Attlee sin første regering?",
+      "svar": "1945"
+    },
+    {
+      "sporgsmaal": "Hvilket år overlod Tony Blair premierministerposten til Gordon Brown?",
+      "svar": "2007"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik Winston Churchill Nobelprisen i litteratur?",
+      "svar": "1953"
+    },
+    {
+      "sporgsmaal": "Hvilket år tiltrådte George Washington som USA’s første præsident?",
+      "svar": "1789"
+    },
+    {
+      "sporgsmaal": "Hvilket år tiltrådte Franklin D. Roosevelt første gang som præsident?",
+      "svar": "1933"
+    },
+    {
+      "sporgsmaal": "Hvilket år fremlagde Harry S. Truman Trumandoktrinen?",
+      "svar": "1947"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik Lech Wałęsa Nobels fredspris?",
+      "svar": "1983"
+    },
+    {
+      "sporgsmaal": "Hvilket år gik Poul Schlüter af efter Tamilsagen?",
+      "svar": "1993"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Václav Havel valgt til Tjekkoslovakiets præsident?",
+      "svar": "1989"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Benazir Bhutto første gang premierminister?",
+      "svar": "1988"
+    },
+    {
+      "sporgsmaal": "Hvilket år tiltrådte Golda Meir som premierminister?",
+      "svar": "1969"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Erik Eriksen statsminister?",
+      "svar": "1950"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik Theodore Roosevelt Nobels fredspris?",
+      "svar": "1906"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Indira Gandhi myrdet af sine livvagter?",
+      "svar": "1984"
+    },
+    {
+      "sporgsmaal": "Hvilket år dannede Thorvald Stauning sin første regering?",
+      "svar": "1924"
+    },
+    {
+      "sporgsmaal": "Hvilket år holdt Abraham Lincoln Gettysburg-talen?",
+      "svar": "1863"
+    },
+    {
+      "sporgsmaal": "Hvilket år tiltrådte Ronald Reagan som præsident?",
+      "svar": "1981"
+    },
+    {
+      "sporgsmaal": "Hvilket år tiltrådte Angela Merkel som forbundskansler?",
+      "svar": "2005"
+    },
+    {
+      "sporgsmaal": "Hvilket år gik Charles de Gaulle af efter en folkeafstemning?",
+      "svar": "1969"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Nelson Mandela løsladt fra fængslet?",
+      "svar": "1990"
+    },
+    {
+      "sporgsmaal": "Hvilket år modtog Jimmy Carter Nobels fredspris?",
+      "svar": "2002"
+    },
+    {
+      "sporgsmaal": "Hvilket år tiltrådte Anders Fogh Rasmussen som NATO-generalsekretær?",
+      "svar": "2009"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Margaret Thatcher premierminister?",
+      "svar": "1979"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev John F. Kennedy indsat som præsident?",
+      "svar": "1961"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Olof Palme myrdet i Stockholm?",
+      "svar": "1986"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Yitzhak Rabin myrdet i Tel Aviv?",
+      "svar": "1995"
+    },
+    {
+      "sporgsmaal": "Hvilket år vandt Barack Obama sit første præsidentvalg?",
+      "svar": "2008"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev François Mitterrand første gang valgt til præsident?",
+      "svar": "1981"
+    },
+    {
+      "sporgsmaal": "Hvilket år dannede Poul Nyrup Rasmussen sin første regering?",
+      "svar": "1993"
+    },
+    {
+      "sporgsmaal": "Hvilket år tiltrådte Jacinda Ardern som premierminister?",
+      "svar": "2017"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Jacques Chirac valgt til præsident første gang?",
+      "svar": "1995"
+    },
+    {
+      "sporgsmaal": "Hvilket år underskrev Lyndon B. Johnson Voting Rights Act?",
+      "svar": "1965"
+    },
+    {
+      "sporgsmaal": "Hvilket år tiltrådte Jawaharlal Nehru som premierminister?",
+      "svar": "1947"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Helmut Kohl vesttysk forbundskansler?",
+      "svar": "1982"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Boris Jeltsin valgt som præsident for den russiske sovjetrepublik?",
+      "svar": "1991"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik Mikhail Gorbatjov Nobels fredspris?",
+      "svar": "1990"
+    },
+    {
+      "sporgsmaal": "Hvilket år modtog Willy Brandt Nobels fredspris?",
+      "svar": "1971"
+    }
+  ]
+}

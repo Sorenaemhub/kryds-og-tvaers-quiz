@@ -1,0 +1,609 @@
+{
+  "kategori": "Historie",
+  "let": [
+    {
+      "sporgsmaal": "I hvilken bjergkæde ligger det bjerg som Hillary og Tenzing besteg i 1953?",
+      "svar": "Himalaya"
+    },
+    {
+      "sporgsmaal": "Hvilken bystat var Leonidas konge af?",
+      "svar": "Sparta"
+    },
+    {
+      "sporgsmaal": "Hvilken titel havde Franz Ferdinand – ærkehertug eller pave?",
+      "svar": "Ærkehertug"
+    },
+    {
+      "sporgsmaal": "Hvilket sted knytter sig til den første soloflyvning uden stop over Atlanten – grænsen mellem Nepal og Tibet, fra New York til Paris eller Kongernes Dal i Egypten?",
+      "svar": "fra New York til Paris"
+    },
+    {
+      "sporgsmaal": "I hvilket land fandt Saltmarchen sted?",
+      "svar": "Indien"
+    },
+    {
+      "sporgsmaal": "Hvilken stat sendte Sputnik 1 i kredsløb?",
+      "svar": "Sovjetunionen"
+    },
+    {
+      "sporgsmaal": "Hvilket sted knytter sig til slaget ved Hastings – grænsen mellem Nepal og Tibet, Kongernes Dal i Egypten eller East Sussex i England?",
+      "svar": "East Sussex i England"
+    },
+    {
+      "sporgsmaal": "Hvilket sted knytter sig til beseglingen af Magna Carta – Athen, Rom eller Runnymede?",
+      "svar": "Runnymede"
+    },
+    {
+      "sporgsmaal": "Hvilken amerikansk flådebase blev angrebet af Japan den 7. december 1941?",
+      "svar": "Pearl Harbor"
+    },
+    {
+      "sporgsmaal": "Hvilket rumprogram stod for den første månelanding med mennesker – Apollo eller Gemini?",
+      "svar": "Apollo"
+    },
+    {
+      "sporgsmaal": "Var Horatio Nelson admiral eller general ved Trafalgar?",
+      "svar": "Admiral"
+    },
+    {
+      "sporgsmaal": "Hvilken bystat sendte hovedstyrken mod perserne ved Marathon – Athen eller Sparta?",
+      "svar": "Athen"
+    },
+    {
+      "sporgsmaal": "Hvilket sted knytter sig til slaget ved Austerlitz – Hawaii, det nuværende Tjekkiet eller Spaniens sydvestkyst?",
+      "svar": "det nuværende Tjekkiet"
+    },
+    {
+      "sporgsmaal": "I hvilket land begyndte revolutionen med stormen på Bastillen i 1789?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "Hvilken måned fejrer USA uafhængighedsdagen i?",
+      "svar": "Juli"
+    },
+    {
+      "sporgsmaal": "Hvilket sted knytter sig til Berlinmurens åbning – East Sussex i England, Berlin eller Hawaii?",
+      "svar": "Berlin"
+    },
+    {
+      "sporgsmaal": "Hvilken titel bar Tutankhamon – farao eller zar?",
+      "svar": "Farao"
+    },
+    {
+      "sporgsmaal": "Hvilket sted knytter sig til stormen på Bastillen – Paris, Runnymede eller grænsen mellem Nepal og Tibet?",
+      "svar": "Paris"
+    },
+    {
+      "sporgsmaal": "Hvilken by var vært ved de første moderne olympiske lege?",
+      "svar": "Athen"
+    },
+    {
+      "sporgsmaal": "Hvilken pol nåede Amundsen først – Nordpolen eller Sydpolen?",
+      "svar": "Sydpolen"
+    },
+    {
+      "sporgsmaal": "Hvad var Jurij Gagarins erhverv i det sovjetiske rumprogram – kosmonaut eller geolog?",
+      "svar": "Kosmonaut"
+    },
+    {
+      "sporgsmaal": "Hvilket sted knytter sig til slaget ved Agincourt – Sarajevo, Nordfrankrig eller Kongernes Dal i Egypten?",
+      "svar": "Nordfrankrig"
+    },
+    {
+      "sporgsmaal": "I hvilket land ligger byen hvor Julius Cæsar blev myrdet?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "Hvilket sted knytter sig til den første dokumenterede ankomst til Sydpolen – Antarktis, grænsen mellem Nepal og Tibet eller fra New York til Paris?",
+      "svar": "Antarktis"
+    },
+    {
+      "sporgsmaal": "Hvilket sted knytter sig til slaget ved Waterloo – Belgien, Kongernes Dal i Egypten eller Antarktis?",
+      "svar": "Belgien"
+    },
+    {
+      "sporgsmaal": "Hvilken krig hører D-dag i Normandiet til?",
+      "svar": "Anden Verdenskrig"
+    },
+    {
+      "sporgsmaal": "Hvilken by blev i 1453 indtaget af Mehmed 2. og hedder nu Istanbul?",
+      "svar": "Konstantinopel"
+    },
+    {
+      "sporgsmaal": "Var Spirit of St. Louis et skib eller et fly?",
+      "svar": "Et fly"
+    },
+    {
+      "sporgsmaal": "Hvilken løbedistance har navn efter et slag i 490 f.Kr.?",
+      "svar": "Maraton"
+    },
+    {
+      "sporgsmaal": "Hvilket land sendte Apollo 11 til Månen?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket sted knytter sig til angrebet på Pearl Harbor – Runnymede, Hawaii eller Bajkonur?",
+      "svar": "Hawaii"
+    },
+    {
+      "sporgsmaal": "Hvor mange striber er der på USA’s flag til minde om de oprindelige kolonier?",
+      "svar": "13"
+    },
+    {
+      "sporgsmaal": "Hvilken fransk kejser tabte slaget ved Waterloo?",
+      "svar": "Napoleon"
+    },
+    {
+      "sporgsmaal": "Var Sputnik 1 en satellit eller en rumstation?",
+      "svar": "En satellit"
+    },
+    {
+      "sporgsmaal": "Hvilket dokument beseglede Johan uden Land i 1215?",
+      "svar": "Magna Carta"
+    },
+    {
+      "sporgsmaal": "Hvem vandt slaget ved Austerlitz – Napoleon eller Wellington?",
+      "svar": "Napoleon"
+    },
+    {
+      "sporgsmaal": "I hvilket land ligger Tutankhamons grav?",
+      "svar": "Egypten"
+    },
+    {
+      "sporgsmaal": "Hvilket land blev genforenet året efter Berlinmurens fald?",
+      "svar": "Tyskland"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger Thermopylæ i?",
+      "svar": "Grækenland"
+    },
+    {
+      "sporgsmaal": "Hvilket bjerg nåede Hillary og Tenzing toppen af i 1953?",
+      "svar": "Mount Everest"
+    },
+    {
+      "sporgsmaal": "Kom Vilhelm Erobreren fra Normandiet eller Sicilien?",
+      "svar": "Normandiet"
+    },
+    {
+      "sporgsmaal": "Hvilket produkt var omdrejningspunkt for Gandhis protestmarch i 1930?",
+      "svar": "Salt"
+    },
+    {
+      "sporgsmaal": "Hvilken planet kredsede Gagarin om i 1961?",
+      "svar": "Jorden"
+    },
+    {
+      "sporgsmaal": "Ud for hvilket land stod søslaget ved Trafalgar?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "Hvilket navn bruges om byen Konstantinopel i nutidens Tyrkiet?",
+      "svar": "Istanbul"
+    },
+    {
+      "sporgsmaal": "Hvilket sted knytter sig til mordet på Julius Cæsar – det nuværende Tjekkiet, Rom eller Kongernes Dal i Egypten?",
+      "svar": "Rom"
+    },
+    {
+      "sporgsmaal": "Hvilket land var Georg 1. konge af da han åbnede de første moderne OL?",
+      "svar": "Grækenland"
+    },
+    {
+      "sporgsmaal": "Var Henrik 5. konge af England eller Portugal under slaget ved Agincourt?",
+      "svar": "England"
+    },
+    {
+      "sporgsmaal": "Hvilken verdenskrig brød ud kort efter attentatet i Sarajevo?",
+      "svar": "Første Verdenskrig"
+    },
+    {
+      "sporgsmaal": "I hvilket land ligger invasionsstrandene fra D-dag?",
+      "svar": "Frankrig"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvem var den sovjetiske chefkonstruktør bag Sputnik 1?",
+      "svar": "Sergej Koroljov"
+    },
+    {
+      "sporgsmaal": "Hvem var arkæologen bag fundet af Tutankhamons grav?",
+      "svar": "Howard Carter"
+    },
+    {
+      "sporgsmaal": "Hvem var den engelske konge ved sejren ved Agincourt?",
+      "svar": "Henrik 5."
+    },
+    {
+      "sporgsmaal": "Hvad hed den overordnede allierede operation der indledtes med D-dag i Normandiet?",
+      "svar": "Operation Overlord"
+    },
+    {
+      "sporgsmaal": "Hvem vendte tilbage fra Elba før de hundrede dage?",
+      "svar": "Napoleon"
+    },
+    {
+      "sporgsmaal": "Hvilke to landes fælles flåde blev besejret ved Trafalgar?",
+      "svar": "Frankrig og Spanien"
+    },
+    {
+      "sporgsmaal": "Hvad var Amundsens nationalitet?",
+      "svar": "Norsk"
+    },
+    {
+      "sporgsmaal": "Hvilket land gennemførte angrebet på Pearl Harbor?",
+      "svar": "Japan"
+    },
+    {
+      "sporgsmaal": "Hvem ledede de spartanske krigere ved Thermopylæ?",
+      "svar": "Leonidas"
+    },
+    {
+      "sporgsmaal": "Hvilken astronaut gik som nummer to på Månen?",
+      "svar": "Buzz Aldrin"
+    },
+    {
+      "sporgsmaal": "Hvem åbnede de første moderne olympiske lege som konge?",
+      "svar": "Georg 1. af Grækenland"
+    },
+    {
+      "sporgsmaal": "Hvor mange gange kredsede Gagarin om Jorden under sin første rumflyvning?",
+      "svar": "Én gang"
+    },
+    {
+      "sporgsmaal": "Hvem annoncerede DDR's nye rejseregler 9. november 1989?",
+      "svar": "Günter Schabowski"
+    },
+    {
+      "sporgsmaal": "Hvem var newzealænderen på toppen af Everest sammen med Tenzing Norgay?",
+      "svar": "Edmund Hillary"
+    },
+    {
+      "sporgsmaal": "I hvilken egyptisk dal fandt Howard Carter Tutankhamons grav?",
+      "svar": "Kongernes Dal"
+    },
+    {
+      "sporgsmaal": "Hvem var øverstkommanderende for de allierede ved invasionen i Normandiet?",
+      "svar": "Dwight D. Eisenhower"
+    },
+    {
+      "sporgsmaal": "Hvem blev engelsk konge efter sejren ved Hastings?",
+      "svar": "Vilhelm Erobreren"
+    },
+    {
+      "sporgsmaal": "Hvem nåede Sydpolen før Robert Scott?",
+      "svar": "Roald Amundsen"
+    },
+    {
+      "sporgsmaal": "Hvilken hund rejste i kredsløb med Sputnik 2?",
+      "svar": "Lajka"
+    },
+    {
+      "sporgsmaal": "Hvem var det første menneske i kredsløb om Jorden?",
+      "svar": "Jurij Gagarin"
+    },
+    {
+      "sporgsmaal": "Hvem var engelsk konge ved Magna Cartas besegling?",
+      "svar": "Johan uden Land"
+    },
+    {
+      "sporgsmaal": "Hvilken stormagt kæmpede grækerne mod ved Marathon?",
+      "svar": "Perserriget"
+    },
+    {
+      "sporgsmaal": "Hvilket land løsrev de tretten amerikanske kolonier sig fra?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvilken fransk baron grundlagde IOC?",
+      "svar": "Pierre de Coubertin"
+    },
+    {
+      "sporgsmaal": "Hvilken bygning i Paris blev stormet 14. juli 1789?",
+      "svar": "Bastillen"
+    },
+    {
+      "sporgsmaal": "Hvem affyrede de dræbende skud i Sarajevo i juni 1914?",
+      "svar": "Gavrilo Princip"
+    },
+    {
+      "sporgsmaal": "Hvem var søn af Servilia og med i sammensværgelsen mod Cæsar?",
+      "svar": "Brutus"
+    },
+    {
+      "sporgsmaal": "Hvem var sultanen med tilnavnet Erobreren ved Byzans' fald?",
+      "svar": "Mehmed 2."
+    },
+    {
+      "sporgsmaal": "Hvem satte som den første fod på Månen?",
+      "svar": "Neil Armstrong"
+    },
+    {
+      "sporgsmaal": "Hvem tvang i 1215 kong Johan til at acceptere Magna Carta – baronerne eller vikingerne?",
+      "svar": "Baronerne"
+    },
+    {
+      "sporgsmaal": "Hvem vandt trekejserslaget i 1805?",
+      "svar": "Napoleon"
+    },
+    {
+      "sporgsmaal": "Hvem var den britiske admiral, der faldt ved Trafalgar?",
+      "svar": "Horatio Nelson"
+    },
+    {
+      "sporgsmaal": "Hvad hed Lindberghs fly ved hans soloflyvning over Atlanten?",
+      "svar": "Spirit of St. Louis"
+    },
+    {
+      "sporgsmaal": "Hvem var USA's præsident under angrebet på Pearl Harbor?",
+      "svar": "Franklin D. Roosevelt"
+    },
+    {
+      "sporgsmaal": "Hvem var fransk konge ved revolutionens udbrud?",
+      "svar": "Ludvig 16."
+    },
+    {
+      "sporgsmaal": "Hvilken måned i 1989 blev grænseovergangene i Berlinmuren åbnet?",
+      "svar": "November"
+    },
+    {
+      "sporgsmaal": "Hvem ledede protestmarchen mod briternes saltmonopol?",
+      "svar": "Mahatma Gandhi"
+    },
+    {
+      "sporgsmaal": "Hvilken perserkonge stod over for Leonidas ved Thermopylæ?",
+      "svar": "Xerxes 1."
+    },
+    {
+      "sporgsmaal": "Hvem var hovedforfatter til USA's uafhængighedserklæring?",
+      "svar": "Thomas Jefferson"
+    },
+    {
+      "sporgsmaal": "På hvilken ø døde Napoleon efter nederlaget ved Waterloo?",
+      "svar": "Sankt Helena"
+    },
+    {
+      "sporgsmaal": "Hvilken dato i marts blev Julius Cæsar myrdet?",
+      "svar": "15. marts"
+    },
+    {
+      "sporgsmaal": "Hvilket rige erobrede Konstantinopel i 1453?",
+      "svar": "Det Osmanniske Rige"
+    },
+    {
+      "sporgsmaal": "Hvilket hertugdømme kom Vilhelm Erobrerens invasionshær fra i 1066?",
+      "svar": "Normandiet"
+    },
+    {
+      "sporgsmaal": "Hvem fløj Spirit of St. Louis alene over Atlanten?",
+      "svar": "Charles Lindbergh"
+    },
+    {
+      "sporgsmaal": "I hvilken by blev ærkehertug Franz Ferdinand dræbt i 1914?",
+      "svar": "Sarajevo"
+    },
+    {
+      "sporgsmaal": "Hvilken kolonimagt var Gandhis saltmarch rettet mod?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvem var den athenske strateg kendt for sejren ved Marathon?",
+      "svar": "Miltiades"
+    },
+    {
+      "sporgsmaal": "Hvilken sherpa nåede toppen af Everest sammen med Hillary i 1953?",
+      "svar": "Tenzing Norgay"
+    },
+    {
+      "sporgsmaal": "Hvilket slag i 1805 er kendt som trekejserslaget?",
+      "svar": "Austerlitz"
+    },
+    {
+      "sporgsmaal": "Hvilket langtrækkende håndvåben var de engelske bueskytter ved Agincourt berømte for?",
+      "svar": "Langbuen"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "I hvilket år fandt den første dokumenterede ankomst til Sydpolen sted?",
+      "svar": "1911"
+    },
+    {
+      "sporgsmaal": "Hvad var kodenavnet for sødelen af invasionen i Normandiet?",
+      "svar": "Operation Neptune"
+    },
+    {
+      "sporgsmaal": "På hvilken flyveplads landede Lindbergh ved Paris?",
+      "svar": "Le Bourget"
+    },
+    {
+      "sporgsmaal": "Hvilken perserkonge sendte hæren mod Marathon?",
+      "svar": "Dareios 1."
+    },
+    {
+      "sporgsmaal": "Hvilken britisk hertug førte de allierede ved Waterloo?",
+      "svar": "Wellington"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt slaget ved Thermopylæ mod Xerxes sted?",
+      "svar": "480 f.Kr."
+    },
+    {
+      "sporgsmaal": "I hvilket teaterkompleks lå salen, hvor Cæsar blev dræbt?",
+      "svar": "Pompejus' teaterkompleks"
+    },
+    {
+      "sporgsmaal": "I hvilken kystlandsby sluttede Gandhis saltmarch?",
+      "svar": "Dandi"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt stormen på Bastillen sted?",
+      "svar": "1789"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt slaget ved Agincourt sted?",
+      "svar": "1415"
+    },
+    {
+      "sporgsmaal": "Hvem blev i kredsløb under Apollo 11-landingen?",
+      "svar": "Michael Collins"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt mordet på Julius Cæsar sted?",
+      "svar": "44 f.Kr."
+    },
+    {
+      "sporgsmaal": "Hvilken britisk lord finansierede Carters udgravninger?",
+      "svar": "Lord Carnarvon"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt den første soloflyvning uden stop over Atlanten sted?",
+      "svar": "1927"
+    },
+    {
+      "sporgsmaal": "På hvilken ø ligger Pearl Harbor?",
+      "svar": "Oahu"
+    },
+    {
+      "sporgsmaal": "Hvilken sovjetisk raketfamilie blev brugt til Sputnik 1?",
+      "svar": "R-7"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt attentatet på ærkehertug Franz Ferdinand sted?",
+      "svar": "1914"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt beseglingen af Magna Carta sted?",
+      "svar": "1215"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt slaget ved Waterloo sted?",
+      "svar": "1815"
+    },
+    {
+      "sporgsmaal": "Hvem var præsident for den kontinentale kongres 4. juli 1776?",
+      "svar": "John Hancock"
+    },
+    {
+      "sporgsmaal": "Hvad hed Franz Ferdinands hustru, som også blev dræbt?",
+      "svar": "Sophie"
+    },
+    {
+      "sporgsmaal": "Hvilken russisk zar deltog ved Austerlitz?",
+      "svar": "Alexander 1."
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt den første bestigning af Everest sted?",
+      "svar": "1953"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt Berlinmurens åbning sted?",
+      "svar": "1989"
+    },
+    {
+      "sporgsmaal": "Hvad hed marmorstadionet ved OL i 1896?",
+      "svar": "Panathinaiko"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt slaget ved Marathon sted?",
+      "svar": "490 f.Kr."
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt slaget ved Trafalgar sted?",
+      "svar": "1805"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt Gagarins rumflyvning sted?",
+      "svar": "1961"
+    },
+    {
+      "sporgsmaal": "Hvem ledede den britiske Everest-ekspedition i 1953?",
+      "svar": "John Hunt"
+    },
+    {
+      "sporgsmaal": "Hvilket skib bragte Amundsens ekspedition til Antarktis?",
+      "svar": "Fram"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt åbningen af Tutankhamons grav i moderne tid sted?",
+      "svar": "1922"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt den amerikanske uafhængighedserklærings vedtagelse sted?",
+      "svar": "1776"
+    },
+    {
+      "sporgsmaal": "Hvad hed ifølge Herodot den mand der viste perserne en bjergsti uden om spartanerne?",
+      "svar": "Efialtes"
+    },
+    {
+      "sporgsmaal": "Hvilken engelsk konge faldt ved Hastings?",
+      "svar": "Harald Godwinson"
+    },
+    {
+      "sporgsmaal": "Hvilken pave annullerede Magna Carta i 1215?",
+      "svar": "Innocens 3."
+    },
+    {
+      "sporgsmaal": "Hvem var den sidste byzantinske kejser?",
+      "svar": "Konstantin 11."
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt den første Sputnik-opsendelse sted?",
+      "svar": "1957"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt Saltmarchen sted?",
+      "svar": "1930"
+    },
+    {
+      "sporgsmaal": "Hvilken langvarig konflikt var Agincourt en del af?",
+      "svar": "Hundredårskrigen"
+    },
+    {
+      "sporgsmaal": "På hvilken dato blev Bastillen stormet?",
+      "svar": "14. juli"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt angrebet på Pearl Harbor sted?",
+      "svar": "1941"
+    },
+    {
+      "sporgsmaal": "Hvad hed Nelsons flagskib ved Trafalgar?",
+      "svar": "HMS Victory"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt den første bemandede månelanding sted?",
+      "svar": "1969"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt slaget ved Hastings sted?",
+      "svar": "1066"
+    },
+    {
+      "sporgsmaal": "Hvilken grænseovergang i Berlin åbnede først om aftenen 9. november 1989?",
+      "svar": "Bornholmer Straße"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt den første moderne olympiske åbningsceremoni sted?",
+      "svar": "1896"
+    },
+    {
+      "sporgsmaal": "Hvad hed Gagarins rumfartøj?",
+      "svar": "Vostok 1"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt Konstantinopels fald til osmannerne sted?",
+      "svar": "1453"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt D-dag i Normandiet sted?",
+      "svar": "1944"
+    },
+    {
+      "sporgsmaal": "I hvilket år fandt slaget ved Austerlitz sted?",
+      "svar": "1805"
+    }
+  ]
+}

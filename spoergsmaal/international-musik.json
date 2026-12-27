@@ -1,0 +1,609 @@
+{
+  "kategori": "International musik",
+  "let": [
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Jagged Little Pill« – Alanis Morissette, Radiohead eller David Bowie?",
+      "svar": "Alanis Morissette"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »The Fame« – Lady Gaga, Radiohead eller Green Day?",
+      "svar": "Lady Gaga"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Brothers in Arms« – Dire Straits, Billy Joel eller Simon & Garfunkel?",
+      "svar": "Dire Straits"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Bridge over Troubled Water« – Paul Simon, Elton John eller Simon & Garfunkel?",
+      "svar": "Simon & Garfunkel"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Violator« – George Michael, Alanis Morissette eller Depeche Mode?",
+      "svar": "Depeche Mode"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Back in Black« – Green Day, Guns N’ Roses eller AC/DC?",
+      "svar": "AC/DC"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Appetite for Destruction« – Metallica, ABBA eller Guns N’ Roses?",
+      "svar": "Guns N’ Roses"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Purple Rain« – Pink Floyd, Prince and the Revolution eller Nirvana?",
+      "svar": "Prince and the Revolution"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Revolver« – Radiohead, Adele eller The Beatles?",
+      "svar": "The Beatles"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Lemonade« – Fleetwood Mac, Beyoncé eller U2?",
+      "svar": "Beyoncé"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Faith« – George Michael, Eagles eller Dire Straits?",
+      "svar": "George Michael"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Born in the U.S.A.« – Bruce Springsteen, Beyoncé eller Madonna?",
+      "svar": "Bruce Springsteen"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Master of Puppets« – Amy Winehouse, Metallica eller Paul Simon?",
+      "svar": "Metallica"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Nevermind« – Queen, Michael Jackson eller Nirvana?",
+      "svar": "Nirvana"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »True Blue« – Beyoncé, Madonna eller Pink Floyd?",
+      "svar": "Madonna"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »News of the World« – Queen, Pink Floyd eller Bruce Springsteen?",
+      "svar": "Queen"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Ride the Lightning« – Metallica, Blondie eller David Bowie?",
+      "svar": "Metallica"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »The Dark Side of the Moon« – Pink Floyd, Bruce Springsteen eller Madonna?",
+      "svar": "Pink Floyd"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Hotel California« – Eagles, Metallica eller Joni Mitchell?",
+      "svar": "Eagles"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Thriller« – Nirvana, Michael Jackson eller Beyoncé?",
+      "svar": "Michael Jackson"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Hunky Dory« – David Bowie, Simon & Garfunkel eller Radiohead?",
+      "svar": "David Bowie"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »OK Computer« – Prince and the Revolution, Beyoncé eller Radiohead?",
+      "svar": "Radiohead"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »A Night at the Opera« – Queen, Bruce Springsteen eller Adele?",
+      "svar": "Queen"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »The Joshua Tree« – U2, Nirvana eller Taylor Swift?",
+      "svar": "U2"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »1989« – The Beatles, Taylor Swift eller Queen?",
+      "svar": "Taylor Swift"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Back to Black« – Coldplay, Eagles eller Amy Winehouse?",
+      "svar": "Amy Winehouse"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Graceland« – Billy Joel, Red Hot Chili Peppers eller Paul Simon?",
+      "svar": "Paul Simon"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »In Utero« – Nirvana, Fleetwood Mac eller The Beatles?",
+      "svar": "Nirvana"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Goodbye Yellow Brick Road« – ABBA, Elton John eller David Bowie?",
+      "svar": "Elton John"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »21« – Taylor Swift, Adele eller Madonna?",
+      "svar": "Adele"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Abbey Road« – Michael Jackson, Taylor Swift eller The Beatles?",
+      "svar": "The Beatles"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Help!« – Adele, Fleetwood Mac eller The Beatles?",
+      "svar": "The Beatles"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Parallel Lines« – Blondie, Simon & Garfunkel eller Eagles?",
+      "svar": "Blondie"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »25« – U2, Adele eller Pink Floyd?",
+      "svar": "Adele"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Fearless« – Pink Floyd, Adele eller Taylor Swift?",
+      "svar": "Taylor Swift"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Like a Virgin« – The Beatles, Madonna eller Adele?",
+      "svar": "Madonna"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »The Wall« – Queen, Pink Floyd eller Taylor Swift?",
+      "svar": "Pink Floyd"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Arrival« – ABBA, Billy Joel eller Green Day?",
+      "svar": "ABBA"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »American Idiot« – Red Hot Chili Peppers, Green Day eller Billy Joel?",
+      "svar": "Green Day"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Achtung Baby« – U2, Michael Jackson eller Queen?",
+      "svar": "U2"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Born to Run« – Fleetwood Mac, Bruce Springsteen eller Michael Jackson?",
+      "svar": "Bruce Springsteen"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »The Stranger« – Billy Joel, AC/DC eller Coldplay?",
+      "svar": "Billy Joel"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Let’s Dance« – David Bowie, Depeche Mode eller Eagles?",
+      "svar": "David Bowie"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Blue« – Alanis Morissette, Blondie eller Joni Mitchell?",
+      "svar": "Joni Mitchell"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Californication« – Coldplay, Red Hot Chili Peppers eller Green Day?",
+      "svar": "Red Hot Chili Peppers"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Rumours« – Fleetwood Mac, Michael Jackson eller Queen?",
+      "svar": "Fleetwood Mac"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Bad« – Queen, Michael Jackson eller Taylor Swift?",
+      "svar": "Michael Jackson"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Parachutes« – Coldplay, Green Day eller Elton John?",
+      "svar": "Coldplay"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »Super Trouper« – Joni Mitchell, Metallica eller ABBA?",
+      "svar": "ABBA"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstner eller gruppe udgav albummet »The Bends« – David Bowie, Radiohead eller Dire Straits?",
+      "svar": "Radiohead"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "På hvilket studiealbum af Nirvana fra 1993 finder man »Heart-Shaped Box«?",
+      "svar": "In Utero"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Bruce Springsteen fra 1975 finder man »Thunder Road«?",
+      "svar": "Born to Run"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af U2 fra 1987 finder man »With or Without You«?",
+      "svar": "The Joshua Tree"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Adele fra 2015 finder man »Hello«?",
+      "svar": "25"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Eagles fra 1976 finder man »New Kid in Town«?",
+      "svar": "Hotel California"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Red Hot Chili Peppers fra 1999 finder man »Scar Tissue«?",
+      "svar": "Californication"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Green Day fra 2004 finder man »Boulevard of Broken Dreams«?",
+      "svar": "American Idiot"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af AC/DC fra 1980 finder man »Hells Bells«?",
+      "svar": "Back in Black"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af David Bowie fra 1971 finder man »Life on Mars?«?",
+      "svar": "Hunky Dory"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Queen fra 1975 finder man »Bohemian Rhapsody«?",
+      "svar": "A Night at the Opera"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af George Michael fra 1987 finder man »Father Figure«?",
+      "svar": "Faith"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af ABBA fra 1976 finder man »Dancing Queen«?",
+      "svar": "Arrival"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Pink Floyd fra 1979 finder man »Comfortably Numb«?",
+      "svar": "The Wall"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Radiohead fra 1997 finder man »Karma Police«?",
+      "svar": "OK Computer"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Simon & Garfunkel fra 1970 finder man »The Boxer«?",
+      "svar": "Bridge over Troubled Water"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af The Beatles fra 1966 finder man »Eleanor Rigby«?",
+      "svar": "Revolver"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Dire Straits fra 1985 finder man »Money for Nothing«?",
+      "svar": "Brothers in Arms"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Depeche Mode fra 1990 finder man »Enjoy the Silence«?",
+      "svar": "Violator"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Michael Jackson fra 1987 finder man »Smooth Criminal«?",
+      "svar": "Bad"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Beyoncé fra 2016 finder man »Formation«?",
+      "svar": "Lemonade"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Queen fra 1977 finder man »We Will Rock You«?",
+      "svar": "News of the World"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Madonna fra 1984 finder man »Material Girl«?",
+      "svar": "Like a Virgin"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Joni Mitchell fra 1971 finder man »A Case of You«?",
+      "svar": "Blue"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af The Beatles fra 1965 finder man »Yesterday«?",
+      "svar": "Help!"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Paul Simon fra 1986 finder man »You Can Call Me Al«?",
+      "svar": "Graceland"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Radiohead fra 1995 finder man »Fake Plastic Trees«?",
+      "svar": "The Bends"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Fleetwood Mac fra 1977 finder man »Dreams«?",
+      "svar": "Rumours"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Madonna fra 1986 finder man »La Isla Bonita«?",
+      "svar": "True Blue"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Amy Winehouse fra 2006 finder man »Rehab«?",
+      "svar": "Back to Black"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Pink Floyd fra 1973 finder man »Money«?",
+      "svar": "The Dark Side of the Moon"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Metallica fra 1986 finder man »Battery«?",
+      "svar": "Master of Puppets"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Blondie fra 1978 finder man »Heart of Glass«?",
+      "svar": "Parallel Lines"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af U2 fra 1991 finder man »One«?",
+      "svar": "Achtung Baby"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Bruce Springsteen fra 1984 finder man »Dancing in the Dark«?",
+      "svar": "Born in the U.S.A."
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Lady Gaga fra 2008 finder man »Poker Face«?",
+      "svar": "The Fame"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Prince and the Revolution fra 1984 finder man »When Doves Cry«?",
+      "svar": "Purple Rain"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Adele fra 2011 finder man »Rolling in the Deep«?",
+      "svar": "21"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Billy Joel fra 1977 finder man »Vienna«?",
+      "svar": "The Stranger"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af ABBA fra 1980 finder man »The Winner Takes It All«?",
+      "svar": "Super Trouper"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Elton John fra 1973 finder man »Bennie and the Jets«?",
+      "svar": "Goodbye Yellow Brick Road"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Nirvana fra 1991 finder man »Smells Like Teen Spirit«?",
+      "svar": "Nevermind"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af David Bowie fra 1983 finder man »China Girl«?",
+      "svar": "Let’s Dance"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Alanis Morissette fra 1995 finder man »Ironic«?",
+      "svar": "Jagged Little Pill"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Taylor Swift fra 2014 finder man »Blank Space«?",
+      "svar": "1989"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Taylor Swift fra 2008 finder man »Love Story«?",
+      "svar": "Fearless"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Guns N’ Roses fra 1987 finder man »Sweet Child o’ Mine«?",
+      "svar": "Appetite for Destruction"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af The Beatles fra 1969 finder man »Come Together«?",
+      "svar": "Abbey Road"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Michael Jackson fra 1982 finder man »Billie Jean«?",
+      "svar": "Thriller"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Coldplay fra 2000 finder man »Yellow«?",
+      "svar": "Parachutes"
+    },
+    {
+      "sporgsmaal": "På hvilket studiealbum af Metallica fra 1984 finder man »Fade to Black«?",
+      "svar": "Ride the Lightning"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "I hvilket år udgav Blondie albummet »Parallel Lines«?",
+      "svar": "1978"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav AC/DC albummet »Back in Black«?",
+      "svar": "1980"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Depeche Mode albummet »Violator«?",
+      "svar": "1990"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav David Bowie albummet »Let’s Dance«?",
+      "svar": "1983"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Red Hot Chili Peppers albummet »Californication«?",
+      "svar": "1999"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Simon & Garfunkel albummet »Bridge over Troubled Water«?",
+      "svar": "1970"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Nirvana albummet »In Utero«?",
+      "svar": "1993"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Paul Simon albummet »Graceland«?",
+      "svar": "1986"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Bruce Springsteen albummet »Born in the U.S.A.«?",
+      "svar": "1984"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Radiohead albummet »The Bends«?",
+      "svar": "1995"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Guns N’ Roses albummet »Appetite for Destruction«?",
+      "svar": "1987"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Beyoncé albummet »Lemonade«?",
+      "svar": "2016"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Eagles albummet »Hotel California«?",
+      "svar": "1976"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Queen albummet »A Night at the Opera«?",
+      "svar": "1975"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav The Beatles albummet »Revolver«?",
+      "svar": "1966"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav David Bowie albummet »Hunky Dory«?",
+      "svar": "1971"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Michael Jackson albummet »Bad«?",
+      "svar": "1987"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Adele albummet »21«?",
+      "svar": "2011"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav U2 albummet »The Joshua Tree«?",
+      "svar": "1987"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Elton John albummet »Goodbye Yellow Brick Road«?",
+      "svar": "1973"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav ABBA albummet »Super Trouper«?",
+      "svar": "1980"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Fleetwood Mac albummet »Rumours«?",
+      "svar": "1977"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Metallica albummet »Master of Puppets«?",
+      "svar": "1986"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Metallica albummet »Ride the Lightning«?",
+      "svar": "1984"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Dire Straits albummet »Brothers in Arms«?",
+      "svar": "1985"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Bruce Springsteen albummet »Born to Run«?",
+      "svar": "1975"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav The Beatles albummet »Help!«?",
+      "svar": "1965"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Radiohead albummet »OK Computer«?",
+      "svar": "1997"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Joni Mitchell albummet »Blue«?",
+      "svar": "1971"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Queen albummet »News of the World«?",
+      "svar": "1977"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Taylor Swift albummet »Fearless«?",
+      "svar": "2008"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Coldplay albummet »Parachutes«?",
+      "svar": "2000"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Michael Jackson albummet »Thriller«?",
+      "svar": "1982"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Billy Joel albummet »The Stranger«?",
+      "svar": "1977"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Pink Floyd albummet »The Wall«?",
+      "svar": "1979"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Madonna albummet »Like a Virgin«?",
+      "svar": "1984"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Alanis Morissette albummet »Jagged Little Pill«?",
+      "svar": "1995"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Nirvana albummet »Nevermind«?",
+      "svar": "1991"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Taylor Swift albummet »1989«?",
+      "svar": "2014"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Amy Winehouse albummet »Back to Black«?",
+      "svar": "2006"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Madonna albummet »True Blue«?",
+      "svar": "1986"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Prince and the Revolution albummet »Purple Rain«?",
+      "svar": "1984"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Pink Floyd albummet »The Dark Side of the Moon«?",
+      "svar": "1973"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Adele albummet »25«?",
+      "svar": "2015"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Green Day albummet »American Idiot«?",
+      "svar": "2004"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav George Michael albummet »Faith«?",
+      "svar": "1987"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav ABBA albummet »Arrival«?",
+      "svar": "1976"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav The Beatles albummet »Abbey Road«?",
+      "svar": "1969"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav U2 albummet »Achtung Baby«?",
+      "svar": "1991"
+    },
+    {
+      "sporgsmaal": "I hvilket år udgav Lady Gaga albummet »The Fame«?",
+      "svar": "2008"
+    }
+  ]
+}

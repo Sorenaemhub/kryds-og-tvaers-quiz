@@ -1,0 +1,609 @@
+{
+  "kategori": "Disney",
+  "let": [
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2008 møder vi den hvide søgerobot der leder efter planteliv – Op, WALL-E eller De Utrolige?",
+      "svar": "WALL-E"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2010 møder vi kamæleonen der bor i tårnet – Atlantis – Det forsvundne rige, To på flugt eller Prinsessen og frøen?",
+      "svar": "To på flugt"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1977 møder vi den kvindelige redningsmus – Aristocats, Robin Hood eller Bernard og Bianca?",
+      "svar": "Bernard og Bianca"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1953 møder vi kaptajnen med en krog som hånd – Mads og Mikkel, Peter Pan eller Tornerose?",
+      "svar": "Peter Pan"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2014 møder vi den hvide oppustelige sundhedsrobot – Big Hero 6, Frost eller Bjørne Brødre?",
+      "svar": "Big Hero 6"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1973 møder vi bjørnen der hjælper ræven – Junglebogen, Robin Hood eller Bambi?",
+      "svar": "Robin Hood"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2007 møder vi rotten der vil være kok i Paris – Ratatouille, Raya og den sidste drage eller Toy Story?",
+      "svar": "Ratatouille"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1992 møder vi Jasmins tiger – Herkules, Lady og Vagabonden eller Aladdin?",
+      "svar": "Aladdin"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1994 møder vi Simbas far – Klokkeren fra Notre Dame, Pinocchio eller Løvernes Konge?",
+      "svar": "Løvernes Konge"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2020 møder vi jazzpianisten med efternavnet Gardner – Lilo & Stitch, De Utrolige eller Sjæl?",
+      "svar": "Sjæl"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2004 møder vi superhelten der som civil hedder Bob Parr – De Utrolige, Op eller Monsters, Inc.?",
+      "svar": "De Utrolige"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1991 møder vi den fortryllede lysestage – Pinocchio, Tarzan eller Skønheden og Udyret?",
+      "svar": "Skønheden og Udyret"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2012 møder vi den rødhårede skotske prinsesse med buen – Vaiana, Modig eller Vilde Rolf?",
+      "svar": "Modig"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1981 møder vi ræven der bliver ven med en jagthund – Askepot, Herkules eller Mads og Mikkel?",
+      "svar": "Mads og Mikkel"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2021 møder vi pigen med briller i familien Madrigal – Encanto, Find Nemo eller Vaiana?",
+      "svar": "Encanto"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2002 møder vi rumvæsenet med forsøgsnummer 626 – Græsrødderne, De Utrolige eller Lilo & Stitch?",
+      "svar": "Lilo & Stitch"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2003 møder vi den unge mand der bliver forvandlet til en bjørn – Atlantis – Det forsvundne rige, Bjørne Brødre eller Vilde Rolf?",
+      "svar": "Bjørne Brødre"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1963 møder vi troldmanden der underviser Arthur – Sværdet i stenen, Mads og Mikkel eller Bambi?",
+      "svar": "Sværdet i stenen"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2009 møder vi servitricen der drømmer om egen restaurant – Prinsessen og frøen, Kejserens nye flip eller Find Nemo?",
+      "svar": "Prinsessen og frøen"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2009 møder vi den gamle mand der flyver med sit hus – Raya og den sidste drage, Kejserens nye flip eller Op?",
+      "svar": "Op"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2006 møder vi den røde racerbil med nummer 95 – Biler, Coco eller Vaiana?",
+      "svar": "Biler"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1959 møder vi prinsessen der stikker sig på en ten – Pocahontas, Tornerose eller 101 dalmatinere (Hund og hund imellem)?",
+      "svar": "Tornerose"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1997 møder vi den blåflammede gud i underverdenen – Herkules, Mads og Mikkel eller Aladdin?",
+      "svar": "Herkules"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2003 møder vi klovnfisken der leder efter sin søn – Find Nemo, Prinsessen og frøen eller Modig?",
+      "svar": "Find Nemo"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1998 møder vi den lille røde drage – Mulan, Bambi eller Tarzan?",
+      "svar": "Mulan"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2017 møder vi drengen der vil være musiker i De dødes land – Encanto, Atlantis – Det forsvundne rige eller Coco?",
+      "svar": "Coco"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1998 møder vi opfindermyren der søger hjælp hos cirkusinsekter – Bjørne Brødre, Græsrødderne eller Sjæl?",
+      "svar": "Græsrødderne"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1995 møder vi vaskebjørnen der er ven med høvdingens datter – Mulan, Mads og Mikkel eller Pocahontas?",
+      "svar": "Pocahontas"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2000 møder vi kejseren der bliver forvandlet til en lama – Modig, Biler eller Kejserens nye flip?",
+      "svar": "Kejserens nye flip"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1967 møder vi panteren der hjælper Mowgli – Junglebogen, Bernard og Bianca eller Herkules?",
+      "svar": "Junglebogen"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1951 møder vi den smilende kat der kan forsvinde – Alice i Eventyrland, Klokkeren fra Notre Dame eller Aristocats?",
+      "svar": "Alice i Eventyrland"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2016 møder vi kaninbetjenten med efternavnet Hopps – Big Hero 6, Zootropolis eller Prinsessen og frøen?",
+      "svar": "Zootropolis"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2016 møder vi halvguden med den magiske fiskekrog – Vaiana, Biler eller Find Nemo?",
+      "svar": "Vaiana"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1950 møder vi den onde stedmor med titlen Lady – Askepot, Aladdin eller Løvernes Konge?",
+      "svar": "Askepot"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2001 møder vi sprogforskeren med efternavnet Thatch – Modig, Frost eller Atlantis – Det forsvundne rige?",
+      "svar": "Atlantis – Det forsvundne rige"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1940 møder vi den lille fårekylling med paraply – Pinocchio, Dumbo eller Lady og Vagabonden?",
+      "svar": "Pinocchio"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1999 møder vi gorillahunnen der adopterer et menneskebarn – Dumbo, Skønheden og Udyret eller Tarzan?",
+      "svar": "Tarzan"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1989 møder vi krabben der arbejder for kong Triton – Aristocats, Lady og Vagabonden eller Den lille havfrue?",
+      "svar": "Den lille havfrue"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1942 møder vi kaninen der stamper med foden – Pocahontas, Bambi eller Tornerose?",
+      "svar": "Bambi"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2012 møder vi den lille racerkører med efternavnet von Schweetz – Vilde Rolf, Monsters, Inc. eller Encanto?",
+      "svar": "Vilde Rolf"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1996 møder vi klokkeren der bor i katedralen – Klokkeren fra Notre Dame, Aristocats eller Tarzan?",
+      "svar": "Klokkeren fra Notre Dame"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2013 møder vi snemanden der drømmer om sommer – Find Nemo, De Utrolige eller Frost?",
+      "svar": "Frost"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2001 møder vi den grønne enøjede ven af Sulley – Monsters, Inc., Encanto eller Big Hero 6?",
+      "svar": "Monsters, Inc."
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1970 møder vi den hvide killing med lyserød sløjfe – Tarzan, Tornerose eller Aristocats?",
+      "svar": "Aristocats"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 2021 møder vi den blå vanddrage – Biler, Raya og den sidste drage eller Bjørne Brødre?",
+      "svar": "Raya og den sidste drage"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1961 møder vi kvinden der vil sy en pels af dalmatinere – Mads og Mikkel, Askepot eller 101 dalmatinere (Hund og hund imellem)?",
+      "svar": "101 dalmatinere (Hund og hund imellem)"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1955 møder vi cocker spanielen der spiser spaghetti – Løvernes Konge, Lady og Vagabonden eller Peter Pan?",
+      "svar": "Lady og Vagabonden"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1941 møder vi musen der hjælper den flyvende elefant – Den lille havfrue, 101 dalmatinere (Hund og hund imellem) eller Dumbo?",
+      "svar": "Dumbo"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney-film fra 1937 optræder syv dværge?",
+      "svar": "Snehvide og de syv dværge"
+    },
+    {
+      "sporgsmaal": "I hvilken Disney- eller Pixar-film fra 1995 møder vi cowboydukken med en snor i ryggen – Vaiana, Toy Story eller Big Hero 6?",
+      "svar": "Toy Story"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvilket dyr er Mikkel i Mads og Mikkel?",
+      "svar": "En ræv"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den blåflammede gud i underverdenen i »Herkules«?",
+      "svar": "Hades"
+    },
+    {
+      "sporgsmaal": "Hvad hedder kaninen der stamper med foden i »Bambi«?",
+      "svar": "Stampe (Thumper)"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den onde stedmor med titlen Lady i »Askepot«?",
+      "svar": "Lady Tremaine"
+    },
+    {
+      "sporgsmaal": "Hvilken slags insekt er Flik i Græsrødderne?",
+      "svar": "En myre"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den rødhårede skotske prinsesse med buen i »Modig (Brave)«?",
+      "svar": "Merida"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den smilende kat der kan forsvinde i »Alice i Eventyrland«?",
+      "svar": "Filurkatten"
+    },
+    {
+      "sporgsmaal": "Hvad hedder pigen som Bernard og Bianca skal redde i filmen fra 1977?",
+      "svar": "Penny"
+    },
+    {
+      "sporgsmaal": "Hvad hedder fårekyllingen der er Pinocchios samvittighed i den danske udgave?",
+      "svar": "Jesper Fårekylling"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den hvide oppustelige sundhedsrobot i »Big Hero 6«?",
+      "svar": "Baymax"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den gamle mand der flyver med sit hus i »Op (Up)«?",
+      "svar": "Carl Fredricksen"
+    },
+    {
+      "sporgsmaal": "Hvad hedder bjørnen der hjælper ræven i »Robin Hood«?",
+      "svar": "Lille John"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den blå vanddrage i »Raya og den sidste drage«?",
+      "svar": "Sisu"
+    },
+    {
+      "sporgsmaal": "Hvad hedder kejseren der bliver forvandlet til en lama i »Kejserens nye flip«?",
+      "svar": "Kuzco"
+    },
+    {
+      "sporgsmaal": "Hvad hedder snemanden i den engelske originaludgave af Frost?",
+      "svar": "Olaf"
+    },
+    {
+      "sporgsmaal": "Hvad hedder cowboydukken med en snor i ryggen i »Toy Story«?",
+      "svar": "Woody"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den hvide søgerobot der leder efter planteliv i »WALL-E«?",
+      "svar": "EVE"
+    },
+    {
+      "sporgsmaal": "Hvad hedder kaninbetjenten med efternavnet Hopps i »Zootropolis«?",
+      "svar": "Judy"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den hvide killing med lyserød sløjfe i »Aristocats«?",
+      "svar": "Marie"
+    },
+    {
+      "sporgsmaal": "Hvad hedder servitricen der drømmer om egen restaurant i »Prinsessen og frøen«?",
+      "svar": "Tiana"
+    },
+    {
+      "sporgsmaal": "Hvad hedder kaptajnen med en krog som hånd i »Peter Pan«?",
+      "svar": "Kaptajn Klo"
+    },
+    {
+      "sporgsmaal": "Hvad hedder musen der hjælper den flyvende elefant i »Dumbo«?",
+      "svar": "Timothy"
+    },
+    {
+      "sporgsmaal": "Hvad hedder superhelten der som civil hedder Bob Parr i »De Utrolige«?",
+      "svar": "Mr. Incredible"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den grønne enøjede ven af Sulley i »Monsters, Inc.«?",
+      "svar": "Mike Wazowski"
+    },
+    {
+      "sporgsmaal": "Hvad hedder rotten der vil være kok i Paris i »Ratatouille«?",
+      "svar": "Remy"
+    },
+    {
+      "sporgsmaal": "Hvad hedder sprogforskeren med efternavnet Thatch i »Atlantis – Det forsvundne rige«?",
+      "svar": "Milo"
+    },
+    {
+      "sporgsmaal": "Hvad hedder drengen der vil være musiker i De dødes land i »Coco«?",
+      "svar": "Miguel"
+    },
+    {
+      "sporgsmaal": "Hvad hedder troldmanden der underviser Arthur i »Sværdet i stenen«?",
+      "svar": "Merlin"
+    },
+    {
+      "sporgsmaal": "Hvad er Stitchs forsøgsnummer i Lilo & Stitch?",
+      "svar": "626"
+    },
+    {
+      "sporgsmaal": "Hvad hedder vaskebjørnen der er ven med høvdingens datter i »Pocahontas«?",
+      "svar": "Meeko"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den unge mand der bliver forvandlet til en bjørn i »Bjørne Brødre«?",
+      "svar": "Kenai"
+    },
+    {
+      "sporgsmaal": "Hvad hedder jazzpianisten med efternavnet Gardner i »Sjæl (Soul)«?",
+      "svar": "Joe"
+    },
+    {
+      "sporgsmaal": "Hvad hedder panteren der hjælper Mowgli i »Junglebogen«?",
+      "svar": "Bagheera"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den fortryllede lysestage i »Skønheden og Udyret«?",
+      "svar": "Lumière"
+    },
+    {
+      "sporgsmaal": "Hvad hedder Simbas far i »Løvernes Konge«?",
+      "svar": "Mufasa"
+    },
+    {
+      "sporgsmaal": "Hvad hedder gorillahunnen der adopterer et menneskebarn i »Tarzan«?",
+      "svar": "Kala"
+    },
+    {
+      "sporgsmaal": "Hvilket efternavn har den lille racerkører Vanellope i Wreck-It Ralph?",
+      "svar": "von Schweetz"
+    },
+    {
+      "sporgsmaal": "Hvad hedder Jasmins tiger i »Aladdin«?",
+      "svar": "Rajah"
+    },
+    {
+      "sporgsmaal": "Hvad hedder halvguden med den magiske fiskekrog i »Vaiana«?",
+      "svar": "Maui"
+    },
+    {
+      "sporgsmaal": "Hvilken hunderace er Lady i Lady og Vagabonden?",
+      "svar": "Cocker spaniel"
+    },
+    {
+      "sporgsmaal": "Hvad hedder kamæleonen der bor i tårnet i »To på flugt«?",
+      "svar": "Pascal"
+    },
+    {
+      "sporgsmaal": "Hvad hedder pigen med briller i familien Madrigal i »Encanto«?",
+      "svar": "Mirabel"
+    },
+    {
+      "sporgsmaal": "Hvad hedder prinsessen der stikker sig på en ten i »Tornerose«?",
+      "svar": "Aurora"
+    },
+    {
+      "sporgsmaal": "Hvad hedder klovnfisken der leder efter sin søn i »Find Nemo«?",
+      "svar": "Marlin"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den røde racerbil med nummer 95 i »Biler«?",
+      "svar": "Lynet McQueen"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den lille røde drage i »Mulan«?",
+      "svar": "Mushu"
+    },
+    {
+      "sporgsmaal": "Hvad hedder krabben der arbejder for kong Triton i »Den lille havfrue«?",
+      "svar": "Sebastian"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den gnavne dværg fra Snehvide på engelsk?",
+      "svar": "Grumpy"
+    },
+    {
+      "sporgsmaal": "Hvad hedder klokkeren der bor i katedralen i »Klokkeren fra Notre Dame«?",
+      "svar": "Quasimodo"
+    },
+    {
+      "sporgsmaal": "Hvad hedder kvinden der vil sy en pels af dalmatinere i »101 dalmatinere (Hund og hund imellem)«?",
+      "svar": "Cruella de Vil"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Toy Story« verdenspremiere?",
+      "svar": "1995"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Alice i Eventyrland« verdenspremiere?",
+      "svar": "1951"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Mads og Mikkel« verdenspremiere?",
+      "svar": "1981"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Herkules« verdenspremiere?",
+      "svar": "1997"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Peter Pan« verdenspremiere?",
+      "svar": "1953"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Ratatouille« verdenspremiere?",
+      "svar": "2007"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Pocahontas« verdenspremiere?",
+      "svar": "1995"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Modig (Brave)« verdenspremiere?",
+      "svar": "2012"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »De Utrolige« verdenspremiere?",
+      "svar": "2004"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Askepot« verdenspremiere?",
+      "svar": "1950"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Bjørne Brødre« verdenspremiere?",
+      "svar": "2003"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Løvernes Konge« verdenspremiere?",
+      "svar": "1994"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Snehvide og de syv dværge« verdenspremiere?",
+      "svar": "1937"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Encanto« verdenspremiere?",
+      "svar": "2021"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Zootropolis« verdenspremiere?",
+      "svar": "2016"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Raya og den sidste drage« verdenspremiere?",
+      "svar": "2021"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Coco« verdenspremiere?",
+      "svar": "2017"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Lady og Vagabonden« verdenspremiere?",
+      "svar": "1955"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Mulan« verdenspremiere?",
+      "svar": "1998"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Tarzan« verdenspremiere?",
+      "svar": "1999"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Frost« verdenspremiere?",
+      "svar": "2013"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Dumbo« verdenspremiere?",
+      "svar": "1941"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Prinsessen og frøen« verdenspremiere?",
+      "svar": "2009"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Aristocats« verdenspremiere?",
+      "svar": "1970"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Pinocchio« verdenspremiere?",
+      "svar": "1940"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Lilo & Stitch« verdenspremiere?",
+      "svar": "2002"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Klokkeren fra Notre Dame« verdenspremiere?",
+      "svar": "1996"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Sjæl (Soul)« verdenspremiere?",
+      "svar": "2020"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Monsters, Inc.« verdenspremiere?",
+      "svar": "2001"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Kejserens nye flip« verdenspremiere?",
+      "svar": "2000"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Sværdet i stenen« verdenspremiere?",
+      "svar": "1963"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Bambi« verdenspremiere?",
+      "svar": "1942"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »To på flugt« verdenspremiere?",
+      "svar": "2010"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Biler« verdenspremiere?",
+      "svar": "2006"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Bernard og Bianca« verdenspremiere?",
+      "svar": "1977"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Op (Up)« verdenspremiere?",
+      "svar": "2009"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Find Nemo« verdenspremiere?",
+      "svar": "2003"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Junglebogen« verdenspremiere?",
+      "svar": "1967"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Atlantis – Det forsvundne rige« verdenspremiere?",
+      "svar": "2001"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Big Hero 6« verdenspremiere?",
+      "svar": "2014"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »101 dalmatinere (Hund og hund imellem)« verdenspremiere?",
+      "svar": "1961"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Robin Hood« verdenspremiere?",
+      "svar": "1973"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Skønheden og Udyret« verdenspremiere?",
+      "svar": "1991"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Tornerose« verdenspremiere?",
+      "svar": "1959"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »WALL-E« verdenspremiere?",
+      "svar": "2008"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Vaiana« verdenspremiere?",
+      "svar": "2016"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Vilde Rolf« verdenspremiere?",
+      "svar": "2012"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Aladdin« verdenspremiere?",
+      "svar": "1992"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Den lille havfrue« verdenspremiere?",
+      "svar": "1989"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik den animerede film »Græsrødderne« verdenspremiere?",
+      "svar": "1998"
+    }
+  ]
+}

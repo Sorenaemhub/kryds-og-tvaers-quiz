@@ -138,3 +138,51 @@ test(
     assert.deepEqual(errors, []);
   },
 );
+
+test("Ejerbank – alle kategorier i værtsrummet og nyt valg efter genindlæsning", async (t) => {
+  const { local: serve } = await import("../scripts/local.js");
+  const { bank } = await import("../scripts/bank.js");
+  const { pin } = await import("./fixture.js");
+  const owner = bank(true);
+  const { mf, url } = await serve(8831, true, undefined, { HOST_PIN: pin });
+  t.after(() => mf.dispose());
+  const browser = await chromium.launch();
+  t.after(() => browser.close());
+  const h = await browser.newPage({
+    viewport: { width: 320, height: 680 },
+    isMobile: true,
+    hasTouch: true,
+  });
+  h.setDefaultTimeout(8000);
+  await h.goto(url);
+  await h.getByRole("button", { name: "Opret spil" }).click();
+  await approve(h);
+  const choices = h.getByLabel("Kategori 1", { exact: true });
+  await choices.waitFor();
+  const names = owner.categories.map((c) => c.kategori);
+  for (let i = 1; i <= 9; i++) {
+    assert.deepEqual(
+      await h
+        .getByLabel("Kategori " + i, { exact: true })
+        .locator("option")
+        .allTextContents(),
+      names,
+    );
+  }
+  const last = owner.categories.at(-1);
+  await choices.selectOption({ label: last.kategori });
+  const tile = h.locator(".tile").first();
+  await tile.getByText(last.kategori, { exact: true }).waitFor();
+  await h.reload();
+  await tile.getByText(last.kategori, { exact: true }).waitFor();
+  assert.equal(await choices.inputValue(), last.kategori);
+  const counts = await h
+    .getByLabel("Niveau 1", { exact: true })
+    .locator("option")
+    .allTextContents();
+  assert.deepEqual(counts, [
+    "let · " + last.let.length,
+    "middel · " + last.middel.length,
+    "svær · " + last.svaer.length,
+  ]);
+});

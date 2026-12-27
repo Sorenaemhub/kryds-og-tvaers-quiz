@@ -822,8 +822,8 @@ function render() {
       .find((n) => (n.getAttribute("aria-label") || n.textContent) === focus)
       ?.focus({ preventScroll: true });
 }
-if (config.mode === "local") document.title += " · Testbank";
-status.textContent = config.mode === "local" ? "Lokal testbank" : "Quiz";
+if (config.mode === "local") document.title += " · Lokal";
+status.textContent = config.mode === "local" ? "Lokalt spil" : "Quiz";
 if (gameId && !/^[a-f0-9]{64}$/.test(gameId))
   err.textContent = "Ugyldigt deltagerlink.";
 else if (!gameId) home();

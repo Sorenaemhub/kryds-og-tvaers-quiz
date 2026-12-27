@@ -1,0 +1,609 @@
+{
+  "kategori": "Danske film",
+  "let": [
+    {
+      "sporgsmaal": "Hvem spiller Johannes i Carl Th. Dreyers Ordet?",
+      "svar": "Preben Lerdorff Rye"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller spiller Elin i Kundskabens træ – Eva Gram Schjoldager eller Sofie Gråbøl?",
+      "svar": "Eva Gram Schjoldager"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Robert Hansen i »Frygtelig lykkelig« fra 2008 – Jakob Cedergren, Roland Møller eller Pierce Brosnan?",
+      "svar": "Jakob Cedergren"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Carl Leopold Rasmussen i »Under sandet« fra 2015 – Roland Møller, Ghita Nørby eller Sidse Babett Knudsen?",
+      "svar": "Roland Møller"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespillerinde har titelrollen i Baronessen fra benzintanken – Ghita Nørby eller Meryl Streep?",
+      "svar": "Ghita Nørby"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Carsten i »Drabet« fra 2005 – Fares Fares, Jesper Christensen eller Lars Simonsen?",
+      "svar": "Jesper Christensen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Christoffer i »Arven« fra 2003 – Pierce Brosnan, Ulrich Thomsen eller Jesper Christensen?",
+      "svar": "Ulrich Thomsen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Kaj i »Bænken« fra 2000 – Eva Gram Schjoldager, Pierce Brosnan eller Jesper Christensen?",
+      "svar": "Jesper Christensen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Philip i »Den skaldede frisør« fra 2012 – Anders W. Berthelsen, Søren Pilmark eller Pierce Brosnan?",
+      "svar": "Pierce Brosnan"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse skuespillere havde en hovedrolle i De røde heste fra 1950 – Poul Reichhardt, Mads Mikkelsen eller Dirch Passer?",
+      "svar": "Poul Reichhardt"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespillerinde debuterede i Kærlighedens smerte i 1992 – Anne Louise Hassing eller Sofie Gråbøl?",
+      "svar": "Anne Louise Hassing"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Ludvig Kahlen i »Bastarden« fra 2023 – Mads Mikkelsen, Trine Dyrholm eller Stéphane Audran?",
+      "svar": "Mads Mikkelsen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Flammen i »Flammen & Citronen« fra 2008 – Sidse Babett Knudsen, Thure Lindhardt eller Anne Louise Hassing?",
+      "svar": "Thure Lindhardt"
+    },
+    {
+      "sporgsmaal": "Hvilken komiker optræder i Soldaterkammerater fra 1958 – Dirch Passer eller Casper Christensen?",
+      "svar": "Dirch Passer"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Sarah i »Brødre« fra 2004 – Roland Møller, Connie Nielsen eller Pilou Asbæk?",
+      "svar": "Connie Nielsen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Gudrun Fiil i »Hvidstengruppen« fra 2012 – Nikolaj Coster-Waldau, Thomas Bo Larsen eller Bodil Jørgensen?",
+      "svar": "Bodil Jørgensen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Jonas i »Kærlighed på film« fra 2007 – Kim Bodnia, Eva Gram Schjoldager eller Anders W. Berthelsen?",
+      "svar": "Anders W. Berthelsen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Frank i »Klovn – The Movie« fra 2010 – Pilou Asbæk, Frank Hvam eller Ove Sprogøe?",
+      "svar": "Frank Hvam"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Ditlev Pram i »Fasandræberne« fra 2014 – Max von Sydow, Pilou Asbæk eller Ulrich Thomsen?",
+      "svar": "Pilou Asbæk"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Anton i »Hævnen« fra 2010 – Sonja Richter, Mikael Persbrandt eller Jakob Cedergren?",
+      "svar": "Mikael Persbrandt"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Benny i Erik Ballings Midt om natten – Kim Larsen eller Erik Clausen?",
+      "svar": "Kim Larsen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Caroline Mathilde i »En kongelig affære« fra 2012 – Ann Eleonora Jørgensen, Nikolaj Lie Kaas eller Alicia Vikander?",
+      "svar": "Alicia Vikander"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Sus i »Den eneste ene« fra 1999 – Thure Lindhardt, Sidse Babett Knudsen eller Alicia Vikander?",
+      "svar": "Sidse Babett Knudsen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Ivan i »Adams æbler« fra 2005 – Mads Mikkelsen, Mikael Persbrandt eller Sonja Richter?",
+      "svar": "Mads Mikkelsen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Anne i »Dronningen« fra 2019 – Preben Lerdorff Rye, Trine Dyrholm eller Frank Hvam?",
+      "svar": "Trine Dyrholm"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Asger Holm i »Den skyldige« fra 2018 – Jakob Cedergren, Adam Tønsberg eller Anne Louise Hassing?",
+      "svar": "Jakob Cedergren"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Cecilie i »Elsker dig for evigt« fra 2002 – Sonja Richter, Fares Fares eller Sidse Babett Knudsen?",
+      "svar": "Sonja Richter"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Carl Mørck i »Journal 64« fra 2018 – Nikolaj Lie Kaas, Ghita Nørby eller Stéphane Audran?",
+      "svar": "Nikolaj Lie Kaas"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Christian i »Festen« fra 1998 – Fares Fares, Ulrich Thomsen eller Ghita Nørby?",
+      "svar": "Ulrich Thomsen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Torkild i »Blinkende lygter« fra 2000 – Dirch Passer, Max von Sydow eller Søren Pilmark?",
+      "svar": "Søren Pilmark"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Tommy i »Druk« fra 2020 – Nikolaj Lie Kaas, Thomas Bo Larsen eller Jesper Christensen?",
+      "svar": "Thomas Bo Larsen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Jørgen i »Efter brylluppet« fra 2006 – Pilou Asbæk, Rolf Lassgård eller Alicia Vikander?",
+      "svar": "Rolf Lassgård"
+    },
+    {
+      "sporgsmaal": "Hvem spiller videobutikmedarbejderen Lenny i Bleeder?",
+      "svar": "Mads Mikkelsen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Johannes i »Flaskepost fra P« fra 2016 – Kim Larsen, Pål Sverre Hagen eller Sidse Babett Knudsen?",
+      "svar": "Pål Sverre Hagen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Assad i »Kvinden i buret« fra 2013 – Frank Hvam, Nikolaj Coster-Waldau eller Fares Fares?",
+      "svar": "Fares Fares"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Egon Olsen i »Olsen-banden« fra 1968 – Ghita Nørby, Ove Sprogøe eller Jakob Cedergren?",
+      "svar": "Ove Sprogøe"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Karen i »Italiensk for begyndere« fra 2000 – Rolf Lassgård, Nikolaj Lie Kaas eller Ann Eleonora Jørgensen?",
+      "svar": "Ann Eleonora Jørgensen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Ulrik Torp i »Kongekabale« fra 2004 – Ib Schønberg, Fares Fares eller Anders W. Berthelsen?",
+      "svar": "Anders W. Berthelsen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Otto i »Retfærdighedens ryttere« fra 2020 – Rolf Lassgård, Jakob Cedergren eller Nikolaj Lie Kaas?",
+      "svar": "Nikolaj Lie Kaas"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Babette i »Babettes gæstebud« fra 1987 – Eva Gram Schjoldager, Thure Lindhardt eller Stéphane Audran?",
+      "svar": "Stéphane Audran"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Bjørn i »Zappa« fra 1983 – Adam Tønsberg, Trine Dyrholm eller Ann Eleonora Jørgensen?",
+      "svar": "Adam Tønsberg"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Erik i Tro, håb og kærlighed fra 1984 – Lars Simonsen eller Pilou Asbæk?",
+      "svar": "Lars Simonsen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Far i »Far til fire« fra 1953 – Ib Schønberg, Pierce Brosnan eller Anders Matthesen?",
+      "svar": "Ib Schønberg"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Frank i »Pusher« fra 1996 – Kim Bodnia, Ann Eleonora Jørgensen eller Ghita Nørby?",
+      "svar": "Kim Bodnia"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Martin i »Nattevagten« fra 1994 – Nikolaj Lie Kaas, Nikolaj Coster-Waldau eller Mads Mikkelsen?",
+      "svar": "Nikolaj Coster-Waldau"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Dirch Passer i »Dirch« fra 2011 – Stéphane Audran, Nikolaj Coster-Waldau eller Nikolaj Lie Kaas?",
+      "svar": "Nikolaj Lie Kaas"
+    },
+    {
+      "sporgsmaal": "Hvem lægger dansk stemme til den ternede ninja i Ternet Ninja – Kim Larsen, Anders Matthesen eller Adam Tønsberg?",
+      "svar": "Anders Matthesen"
+    },
+    {
+      "sporgsmaal": "Hvem spiller både Bjarne og Eigil i »De grønne slagtere« fra 2003 – Roland Møller, Sidse Babett Knudsen eller Nikolaj Lie Kaas?",
+      "svar": "Nikolaj Lie Kaas"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Lassefar i »Pelle Erobreren« fra 1987 – Nikolaj Coster-Waldau, Max von Sydow eller Roland Møller?",
+      "svar": "Max von Sydow"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Lucas i »Jagten« fra 2013 – Nikolaj Lie Kaas, Mads Mikkelsen eller Ghita Nørby?",
+      "svar": "Mads Mikkelsen"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvem instruerede »Hvidstengruppen« fra 2012?",
+      "svar": "Anne-Grethe Bjarup Riis"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Journal 64«?",
+      "svar": "Christoffer Boe"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Baronessen fra benzintanken«?",
+      "svar": "Annelise Reenberg"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Dronningen« fra 2019?",
+      "svar": "May el-Toukhy"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Hævnen«?",
+      "svar": "Susanne Bier"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Bænken«?",
+      "svar": "Per Fly"
+    },
+    {
+      "sporgsmaal": "Hvilken kvindelig instruktør stod bag den første Far til fire-film i 1953?",
+      "svar": "Alice O’Fredericks"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Den skaldede frisør«?",
+      "svar": "Susanne Bier"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Ternet Ninja«?",
+      "svar": "Anders Matthesen og Thorbjørn Christoffersen"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Brødre«?",
+      "svar": "Susanne Bier"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Druk« fra 2020?",
+      "svar": "Thomas Vinterberg"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Drabet«?",
+      "svar": "Per Fly"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Under sandet«?",
+      "svar": "Martin Zandvliet"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Dirch«?",
+      "svar": "Martin Zandvliet"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Kvinden i buret« fra 2013?",
+      "svar": "Mikkel Nørgaard"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »En kongelig affære« fra 2012?",
+      "svar": "Nikolaj Arcel"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Nattevagten« fra 1994?",
+      "svar": "Ole Bornedal"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Bleeder«?",
+      "svar": "Nicolas Winding Refn"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Pusher«?",
+      "svar": "Nicolas Winding Refn"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Kongekabale« fra 2004?",
+      "svar": "Nikolaj Arcel"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Elsker dig for evigt« fra 2002?",
+      "svar": "Susanne Bier"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Soldaterkammerater« fra 1958?",
+      "svar": "Sven Methling"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Flaskepost fra P« fra 2016?",
+      "svar": "Hans Petter Moland"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Italiensk for begyndere«?",
+      "svar": "Lone Scherfig"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Midt om natten«?",
+      "svar": "Erik Balling"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Fasandræberne« fra 2014?",
+      "svar": "Mikkel Nørgaard"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Efter brylluppet«?",
+      "svar": "Susanne Bier"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Flammen & Citronen« fra 2008?",
+      "svar": "Ole Christian Madsen"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Tro, håb og kærlighed«?",
+      "svar": "Bille August"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Retfærdighedens ryttere«?",
+      "svar": "Anders Thomas Jensen"
+    },
+    {
+      "sporgsmaal": "Hvilken kvindelig instruktør stod sammen med Jon Iversen bag De røde heste fra 1950?",
+      "svar": "Alice O’Fredericks"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Kundskabens træ« fra 1981?",
+      "svar": "Nils Malmros"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Pelle Erobreren«?",
+      "svar": "Bille August"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Klovn – The Movie« fra 2010?",
+      "svar": "Mikkel Nørgaard"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Adams æbler«?",
+      "svar": "Anders Thomas Jensen"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Zappa«?",
+      "svar": "Bille August"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Arven« fra 2003?",
+      "svar": "Per Fly"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Blinkende lygter«?",
+      "svar": "Anders Thomas Jensen"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Kærlighedens smerte«?",
+      "svar": "Nils Malmros"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »De grønne slagtere«?",
+      "svar": "Anders Thomas Jensen"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Frygtelig lykkelig« fra 2008?",
+      "svar": "Henrik Ruben Genz"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Olsen-banden«?",
+      "svar": "Erik Balling"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Den eneste ene« fra 1999?",
+      "svar": "Susanne Bier"
+    },
+    {
+      "sporgsmaal": "Hvilken instruktør stod bag »Ordet« fra 1955?",
+      "svar": "Carl Th. Dreyer"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Bastarden«?",
+      "svar": "Nikolaj Arcel"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Babettes gæstebud«?",
+      "svar": "Gabriel Axel"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Jagten«?",
+      "svar": "Thomas Vinterberg"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Den skyldige«?",
+      "svar": "Gustav Möller"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Festen«?",
+      "svar": "Thomas Vinterberg"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede den danske film »Kærlighed på film«?",
+      "svar": "Ole Bornedal"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Italiensk for begyndere«?",
+      "svar": "2000"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Kongekabale« dansk biografpremiere?",
+      "svar": "2004"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Pelle Erobreren«?",
+      "svar": "1987"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Druk«?",
+      "svar": "2020"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Tro, håb og kærlighed« dansk biografpremiere?",
+      "svar": "1984"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Babettes gæstebud«?",
+      "svar": "1987"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Bleeder«?",
+      "svar": "1999"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Frygtelig lykkelig« med Jakob Cedergren biografpremiere i hjemlandet?",
+      "svar": "2008"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Dirch«?",
+      "svar": "2011"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Bænken« dansk biografpremiere?",
+      "svar": "2000"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Klovn – The Movie«?",
+      "svar": "2010"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Kvinden i buret«?",
+      "svar": "2013"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Brødre« dansk biografpremiere?",
+      "svar": "2004"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Kærlighedens smerte«?",
+      "svar": "1992"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Arven« med Ulrich Thomsen biografpremiere i hjemlandet?",
+      "svar": "2003"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »De grønne slagtere« dansk biografpremiere?",
+      "svar": "2003"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Fasandræberne«?",
+      "svar": "2014"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Jagten« dansk biografpremiere?",
+      "svar": "2013"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Kundskabens træ« dansk biografpremiere?",
+      "svar": "1981"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Kærlighed på film« dansk biografpremiere?",
+      "svar": "2007"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Bastarden« dansk biografpremiere?",
+      "svar": "2023"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Baronessen fra benzintanken« dansk biografpremiere?",
+      "svar": "1960"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Under sandet«?",
+      "svar": "2015"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Den skaldede frisør«?",
+      "svar": "2012"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Drabet«?",
+      "svar": "2005"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Den skyldige«?",
+      "svar": "2018"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Dronningen«?",
+      "svar": "2019"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Journal 64«?",
+      "svar": "2018"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Blinkende lygter«?",
+      "svar": "2000"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Adams æbler« dansk biografpremiere?",
+      "svar": "2005"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Efter brylluppet« dansk biografpremiere?",
+      "svar": "2006"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Hvidstengruppen« med Bodil Jørgensen biografpremiere i hjemlandet?",
+      "svar": "2012"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Hævnen« dansk biografpremiere?",
+      "svar": "2010"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Ternet Ninja«?",
+      "svar": "2018"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Flammen & Citronen« dansk biografpremiere?",
+      "svar": "2008"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Pusher« dansk biografpremiere?",
+      "svar": "1996"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Retfærdighedens ryttere« dansk biografpremiere?",
+      "svar": "2020"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Elsker dig for evigt« dansk biografpremiere?",
+      "svar": "2002"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Midt om natten« dansk biografpremiere?",
+      "svar": "1984"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Den eneste ene«?",
+      "svar": "1999"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »En kongelig affære« dansk biografpremiere?",
+      "svar": "2012"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Festen« dansk biografpremiere?",
+      "svar": "1998"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Zappa«?",
+      "svar": "1983"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »De røde heste« dansk biografpremiere?",
+      "svar": "1950"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Nattevagten«?",
+      "svar": "1994"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Far til fire«?",
+      "svar": "1953"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Flaskepost fra P«?",
+      "svar": "2016"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Ordet« dansk biografpremiere?",
+      "svar": "1955"
+    },
+    {
+      "sporgsmaal": "I hvilket år var der dansk biografpremiere på »Olsen-banden«?",
+      "svar": "1968"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik »Soldaterkammerater« dansk biografpremiere?",
+      "svar": "1958"
+    }
+  ]
+}

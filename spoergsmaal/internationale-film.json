@@ -1,0 +1,609 @@
+{
+  "kategori": "Internationale film",
+  "let": [
+    {
+      "sporgsmaal": "Hvem spiller Ryan Stone i »Gravity« fra 2013 – Audrey Hepburn, Sandra Bullock eller Natalie Portman?",
+      "svar": "Sandra Bullock"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Stereotypical Barbie i »Barbie« fra 2023 – J.K. Simmons, Leonardo DiCaprio eller Margot Robbie?",
+      "svar": "Margot Robbie"
+    },
+    {
+      "sporgsmaal": "Hvem spiller John Coffey i »The Green Mile« fra 1999 – Brad Pitt, Song Kang-ho eller Michael Clarke Duncan?",
+      "svar": "Michael Clarke Duncan"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Maria i »The Sound of Music« fra 1965 – Julie Andrews, Audrey Tautou eller Sandra Bullock?",
+      "svar": "Julie Andrews"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Amélie Poulain i »Amélie« fra 2001 – Audrey Tautou, Tom Hanks eller Olivia Colman?",
+      "svar": "Audrey Tautou"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Frodo i »The Fellowship of the Ring« fra 2001 – Michael Clarke Duncan, Arnold Schwarzenegger eller Elijah Wood?",
+      "svar": "Elijah Wood"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Norman Bates i »Psycho« fra 1960 – Anthony Perkins, Julia Roberts eller Russell Crowe?",
+      "svar": "Anthony Perkins"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Dorothy Gale i »The Wizard of Oz« fra 1939 – Ralph Fiennes, Judy Garland eller Tim Robbins?",
+      "svar": "Judy Garland"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Alan Grant i »Jurassic Park« fra 1993 – Sam Neill, Audrey Tautou eller Judy Garland?",
+      "svar": "Sam Neill"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Bob Harris i »Lost in Translation« fra 2003 – Roy Scheider, Jim Carrey eller Bill Murray?",
+      "svar": "Bill Murray"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Sugar Kane i »Some Like It Hot« fra 1959 – Sigourney Weaver, Marilyn Monroe eller Natalie Portman?",
+      "svar": "Marilyn Monroe"
+    },
+    {
+      "sporgsmaal": "Hvem spiller J. Robert Oppenheimer i »Oppenheimer« fra 2023 – Dustin Hoffman, Marilyn Monroe eller Cillian Murphy?",
+      "svar": "Cillian Murphy"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Mia Dolan i »La La Land« fra 2016 – Bill Murray, Emma Stone eller Marilyn Monroe?",
+      "svar": "Emma Stone"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Andy Dufresne i »The Shawshank Redemption« fra 1994 – Tim Robbins, Sandra Bullock eller Bill Murray?",
+      "svar": "Tim Robbins"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Truman Burbank i »The Truman Show« fra 1998 – Jim Carrey, Margot Robbie eller Tim Robbins?",
+      "svar": "Jim Carrey"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Jokeren i »The Dark Knight« fra 2008 – Javier Bardem, Heath Ledger eller Jack Nicholson?",
+      "svar": "Heath Ledger"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Neytiri i »Avatar« fra 2009 – Brad Pitt, Zoe Saldaña eller Song Kang-ho?",
+      "svar": "Zoe Saldaña"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Charles Foster Kane i »Citizen Kane« fra 1941 – Orson Welles, Olivia Colman eller Song Kang-ho?",
+      "svar": "Orson Welles"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Kim Ki-taek i »Parasite« fra 2019 – Song Kang-ho, Judy Garland eller Margot Robbie?",
+      "svar": "Song Kang-ho"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Ennis Del Mar i »Brokeback Mountain« fra 2005 – Matt Damon, Tom Hanks eller Heath Ledger?",
+      "svar": "Heath Ledger"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Rocky Balboa i »Rocky« fra 1976 – Linda Blair, Robert De Niro eller Sylvester Stallone?",
+      "svar": "Sylvester Stallone"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Mia Wallace i »Pulp Fiction« fra 1994 – Haley Joel Osment, Linda Blair eller Uma Thurman?",
+      "svar": "Uma Thurman"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Martin Brody i »Jaws« fra 1975 – Olivia Colman, Jodie Foster eller Roy Scheider?",
+      "svar": "Roy Scheider"
+    },
+    {
+      "sporgsmaal": "Hvem spiller M. Gustave i »The Grand Budapest Hotel« fra 2014 – Roy Scheider, Margot Robbie eller Ralph Fiennes?",
+      "svar": "Ralph Fiennes"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Jack Torrance i »The Shining« fra 1980 – Heath Ledger, Judy Garland eller Jack Nicholson?",
+      "svar": "Jack Nicholson"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Benjamin Braddock i »The Graduate« fra 1967 – Julie Andrews, Dustin Hoffman eller Judy Garland?",
+      "svar": "Dustin Hoffman"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Cole Sear i »The Sixth Sense« fra 1999 – Ralph Fiennes, Haley Joel Osment eller Natalie Portman?",
+      "svar": "Haley Joel Osment"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Randle McMurphy i »One Flew Over the Cuckoo’s Nest« fra 1975 – Jack Nicholson, Linda Blair eller Tim Robbins?",
+      "svar": "Jack Nicholson"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Władysław Szpilman i »The Pianist« fra 2002 – Orson Welles, Dustin Hoffman eller Adrien Brody?",
+      "svar": "Adrien Brody"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Rick Blaine i »Casablanca« fra 1942 – Humphrey Bogart, Jodie Foster eller Tim Robbins?",
+      "svar": "Humphrey Bogart"
+    },
+    {
+      "sporgsmaal": "Hvem spiller T-800 i »The Terminator« fra 1984 – Olivia Colman, Ralph Fiennes eller Arnold Schwarzenegger?",
+      "svar": "Arnold Schwarzenegger"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Anton Chigurh i »No Country for Old Men« fra 2007 – Javier Bardem, Elijah Wood eller Jim Carrey?",
+      "svar": "Javier Bardem"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Travis Bickle i »Taxi Driver« fra 1976 – Jodie Foster, Robert De Niro eller Kate Winslet?",
+      "svar": "Robert De Niro"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Hugh Glass i »The Revenant« fra 2015 – Bruce Willis, Matt Damon eller Leonardo DiCaprio?",
+      "svar": "Leonardo DiCaprio"
+    },
+    {
+      "sporgsmaal": "Hvem spiller John McClane i »Die Hard« fra 1988 – Humphrey Bogart, Bruce Willis eller Jodie Foster?",
+      "svar": "Bruce Willis"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Maximus i »Gladiator« fra 2000 – Russell Crowe, Song Kang-ho eller Olivia Colman?",
+      "svar": "Russell Crowe"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Terence Fletcher i »Whiplash« fra 2014 – J.K. Simmons, Marilyn Monroe eller Robert De Niro?",
+      "svar": "J.K. Simmons"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Forrest Gump i »Forrest Gump« fra 1994 – Anthony Perkins, Tom Hanks eller Marilyn Monroe?",
+      "svar": "Tom Hanks"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Rose som ung i »Titanic« fra 1997 – Jack Nicholson, Kate Winslet eller Leonardo DiCaprio?",
+      "svar": "Kate Winslet"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Ellen Ripley i »Alien« fra 1979 – Matt Damon, Sigourney Weaver eller Tim Robbins?",
+      "svar": "Sigourney Weaver"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Nina Sayers i »Black Swan« fra 2010 – Natalie Portman, Julia Roberts eller J.K. Simmons?",
+      "svar": "Natalie Portman"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Vito Corleone i »The Godfather« fra 1972 – Marlon Brando, J.K. Simmons eller Uma Thurman?",
+      "svar": "Marlon Brando"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Dom Cobb i »Inception« fra 2010 – Michael Clarke Duncan, Leonardo DiCaprio eller Humphrey Bogart?",
+      "svar": "Leonardo DiCaprio"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Will Hunting i »Good Will Hunting« fra 1997 – Cillian Murphy, Michael Clarke Duncan eller Matt Damon?",
+      "svar": "Matt Damon"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Regan MacNeil i »The Exorcist« fra 1973 – Tom Hanks, Linda Blair eller Jack Nicholson?",
+      "svar": "Linda Blair"
+    },
+    {
+      "sporgsmaal": "Hvem spiller dronning Anne i »The Favourite« fra 2018 – Roy Scheider, Cillian Murphy eller Olivia Colman?",
+      "svar": "Olivia Colman"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Holly Golightly i »Breakfast at Tiffany’s« fra 1961 – Audrey Hepburn, Jack Nicholson eller Humphrey Bogart?",
+      "svar": "Audrey Hepburn"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Clarice Starling i »The Silence of the Lambs« fra 1991 – Jodie Foster, Sandra Bullock eller Humphrey Bogart?",
+      "svar": "Jodie Foster"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Vivian Ward i »Pretty Woman« fra 1990 – Audrey Hepburn, Brad Pitt eller Julia Roberts?",
+      "svar": "Julia Roberts"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Tyler Durden i »Fight Club« fra 1999 – Julia Roberts, Brad Pitt eller Julie Andrews?",
+      "svar": "Brad Pitt"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »Casablanca« fra 1942?",
+      "svar": "Michael Curtiz"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Avatar« fra 2009?",
+      "svar": "James Cameron"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Gladiator« fra 2000?",
+      "svar": "Ridley Scott"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Die Hard« fra 1988?",
+      "svar": "John McTiernan"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »The Shawshank Redemption« fra 1994?",
+      "svar": "Frank Darabont"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Parasite« fra 2019?",
+      "svar": "Bong Joon-ho"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Citizen Kane« fra 1941?",
+      "svar": "Orson Welles"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »Jaws« fra 1975?",
+      "svar": "Steven Spielberg"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Fight Club« fra 1999?",
+      "svar": "David Fincher"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »Titanic« fra 1997?",
+      "svar": "James Cameron"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »The Wizard of Oz« fra 1939?",
+      "svar": "Victor Fleming"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »The Sound of Music« fra 1965?",
+      "svar": "Robert Wise"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »The Grand Budapest Hotel« fra 2014?",
+      "svar": "Wes Anderson"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Whiplash« fra 2014?",
+      "svar": "Damien Chazelle"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »The Dark Knight« fra 2008?",
+      "svar": "Christopher Nolan"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Lost in Translation« fra 2003?",
+      "svar": "Sofia Coppola"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »Breakfast at Tiffany’s« fra 1961?",
+      "svar": "Blake Edwards"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Good Will Hunting« fra 1997?",
+      "svar": "Gus Van Sant"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »The Pianist« fra 2002?",
+      "svar": "Roman Polanski"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »Rocky« fra 1976?",
+      "svar": "John G. Avildsen"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »The Truman Show« fra 1998?",
+      "svar": "Peter Weir"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Some Like It Hot« fra 1959?",
+      "svar": "Billy Wilder"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »The Fellowship of the Ring« fra 2001?",
+      "svar": "Peter Jackson"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Gravity« fra 2013?",
+      "svar": "Alfonso Cuarón"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »La La Land« fra 2016?",
+      "svar": "Damien Chazelle"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Oppenheimer« fra 2023?",
+      "svar": "Christopher Nolan"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Pulp Fiction« fra 1994?",
+      "svar": "Quentin Tarantino"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Psycho« fra 1960?",
+      "svar": "Alfred Hitchcock"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Inception« fra 2010?",
+      "svar": "Christopher Nolan"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Pretty Woman« fra 1990?",
+      "svar": "Garry Marshall"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Alien« fra 1979?",
+      "svar": "Ridley Scott"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »The Revenant« fra 2015?",
+      "svar": "Alejandro González Iñárritu"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Black Swan« fra 2010?",
+      "svar": "Darren Aronofsky"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »Forrest Gump« fra 1994?",
+      "svar": "Robert Zemeckis"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Amélie« fra 2001?",
+      "svar": "Jean-Pierre Jeunet"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »One Flew Over the Cuckoo’s Nest« fra 1975?",
+      "svar": "Miloš Forman"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »The Terminator« fra 1984?",
+      "svar": "James Cameron"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »The Exorcist« fra 1973?",
+      "svar": "William Friedkin"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »The Green Mile« fra 1999?",
+      "svar": "Frank Darabont"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »The Graduate« fra 1967?",
+      "svar": "Mike Nichols"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »Taxi Driver« fra 1976?",
+      "svar": "Martin Scorsese"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »The Shining« fra 1980?",
+      "svar": "Stanley Kubrick"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »The Sixth Sense« fra 1999?",
+      "svar": "M. Night Shyamalan"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Brokeback Mountain« fra 2005?",
+      "svar": "Ang Lee"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Jurassic Park« fra 1993?",
+      "svar": "Steven Spielberg"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »No Country for Old Men« fra 2007?",
+      "svar": "Joel og Ethan Coen"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »The Favourite« fra 2018?",
+      "svar": "Yorgos Lanthimos"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »The Silence of the Lambs« fra 1991?",
+      "svar": "Jonathan Demme"
+    },
+    {
+      "sporgsmaal": "Hvem instruerede »Barbie« fra 2023?",
+      "svar": "Greta Gerwig"
+    },
+    {
+      "sporgsmaal": "Hvem stod for instruktionen af filmen »The Godfather« fra 1972?",
+      "svar": "Francis Ford Coppola"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Whiplash« med J.K. Simmons?",
+      "svar": "2014"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Black Swan« med Natalie Portman?",
+      "svar": "2010"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Sound of Music« med Julie Andrews?",
+      "svar": "1965"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Rocky« med Sylvester Stallone?",
+      "svar": "1976"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Forrest Gump« med Tom Hanks?",
+      "svar": "1994"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Gladiator« med Russell Crowe?",
+      "svar": "2000"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Amélie« med Audrey Tautou?",
+      "svar": "2001"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Truman Show« med Jim Carrey?",
+      "svar": "1998"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Shawshank Redemption« med Tim Robbins?",
+      "svar": "1994"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Casablanca« med Humphrey Bogart?",
+      "svar": "1942"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Shining« med Jack Nicholson?",
+      "svar": "1980"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Dark Knight« med Heath Ledger?",
+      "svar": "2008"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Oppenheimer« med Cillian Murphy?",
+      "svar": "2023"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Brokeback Mountain« med Heath Ledger?",
+      "svar": "2005"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Grand Budapest Hotel« med Ralph Fiennes?",
+      "svar": "2014"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Pretty Woman« med Julia Roberts?",
+      "svar": "1990"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Parasite« med Song Kang-ho?",
+      "svar": "2019"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Psycho« med Anthony Perkins?",
+      "svar": "1960"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Silence of the Lambs« med Jodie Foster?",
+      "svar": "1991"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Green Mile« med Michael Clarke Duncan?",
+      "svar": "1999"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Gravity« med Sandra Bullock?",
+      "svar": "2013"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »La La Land« med Emma Stone?",
+      "svar": "2016"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Alien« med Sigourney Weaver?",
+      "svar": "1979"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »One Flew Over the Cuckoo’s Nest« med Jack Nicholson?",
+      "svar": "1975"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Godfather« med Marlon Brando?",
+      "svar": "1972"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Fellowship of the Ring« med Elijah Wood?",
+      "svar": "2001"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »No Country for Old Men« med Javier Bardem?",
+      "svar": "2007"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Sixth Sense« med Haley Joel Osment?",
+      "svar": "1999"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Titanic« med Kate Winslet?",
+      "svar": "1997"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Graduate« med Dustin Hoffman?",
+      "svar": "1967"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Pulp Fiction« med Uma Thurman?",
+      "svar": "1994"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Jaws« med Roy Scheider?",
+      "svar": "1975"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Revenant« med Leonardo DiCaprio?",
+      "svar": "2015"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Some Like It Hot« med Marilyn Monroe?",
+      "svar": "1959"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Exorcist« med Linda Blair?",
+      "svar": "1973"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Breakfast at Tiffany’s« med Audrey Hepburn?",
+      "svar": "1961"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Barbie« med Margot Robbie?",
+      "svar": "2023"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Wizard of Oz« med Judy Garland?",
+      "svar": "1939"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Die Hard« med Bruce Willis?",
+      "svar": "1988"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Citizen Kane« med Orson Welles?",
+      "svar": "1941"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Taxi Driver« med Robert De Niro?",
+      "svar": "1976"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Good Will Hunting« med Matt Damon?",
+      "svar": "1997"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Avatar« med Zoe Saldaña?",
+      "svar": "2009"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Inception« med Leonardo DiCaprio?",
+      "svar": "2010"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Favourite« med Olivia Colman?",
+      "svar": "2018"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Lost in Translation« med Bill Murray?",
+      "svar": "2003"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Jurassic Park« med Sam Neill?",
+      "svar": "1993"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Terminator« med Arnold Schwarzenegger?",
+      "svar": "1984"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »The Pianist« med Adrien Brody?",
+      "svar": "2002"
+    },
+    {
+      "sporgsmaal": "Hvad er det oprindelige udgivelsesår for filmen »Fight Club« med Brad Pitt?",
+      "svar": "1999"
+    }
+  ]
+}

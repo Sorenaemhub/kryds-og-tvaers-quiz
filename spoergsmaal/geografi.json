@@ -1,0 +1,609 @@
+{
+  "kategori": "Geografi",
+  "let": [
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Australien?",
+      "svar": "Canberra"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Chiang Mai i – Peru, Thailand eller Storbritannien?",
+      "svar": "Thailand"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Košice i – Portugal, Rumænien eller Slovakiet?",
+      "svar": "Slovakiet"
+    },
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Thailand?",
+      "svar": "Bangkok"
+    },
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Storbritannien?",
+      "svar": "London"
+    },
+    {
+      "sporgsmaal": "Hvad hedder hovedstaden i Spanien?",
+      "svar": "Madrid"
+    },
+    {
+      "sporgsmaal": "Hvad hedder hovedstaden i Polen?",
+      "svar": "Warszawa"
+    },
+    {
+      "sporgsmaal": "Hvad hedder hovedstaden i Egypten?",
+      "svar": "Kairo"
+    },
+    {
+      "sporgsmaal": "Hvad hedder hovedstaden i Bulgarien?",
+      "svar": "Sofia"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Glasgow i – Portugal, Storbritannien eller Slovenien?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Kraków i – Polen, Spanien eller Rumænien?",
+      "svar": "Polen"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Iquitos i – Slovenien, Frankrig eller Peru?",
+      "svar": "Peru"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Szeged i – Pakistan, Ungarn eller Irland?",
+      "svar": "Ungarn"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Köln i – Spanien, Tyskland eller Thailand?",
+      "svar": "Tyskland"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Brno i – Storbritannien, Tjekkiet eller Australien?",
+      "svar": "Tjekkiet"
+    },
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Østrig?",
+      "svar": "Wien"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Sevilla i – Australien, Spanien eller Tyskland?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "Hvad hedder hovedstaden i USA?",
+      "svar": "Washington D.C."
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Lahore i – Tjekkiet, Tyskland eller Pakistan?",
+      "svar": "Pakistan"
+    },
+    {
+      "sporgsmaal": "Hvad hedder hovedstaden i Frankrig?",
+      "svar": "Paris"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Cork i – Norge, Bulgarien eller Irland?",
+      "svar": "Irland"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen New Orleans i – Pakistan, USA eller Ungarn?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Porto i – Portugal, Vietnam eller Østrig?",
+      "svar": "Portugal"
+    },
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Slovenien?",
+      "svar": "Ljubljana"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Huế i – Irland, Chile eller Vietnam?",
+      "svar": "Vietnam"
+    },
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Slovakiet?",
+      "svar": "Bratislava"
+    },
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Ungarn?",
+      "svar": "Budapest"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Split i – Finland, Østrig eller Kroatien?",
+      "svar": "Kroatien"
+    },
+    {
+      "sporgsmaal": "Hvad hedder hovedstaden i Tyskland?",
+      "svar": "Berlin"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Salzburg i – Østrig, Vietnam eller Storbritannien?",
+      "svar": "Østrig"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Timișoara i – Rumænien, Chile eller Australien?",
+      "svar": "Rumænien"
+    },
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Rumænien?",
+      "svar": "Bukarest"
+    },
+    {
+      "sporgsmaal": "Hvad hedder hovedstaden i Portugal?",
+      "svar": "Lissabon"
+    },
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Chile?",
+      "svar": "Santiago"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Maribor i – Slovakiet, Australien eller Slovenien?",
+      "svar": "Slovenien"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Alexandria i – Ungarn, Finland eller Egypten?",
+      "svar": "Egypten"
+    },
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Pakistan?",
+      "svar": "Islamabad"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Melbourne i – Australien, Spanien eller Tyskland?",
+      "svar": "Australien"
+    },
+    {
+      "sporgsmaal": "Hvad hedder hovedstaden i Norge?",
+      "svar": "Oslo"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Trondheim i – Slovakiet, Norge eller Pakistan?",
+      "svar": "Norge"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Valparaíso i – Peru, Tyskland eller Chile?",
+      "svar": "Chile"
+    },
+    {
+      "sporgsmaal": "Hvad hedder hovedstaden i Tjekkiet?",
+      "svar": "Prag"
+    },
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Vietnam?",
+      "svar": "Hanoi"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Plovdiv i – Frankrig, Portugal eller Bulgarien?",
+      "svar": "Bulgarien"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Lyon i – Irland, Portugal eller Frankrig?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Kroatien?",
+      "svar": "Zagreb"
+    },
+    {
+      "sporgsmaal": "Hvilket land ligger byen Turku i – Polen, Vietnam eller Finland?",
+      "svar": "Finland"
+    },
+    {
+      "sporgsmaal": "Hvilken by er hovedstad i Finland?",
+      "svar": "Helsinki"
+    },
+    {
+      "sporgsmaal": "Hvad hedder hovedstaden i Irland?",
+      "svar": "Dublin"
+    },
+    {
+      "sporgsmaal": "Hvad hedder hovedstaden i Peru?",
+      "svar": "Lima"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Ungarn (begynder med K)?",
+      "svar": "Kékes"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Tjekkiet (begynder med S)?",
+      "svar": "Sněžka"
+    },
+    {
+      "sporgsmaal": "Hvilken flod danner grænse mellem Washington D.C. og Virginia?",
+      "svar": "Potomac"
+    },
+    {
+      "sporgsmaal": "Hvilken flod løber forbi Museumsøen i Berlin?",
+      "svar": "Spree"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Paris – Liffey, Vantaa-floden eller Seinen?",
+      "svar": "Seinen"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Thailand (begynder med D)?",
+      "svar": "Doi Inthanon"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Vietnam (begynder med F)?",
+      "svar": "Fansipan"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Bratislava – Donau, Molonglo eller Sava?",
+      "svar": "Donau"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Spanien (begynder med T)?",
+      "svar": "Teide"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Egypten (begynder med K)?",
+      "svar": "Katarinabjerget"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Rumænien (begynder med M)?",
+      "svar": "Moldoveanu"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Wien – Donau, Liffey eller Den Røde Flod?",
+      "svar": "Donau"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Chile (begynder med O)?",
+      "svar": "Ojos del Salado"
+    },
+    {
+      "sporgsmaal": "Hvilken flod løber gennem Bukarest og er en biflod til Argeș?",
+      "svar": "Dâmbovița"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Budapest – Seinen, Donau eller Vladayska?",
+      "svar": "Donau"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg på øen Storbritannien?",
+      "svar": "Ben Nevis"
+    },
+    {
+      "sporgsmaal": "På hvilket fjeld ligger Finlands højeste punkt på den finske side af grænsen til Norge?",
+      "svar": "Halti"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg på det australske fastland?",
+      "svar": "Mount Kosciuszko"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Zagreb – Molonglo, Wisła (Weichsel) eller Sava?",
+      "svar": "Sava"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Slovakiet (begynder med G)?",
+      "svar": "Gerlachovský štít"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Lissabon – Korang, Tejo eller Seinen?",
+      "svar": "Tejo"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Kroatien (begynder med D)?",
+      "svar": "Dinara (Sinjal)"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Canberra – Seinen, Molonglo eller Liffey?",
+      "svar": "Molonglo"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Helsinki – Ljubljanica, Vantaa-floden eller Rímac?",
+      "svar": "Vantaa-floden"
+    },
+    {
+      "sporgsmaal": "Hvilken flod er opdæmmet ved Rawal Lake nær Islamabad?",
+      "svar": "Korang"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Bulgarien (begynder med M)?",
+      "svar": "Musala"
+    },
+    {
+      "sporgsmaal": "Hvilken stor polsk flod løber gennem både Kraków og Warszawa?",
+      "svar": "Wisła (Weichsel)"
+    },
+    {
+      "sporgsmaal": "Hvilket bjergmassiv ved Chamonix rummer Frankrigs højeste punkt?",
+      "svar": "Mont Blanc-massivet"
+    },
+    {
+      "sporgsmaal": "Hvilken flod i Sofia er opkaldt efter landsbyen Vladaya?",
+      "svar": "Vladayska"
+    },
+    {
+      "sporgsmaal": "Hvilken elv løber fra Maridalsvannet gennem Oslo?",
+      "svar": "Akerselva"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Ljubljana – Ljubljanica, Liffey eller Chao Phraya?",
+      "svar": "Ljubljanica"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Peru (begynder med H)?",
+      "svar": "Huascarán"
+    },
+    {
+      "sporgsmaal": "Hvilket bjerg på grænsen mellem Kina og Pakistan er verdens næsthøjeste?",
+      "svar": "K2"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Bangkok – Moldau (Vltava), Chao Phraya eller Potomac?",
+      "svar": "Chao Phraya"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Irland (begynder med C)?",
+      "svar": "Carrauntoohil"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Kairo – Wisła (Weichsel), Sava eller Nilen?",
+      "svar": "Nilen"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Tyskland (begynder med Z)?",
+      "svar": "Zugspitze"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Dublin – Potomac, Liffey eller Ljubljanica?",
+      "svar": "Liffey"
+    },
+    {
+      "sporgsmaal": "Hvad hedder Nordamerikas højeste bjerg med sit oprindelige koyukon-navn?",
+      "svar": "Denali"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Prag – Moldau (Vltava), Akerselva eller Potomac?",
+      "svar": "Moldau (Vltava)"
+    },
+    {
+      "sporgsmaal": "På hvilket bjerg ligger Polens højeste punkt?",
+      "svar": "Rysy"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Norge (begynder med G)?",
+      "svar": "Galdhøpiggen"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Slovenien (begynder med T)?",
+      "svar": "Triglav"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Madrid – Wisła (Weichsel), Molonglo eller Manzanares?",
+      "svar": "Manzanares"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Santiago – Manzanares, Molonglo eller Mapocho?",
+      "svar": "Mapocho"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Hanoi – Den Røde Flod, Moldau (Vltava) eller Rímac?",
+      "svar": "Den Røde Flod"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs Lima – Vladayska, Wisła (Weichsel) eller Rímac?",
+      "svar": "Rímac"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Portugal (begynder med P)?",
+      "svar": "Ponta do Pico"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det højeste bjerg i Østrig (begynder med G)?",
+      "svar": "Grossglockner"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse floder løber gennem eller langs London – Donau, Themsen eller Vladayska?",
+      "svar": "Themsen"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilken by i Slovenien ligger ved Drava og har en berømt gammel vinranke og begynder med M?",
+      "svar": "Maribor"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden HRV i ISO 3166-1 alpha-3?",
+      "svar": "Kroatien"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Storbritannien ligger ved Clyde og er Skotlands største by og begynder med G?",
+      "svar": "Glasgow"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Ungarn ligger ved Tisza nær grænsen til Serbien og begynder med S?",
+      "svar": "Szeged"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden NOR i ISO 3166-1 alpha-3?",
+      "svar": "Norge"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Peru ligger ved Amazonfloden og er hovedby i Loreto og begynder med I?",
+      "svar": "Iquitos"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden SVN i ISO 3166-1 alpha-3?",
+      "svar": "Slovenien"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Irland ligger ved floden Lee og har det engelske marked og begynder med C?",
+      "svar": "Cork"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Kroatien ligger ved Adriaterhavet og rummer Diocletians palads og begynder med S?",
+      "svar": "Split"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Bulgarien ligger ved Maritsa og hed i antikken Philippopolis og begynder med P?",
+      "svar": "Plovdiv"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Tyskland ligger ved Rhinen og er kendt for sin gotiske domkirke og begynder med K?",
+      "svar": "Köln"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Egypten ligger ved Middelhavet og havde et fyrtårn på Faros og begynder med A?",
+      "svar": "Alexandria"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden PER i ISO 3166-1 alpha-3?",
+      "svar": "Peru"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden FRA i ISO 3166-1 alpha-3?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden DEU i ISO 3166-1 alpha-3?",
+      "svar": "Tyskland"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden FIN i ISO 3166-1 alpha-3?",
+      "svar": "Finland"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Polen ligger ved Wisła og har Wawel-slottet og begynder med K?",
+      "svar": "Kraków"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden CHL i ISO 3166-1 alpha-3?",
+      "svar": "Chile"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden HUN i ISO 3166-1 alpha-3?",
+      "svar": "Ungarn"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden CZE i ISO 3166-1 alpha-3?",
+      "svar": "Tjekkiet"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Portugal ligger ved Douros udmunding og er kendt for portvin og begynder med P?",
+      "svar": "Porto"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden THA i ISO 3166-1 alpha-3?",
+      "svar": "Thailand"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Pakistan ligger ved Ravi og har Badshahi-moskéen og begynder med L?",
+      "svar": "Lahore"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Slovakiet ligger ved Hornád og har Elisabethkatedralen og begynder med K?",
+      "svar": "Košice"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Rumænien ligger ved Bega og var centrum for opstanden i 1989 og begynder med T?",
+      "svar": "Timișoara"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden POL i ISO 3166-1 alpha-3?",
+      "svar": "Polen"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Østrig ligger ved Salzach og er Mozarts fødeby og begynder med S?",
+      "svar": "Salzburg"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden AUS i ISO 3166-1 alpha-3?",
+      "svar": "Australien"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Frankrig ligger ved sammenløbet af Rhône og Saône og begynder med L?",
+      "svar": "Lyon"
+    },
+    {
+      "sporgsmaal": "Hvilken amerikansk delstat har Denali som højeste punkt?",
+      "svar": "Alaska"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden SVK i ISO 3166-1 alpha-3?",
+      "svar": "Slovakiet"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden ESP i ISO 3166-1 alpha-3?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "Hvilken by i USA ligger ved Mississippi og har bydelen French Quarter og begynder med N?",
+      "svar": "New Orleans"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Tjekkiet ligger ved sammenløbet af Svratka og Svitava og begynder med B?",
+      "svar": "Brno"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Australien ligger ved Yarra og er hovedstad i Victoria og begynder med M?",
+      "svar": "Melbourne"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden PAK i ISO 3166-1 alpha-3?",
+      "svar": "Pakistan"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Thailand ligger ved Ping og har templet Wat Phra Singh og begynder med C?",
+      "svar": "Chiang Mai"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden GBR i ISO 3166-1 alpha-3?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden PRT i ISO 3166-1 alpha-3?",
+      "svar": "Portugal"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Chile ligger ved Stillehavet og huser nationalkongressen og begynder med V?",
+      "svar": "Valparaíso"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Spanien ligger ved Guadalquivir og har tårnet Giralda og begynder med S?",
+      "svar": "Sevilla"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden IRL i ISO 3166-1 alpha-3?",
+      "svar": "Irland"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden AUT i ISO 3166-1 alpha-3?",
+      "svar": "Østrig"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Norge ligger ved Nidelva og har Nidarosdomen og begynder med T?",
+      "svar": "Trondheim"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden VNM i ISO 3166-1 alpha-3?",
+      "svar": "Vietnam"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Finland ligger ved Aura å og hedder Åbo på svensk og begynder med T?",
+      "svar": "Turku"
+    },
+    {
+      "sporgsmaal": "Hvilken by i Vietnam ligger ved Parfumefloden og var kejserby og begynder med H?",
+      "svar": "Huế"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden BGR i ISO 3166-1 alpha-3?",
+      "svar": "Bulgarien"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden ROU i ISO 3166-1 alpha-3?",
+      "svar": "Rumænien"
+    },
+    {
+      "sporgsmaal": "Hvilket land har landekoden EGY i ISO 3166-1 alpha-3?",
+      "svar": "Egypten"
+    }
+  ]
+}

@@ -29,7 +29,7 @@ const origin = mode === "test" ? c.worker : new URL(c.pages).origin;
 const name = JSON.parse(readFileSync("wrangler.jsonc")).env[mode].name;
 assert.ok(c.worker.startsWith("https://" + name + "."));
 const version = build(mode, c.worker);
-assert.equal(version, bank(mode === "production").version);
+assert.equal(version, bank(true).version);
 const health = async () => {
   const r = await fetch(c.worker + "/health", {
     headers: { origin },

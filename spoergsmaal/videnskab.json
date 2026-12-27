@@ -1,0 +1,609 @@
+{
+  "kategori": "Videnskab",
+  "let": [
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet F – fosfor, fluor eller beryllium?",
+      "svar": "fluor"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Na – lithium, natrium eller brint?",
+      "svar": "natrium"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Si – titan, kalium eller silicium?",
+      "svar": "silicium"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet He – helium, klor eller kulstof?",
+      "svar": "helium"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet B – brint, bor eller helium?",
+      "svar": "bor"
+    },
+    {
+      "sporgsmaal": "Hvilken videnskab beskæftiger sig med stjerner og planeter?",
+      "svar": "Astronomi"
+    },
+    {
+      "sporgsmaal": "Hvilket instrument bruges til at forstørre små celler i et skolelaboratorium?",
+      "svar": "Mikroskop"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Mg – argon, ilt eller magnesium?",
+      "svar": "magnesium"
+    },
+    {
+      "sporgsmaal": "Hvilken gas optager planter til fotosyntesen?",
+      "svar": "Kuldioxid"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet H – ilt, kulstof eller brint?",
+      "svar": "brint"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Cl – magnesium, klor eller kobolt?",
+      "svar": "klor"
+    },
+    {
+      "sporgsmaal": "Hvad hedder Jordens naturlige satellit?",
+      "svar": "Månen"
+    },
+    {
+      "sporgsmaal": "Hvilken planet er størst i Solsystemet?",
+      "svar": "Jupiter"
+    },
+    {
+      "sporgsmaal": "Hvilken planet kaldes den røde planet?",
+      "svar": "Mars"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Co – kobolt, ilt eller klor?",
+      "svar": "kobolt"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Be – fosfor, beryllium eller argon?",
+      "svar": "beryllium"
+    },
+    {
+      "sporgsmaal": "Hvilken enhed måler man elektrisk strømstyrke i?",
+      "svar": "Ampere"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Li – helium, lithium eller klor?",
+      "svar": "lithium"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes processen hvor grønne planter bruger lys til at danne sukker?",
+      "svar": "Fotosyntese"
+    },
+    {
+      "sporgsmaal": "Hvilket tal har neutral pH ved 25 °C i rent vand?",
+      "svar": "7"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes en positivt ladet partikel i atomkernen?",
+      "svar": "Proton"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Fe – jern, beryllium eller lithium?",
+      "svar": "jern"
+    },
+    {
+      "sporgsmaal": "Hvilken stjerne kredser Jorden om?",
+      "svar": "Solen"
+    },
+    {
+      "sporgsmaal": "Hvilket instrument måler temperatur?",
+      "svar": "Et termometer"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Ti – titan, kulstof eller jern?",
+      "svar": "titan"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes en negativt ladet partikel omkring atomkernen?",
+      "svar": "Elektron"
+    },
+    {
+      "sporgsmaal": "Hvad er SI-enheden for længde?",
+      "svar": "Meter"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet P – kalium, fosfor eller kvælstof?",
+      "svar": "fosfor"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet C – mangan, kulstof eller klor?",
+      "svar": "kulstof"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes det når vanddamp bliver til vanddråber?",
+      "svar": "Kondensation"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Cr – argon, chrom eller svovl?",
+      "svar": "chrom"
+    },
+    {
+      "sporgsmaal": "Hvilken type energi er knyttet til et legemes bevægelse?",
+      "svar": "Kinetisk energi (bevægelsesenergi)"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Ne – neon, magnesium eller aluminium?",
+      "svar": "neon"
+    },
+    {
+      "sporgsmaal": "Hvilken kraft holder os på Jordens overflade?",
+      "svar": "Tyngdekraften"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes en magnetisk pol der vender mod nord når magneten hænger frit?",
+      "svar": "Nordpol"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes lyd der kastes tilbage så man hører den igen?",
+      "svar": "Ekko"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Mn – titan, mangan eller helium?",
+      "svar": "mangan"
+    },
+    {
+      "sporgsmaal": "Hvordan skrives vand med kemiske symboler?",
+      "svar": "H₂O"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet N – titan, svovl eller kvælstof?",
+      "svar": "kvælstof"
+    },
+    {
+      "sporgsmaal": "Hvad bevæger sig hurtigst i luft – lys eller lyd?",
+      "svar": "Lys"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Al – aluminium, fluor eller bor?",
+      "svar": "aluminium"
+    },
+    {
+      "sporgsmaal": "Ved hvilken celsiustemperatur fryser rent vand ved normalt lufttryk?",
+      "svar": "0 °C"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Ar – fosfor, kobolt eller argon?",
+      "svar": "argon"
+    },
+    {
+      "sporgsmaal": "Hvor mange ben har en typisk voksen bille?",
+      "svar": "Seks"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet K – kalium, mangan eller svovl?",
+      "svar": "kalium"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet O – mangan, aluminium eller ilt?",
+      "svar": "ilt"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet S – fluor, svovl eller ilt?",
+      "svar": "svovl"
+    },
+    {
+      "sporgsmaal": "Hvad kalder man vand på fast form?",
+      "svar": "Is"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Ca – jern, ilt eller calcium?",
+      "svar": "calcium"
+    },
+    {
+      "sporgsmaal": "Hvilken planet er kendt for sine tydelige ringe af is og sten?",
+      "svar": "Saturn"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvem er kendt for ærteforsøgene der grundlagde den klassiske arvelighedslære?",
+      "svar": "Gregor Mendel"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har kviksølv?",
+      "svar": "Hg"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har palladium?",
+      "svar": "Pd"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har vismut?",
+      "svar": "Bi"
+    },
+    {
+      "sporgsmaal": "Hvad er SI-enheden for tryk?",
+      "svar": "Pascal"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har polonium?",
+      "svar": "Po"
+    },
+    {
+      "sporgsmaal": "Hvilket stof har den kemiske formel NaCl?",
+      "svar": "Natriumchlorid (køkkensalt)"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har brom?",
+      "svar": "Br"
+    },
+    {
+      "sporgsmaal": "Hvem opdagede penicillins antibakterielle virkning i 1928?",
+      "svar": "Alexander Fleming"
+    },
+    {
+      "sporgsmaal": "Hvem opdagede sammen med Pierre Curie radium i 1898?",
+      "svar": "Marie Curie"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har xenon?",
+      "svar": "Xe"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har krypton?",
+      "svar": "Kr"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har nikkel?",
+      "svar": "Ni"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes sammensmeltningen af lette atomkerner?",
+      "svar": "Fusion"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har radon?",
+      "svar": "Rn"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har rubidium?",
+      "svar": "Rb"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den danske seismolog som i 1936 argumenterede for Jordens indre kerne?",
+      "svar": "Inge Lehmann"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den mindste energipakke i elektromagnetisk stråling?",
+      "svar": "En foton"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof består grafit og diamant af?",
+      "svar": "Kulstof"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har kobber?",
+      "svar": "Cu"
+    },
+    {
+      "sporgsmaal": "Hvad er SI-enheden for kraft?",
+      "svar": "Newton"
+    },
+    {
+      "sporgsmaal": "Hvilken forsker opstillede de tre love for planetbaner der bærer hans navn?",
+      "svar": "Johannes Kepler"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har guld?",
+      "svar": "Au"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har sølv?",
+      "svar": "Ag"
+    },
+    {
+      "sporgsmaal": "Hvem fremsatte i 1913 atommodellen med kvantiserede baner?",
+      "svar": "Niels Bohr"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har radium?",
+      "svar": "Ra"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har platin?",
+      "svar": "Pt"
+    },
+    {
+      "sporgsmaal": "Hvad er SI-enheden for effekt?",
+      "svar": "Watt"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har barium?",
+      "svar": "Ba"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det når et stof går direkte fra fast form til gas?",
+      "svar": "Sublimation"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har arsen?",
+      "svar": "As"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har jod?",
+      "svar": "I"
+    },
+    {
+      "sporgsmaal": "Hvilken lov beskriver forholdet mellem strøm, spænding og modstand i en ohmsk leder?",
+      "svar": "Ohms lov"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har bly?",
+      "svar": "Pb"
+    },
+    {
+      "sporgsmaal": "Hvad er SI-enheden for frekvens?",
+      "svar": "Hertz"
+    },
+    {
+      "sporgsmaal": "Hvem påviste naturlig radioaktivitet i uransalte i 1896?",
+      "svar": "Henri Becquerel"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har tin?",
+      "svar": "Sn"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har selen?",
+      "svar": "Se"
+    },
+    {
+      "sporgsmaal": "Hvor mange kelvin svarer 0 °C til?",
+      "svar": "273,15 K"
+    },
+    {
+      "sporgsmaal": "Hvem opdagede røntgenstrålerne i 1895?",
+      "svar": "Wilhelm Conrad Röntgen"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har uran?",
+      "svar": "U"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har plutonium?",
+      "svar": "Pu"
+    },
+    {
+      "sporgsmaal": "Hvem påviste i 1820 at en elektrisk strøm påvirker en kompasnål?",
+      "svar": "Hans Christian Ørsted"
+    },
+    {
+      "sporgsmaal": "Hvad er SI-enheden for energi?",
+      "svar": "Joule"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes spaltningen af en tung atomkerne i mindre kerner?",
+      "svar": "Fission"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes et atom som har afgivet eller optaget elektroner?",
+      "svar": "En ion"
+    },
+    {
+      "sporgsmaal": "Hvilken partikel i atomkernen har ingen elektrisk ladning?",
+      "svar": "Neutronen"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes to atomer med samme protontal men forskelligt neutrontal?",
+      "svar": "Isotoper"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har zink?",
+      "svar": "Zn"
+    },
+    {
+      "sporgsmaal": "Hvilket kemisk symbol har wolfram?",
+      "svar": "W"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvor mange protoner findes i en atomkerne af calcium?",
+      "svar": "20"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof opdagede ægteparret Curie og opkaldte efter Maries fødeland?",
+      "svar": "Polonium"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har fluor?",
+      "svar": "9"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den termodynamiske tilstandsfunktion med symbolet S?",
+      "svar": "Entropi"
+    },
+    {
+      "sporgsmaal": "Hvilket bogstav bruges traditionelt om forholdet mellem en partikels hastighed og lysets hastighed i relativitetsteori?",
+      "svar": "Beta (β)"
+    },
+    {
+      "sporgsmaal": "Hvor mange kvarker af typen up indgår som valenskvarker i en proton?",
+      "svar": "To"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har beryllium?",
+      "svar": "4"
+    },
+    {
+      "sporgsmaal": "Hvilken planet var den første der blev fundet ved beregning af afvigelser i en anden planets bane?",
+      "svar": "Neptun"
+    },
+    {
+      "sporgsmaal": "Hvad er lysets præcise hastighed i vakuum i meter pr. sekund?",
+      "svar": "299.792.458 m/s"
+    },
+    {
+      "sporgsmaal": "Hvad hedder SI-enheden for elektrisk kapacitans?",
+      "svar": "Farad"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den proces hvor en kerne udsender en helium-4-kerne?",
+      "svar": "Alfahenfald"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes gruppen med neon, argon og krypton i det periodiske system?",
+      "svar": "Ædelgasserne"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har fosfor?",
+      "svar": "15"
+    },
+    {
+      "sporgsmaal": "Hvad er summen af oxidationstallene i et neutralt molekyle?",
+      "svar": "Nul"
+    },
+    {
+      "sporgsmaal": "Hvor mange protoner findes i en atomkerne af jern?",
+      "svar": "26"
+    },
+    {
+      "sporgsmaal": "Hvor mange protoner findes i en atomkerne af titan?",
+      "svar": "22"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har ilt?",
+      "svar": "8"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har bor?",
+      "svar": "5"
+    },
+    {
+      "sporgsmaal": "Hvilken elementarpartikel formidler den elektromagnetiske vekselvirkning?",
+      "svar": "Fotonen"
+    },
+    {
+      "sporgsmaal": "Hvilken enhed svarer til ét henfald pr. sekund?",
+      "svar": "Becquerel"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har neon?",
+      "svar": "10"
+    },
+    {
+      "sporgsmaal": "Hvor mange protoner findes i en atomkerne af magnesium?",
+      "svar": "12"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har kulstof?",
+      "svar": "6"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har aluminium?",
+      "svar": "13"
+    },
+    {
+      "sporgsmaal": "Hvilken fysiker formulerede usikkerhedsrelationen i 1927?",
+      "svar": "Werner Heisenberg"
+    },
+    {
+      "sporgsmaal": "Hvor mange protoner findes i en atomkerne af natrium?",
+      "svar": "11"
+    },
+    {
+      "sporgsmaal": "Hvor mange protoner findes i en atomkerne af brint?",
+      "svar": "1"
+    },
+    {
+      "sporgsmaal": "Hvilken lov angiver at strålingseffekten pr. areal fra et sort legeme er proportional med den absolutte temperatur i fjerde potens?",
+      "svar": "Stefan-Boltzmanns lov"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har kalium?",
+      "svar": "19"
+    },
+    {
+      "sporgsmaal": "Hvor mange protoner findes i en atomkerne af chrom?",
+      "svar": "24"
+    },
+    {
+      "sporgsmaal": "Hvilken ligning forbinder fotonenergi med frekvens via Plancks konstant?",
+      "svar": "E = hν"
+    },
+    {
+      "sporgsmaal": "Hvor mange protoner findes i en atomkerne af kobolt?",
+      "svar": "27"
+    },
+    {
+      "sporgsmaal": "Hvilken lov forbinder den inducerede elektromotoriske kraft med ændringen i magnetisk flux?",
+      "svar": "Faradays induktionslov"
+    },
+    {
+      "sporgsmaal": "Hvilken syre har sumformlen H₂SO₄?",
+      "svar": "Svovlsyre"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes lysets retningsændring ved skrå passage mellem medier med forskelligt brydningsindeks?",
+      "svar": "Refraktion"
+    },
+    {
+      "sporgsmaal": "Hvilket mineral definerer hårdhed 7 på Mohs-skalaen?",
+      "svar": "Kvarts"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har lithium?",
+      "svar": "3"
+    },
+    {
+      "sporgsmaal": "Hvor mange protoner findes i en atomkerne af klor?",
+      "svar": "17"
+    },
+    {
+      "sporgsmaal": "Hvem opdagede neutronen i 1932?",
+      "svar": "James Chadwick"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes SI-enheden for magnetisk fluxtæthed?",
+      "svar": "Tesla"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har argon?",
+      "svar": "18"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har mangan?",
+      "svar": "25"
+    },
+    {
+      "sporgsmaal": "Hvilken astronom opdagede pulsarer som ph.d.-studerende i 1967?",
+      "svar": "Jocelyn Bell Burnell"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har silicium?",
+      "svar": "14"
+    },
+    {
+      "sporgsmaal": "Hvor mange protoner findes i en atomkerne af svovl?",
+      "svar": "16"
+    },
+    {
+      "sporgsmaal": "Hvad hedder SI-enheden for induktans?",
+      "svar": "Henry"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har kvælstof?",
+      "svar": "7"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den temperatur hvor et stofs faste, flydende og gasformige fase kan være i ligevægt ved et bestemt tryk?",
+      "svar": "Tripelpunktets temperatur"
+    },
+    {
+      "sporgsmaal": "Hvilken lov siger at tryk gange volumen er konstant for en given mængde idealgas ved konstant temperatur?",
+      "svar": "Boyle-Mariottes lov"
+    },
+    {
+      "sporgsmaal": "Hvilket atomnummer har helium?",
+      "svar": "2"
+    }
+  ]
+}

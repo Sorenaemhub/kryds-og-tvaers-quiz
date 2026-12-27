@@ -1,0 +1,609 @@
+{
+  "kategori": "Danmark",
+  "let": [
+    {
+      "sporgsmaal": "Hvad hedder Danmarks nationalflag?",
+      "svar": "Dannebrog"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man Kronborg – Billund, Helsingør eller Odense?",
+      "svar": "Helsingør"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk fæstningsby hed oprindeligt Frederiksodde?",
+      "svar": "Fredericia"
+    },
+    {
+      "sporgsmaal": "Hvilken by er kendt for sit borgertårn og vægtergang i det sydvestlige Jylland – Ribe eller Skagen?",
+      "svar": "Ribe"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man Mennesket ved Havet – Nyborg, Sønderborg eller Esbjerg?",
+      "svar": "Esbjerg"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Cisternerne – Horsens, Frederiksberg eller Jelling?",
+      "svar": "Frederiksberg"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man ARoS – Esbjerg, Aarhus eller København?",
+      "svar": "Aarhus"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man Grenen – Helsingør, Kolding eller Skagen?",
+      "svar": "Skagen"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man Naturama – Jelling, Svendborg eller Randers?",
+      "svar": "Svendborg"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Jens Bangs Stenhus – Nyborg, Aalborg eller Skagen?",
+      "svar": "Aalborg"
+    },
+    {
+      "sporgsmaal": "Hvilken vikingekonge lod den store Jellingsten rejse?",
+      "svar": "Harald Blåtand"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man Bølgen – Helsingør, Ribe eller Vejle?",
+      "svar": "Vejle"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Trapholt – Roskilde, Kolding eller Rønne?",
+      "svar": "Kolding"
+    },
+    {
+      "sporgsmaal": "I hvilken østjysk by ligger en tropisk regnskov under tre kupler ved Gudenåen?",
+      "svar": "Randers"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Fjordenhus – Vejle, Silkeborg eller Hirtshals?",
+      "svar": "Vejle"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Johannes Larsen Museet – Odense, København eller Kerteminde?",
+      "svar": "Kerteminde"
+    },
+    {
+      "sporgsmaal": "Fra hvilken nordjysk by kan man se fyret på Stenbjerg tæt ved Nordsøen Oceanarium?",
+      "svar": "Hirtshals"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man H.C. Andersens Hus – Jelling, Silkeborg eller Odense?",
+      "svar": "Odense"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Tivoli – Esbjerg, Aarhus eller København?",
+      "svar": "København"
+    },
+    {
+      "sporgsmaal": "Hvilken ø ligger Hillerød på?",
+      "svar": "Sjælland"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man Koldinghus – Sønderborg, Kolding eller København?",
+      "svar": "Kolding"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man Nordsøen Oceanarium – Sønderborg, Hirtshals eller Billund?",
+      "svar": "Hirtshals"
+    },
+    {
+      "sporgsmaal": "Hvilken by ligger ved Storebæltsbroens vestlige ende på Fyn?",
+      "svar": "Nyborg"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man AQUA Akvarium og Dyrepark – Roskilde, Ribe eller Silkeborg?",
+      "svar": "Silkeborg"
+    },
+    {
+      "sporgsmaal": "Hvad hedder dagen før langfredag?",
+      "svar": "Skærtorsdag"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Den Gamle By – Kolding, Svendborg eller Aarhus?",
+      "svar": "Aarhus"
+    },
+    {
+      "sporgsmaal": "Hvilket hav møder Skagerrak ved Grenen?",
+      "svar": "Kattegat"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Fiskeri- og Søfartsmuseet – Fredericia, Esbjerg eller Vejle?",
+      "svar": "Esbjerg"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man Fyrkat – Hobro, Fredericia eller Esbjerg?",
+      "svar": "Hobro"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man FÆNGSLET – Esbjerg, København eller Horsens?",
+      "svar": "Horsens"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man Utzon Center – Aalborg, Silkeborg eller København?",
+      "svar": "Aalborg"
+    },
+    {
+      "sporgsmaal": "Hvad spiser man traditionelt til Mortensaften – and eller risengrød?",
+      "svar": "And"
+    },
+    {
+      "sporgsmaal": "Hvilken by var vært for den musikfestival på Dyrskuepladsen der fik Orange Scene?",
+      "svar": "Roskilde"
+    },
+    {
+      "sporgsmaal": "Hvilken dato i juni er det grundlovsdag?",
+      "svar": "5. juni"
+    },
+    {
+      "sporgsmaal": "Hvor ligger M/S Museet for Søfart – Horsens, Helsingør eller Kerteminde?",
+      "svar": "Helsingør"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man LEGOLAND – Billund, Hirtshals eller Kolding?",
+      "svar": "Billund"
+    },
+    {
+      "sporgsmaal": "Hvilken midtjysk by har en domkirke mellem søerne Nørresø og Søndersø?",
+      "svar": "Viborg"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man Rundetårn – Svendborg, Rønne eller København?",
+      "svar": "København"
+    },
+    {
+      "sporgsmaal": "Hvilken by ved Alssund har et slot hvor Christian 2. var fange?",
+      "svar": "Sønderborg"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Gasmuseet – Odense, Rønne eller Hobro?",
+      "svar": "Hobro"
+    },
+    {
+      "sporgsmaal": "Hvilken jysk by forbindes med Gorm den Gamle og to berømte runesten?",
+      "svar": "Jelling"
+    },
+    {
+      "sporgsmaal": "På hvilken ø ligger Odense?",
+      "svar": "Fyn"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Danmarks Forsorgsmuseum – Frederiksberg, Svendborg eller Skagen?",
+      "svar": "Svendborg"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Erichsens Gård – Rønne, Aalborg eller Skagen?",
+      "svar": "Rønne"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Industrimuseet – Rønne, Horsens eller Kolding?",
+      "svar": "Horsens"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man Hjorths Fabrik – Helsingør, Aarhus eller Rønne?",
+      "svar": "Rønne"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Skovgaard Museet – Viborg, Odense eller Svendborg?",
+      "svar": "Viborg"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk by finder man Vikingeskibsmuseet – Silkeborg, Roskilde eller Kolding?",
+      "svar": "Roskilde"
+    },
+    {
+      "sporgsmaal": "Hvor ligger Historiecenter Dybbøl Banke – Sønderborg, Aarhus eller Jelling?",
+      "svar": "Sønderborg"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den lille gave til den person der finder en hel mandel i risalamanden?",
+      "svar": "Mandelgaven"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvilken seværdighed i Silkeborg er opkaldt efter en dansk Cobra-maler?",
+      "svar": "Museum Jorn"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Horsens har til huse i det tidligere statsfængsel?",
+      "svar": "FÆNGSLET"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Hobro ligger i et gammelt gasværk ved havnen?",
+      "svar": "Gasmuseet"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Randers blev skabt som en kopi af Elvis Presleys hjem?",
+      "svar": "Graceland Randers (Memphis Mansion)"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Aalborg er opkaldt efter arkitekten bag Sydneys operahus?",
+      "svar": "Utzon Center"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Helsingør er bygget omkring en tørdok?",
+      "svar": "M/S Museet for Søfart"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Roskilde viser de fem Skuldelevskibe?",
+      "svar": "Vikingeskibsmuseet"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Randers viser tropiske miljøer under kupler?",
+      "svar": "Randers Regnskov"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Hobro er en ringborg fra vikingetiden?",
+      "svar": "Fyrkat"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Vejle er skabt af Olafur Eliasson og hans tegnestue?",
+      "svar": "Fjordenhus"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Hirtshals viser havlivet i Nordsøen?",
+      "svar": "Nordsøen Oceanarium"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Hirtshals er et hvidt fyrtårn på Stenbjerg?",
+      "svar": "Hirtshals Fyr"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Ribe har et fladt borgertårn?",
+      "svar": "Ribe Domkirke"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Aarhus er et frilandsmuseum med historiske byhuse?",
+      "svar": "Den Gamle By"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Kolding er et kongeslot der brændte i 1808?",
+      "svar": "Koldinghus"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Esbjerg består af fire hvide siddende figurer?",
+      "svar": "Mennesket ved Havet"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Horsens viser historiske arbejderboliger i et tidligere elværk?",
+      "svar": "Industrimuseet"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Svendborg viser udstoppede dyr i et naturhistorisk teater?",
+      "svar": "Naturama"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Nyborg er en gammel købmandsgård i Slotsgade?",
+      "svar": "Borgmestergården"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Rønne er et købstadshjem knyttet til Kristian Zahrtmann?",
+      "svar": "Erichsens Gård"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i København blev grundlagt af Georg Carstensen?",
+      "svar": "Tivoli"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Fredericia mindes sejren 6. juli 1849?",
+      "svar": "Den Tapre Landsoldat"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i København har en spiralgang til observatoriet?",
+      "svar": "Rundetårn"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Sønderborg var fængsel for Christian 2. fra 1532?",
+      "svar": "Sønderborg Slot"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Viborg ligger i byens gamle rådhus og viser en kunstnerslægts værker?",
+      "svar": "Skovgaard Museet"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Jelling er et oplevelsescenter om Harald Blåtand?",
+      "svar": "Kongernes Jelling"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Skagen er kendt for mødet mellem Skagerrak og Kattegat?",
+      "svar": "Grenen"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Rønne er en historisk keramikfabrik?",
+      "svar": "Hjorths Fabrik"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Billund åbnede i 1968 med modeller af byggeklodser?",
+      "svar": "LEGOLAND"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Aalborg blev bygget af en rig købmand i 1624?",
+      "svar": "Jens Bangs Stenhus"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Kerteminde ligger i fuglemalerens hjem?",
+      "svar": "Johannes Larsen Museet"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Viborg har monumentale billeder af Joakim Skovgaard?",
+      "svar": "Viborg Domkirke"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Frederiksberg viser kunst i et tidligere vandreservoir?",
+      "svar": "Cisternerne"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Svendborg ligger i en tidligere fattiggård?",
+      "svar": "Danmarks Forsorgsmuseum"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Sønderborg formidler krigen i 1864?",
+      "svar": "Historiecenter Dybbøl Banke"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Aarhus har en regnbuefarvet gang på taget?",
+      "svar": "ARoS"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Odense viser landlivet på Fyn i 1800-tallet?",
+      "svar": "Den Fynske Landsby"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Jelling omfatter Harald Blåtands store runesten?",
+      "svar": "Jellingstenene"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Hillerød ligger på tre små øer i Slotssøen?",
+      "svar": "Frederiksborg Slot"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Nyborg var mødested for middelalderens danehof?",
+      "svar": "Nyborg Slot"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Odense er opkaldt efter forfatteren til Den grimme ælling?",
+      "svar": "H.C. Andersens Hus"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Vejle er et boligbyggeri med fem bølgetoppe?",
+      "svar": "Bølgen"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Esbjerg har et sælarium ved kysten?",
+      "svar": "Fiskeri- og Søfartsmuseet"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Helsingør er kendt som Hamlets slot?",
+      "svar": "Kronborg"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Roskilde er gravkirke for mange danske regenter?",
+      "svar": "Roskilde Domkirke"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Skagen har kun tårnet tilbage over sandet?",
+      "svar": "Den Tilsandede Kirke"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Fredericia er et fæstningsanlæg med bastioner?",
+      "svar": "Fredericia Vold"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Silkeborg har særligt fokus på danske ferskvandsdyr?",
+      "svar": "AQUA Akvarium og Dyrepark"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Ribe genskaber livet i vikingetidens handelsby?",
+      "svar": "Ribe VikingeCenter"
+    },
+    {
+      "sporgsmaal": "Hvilken seværdighed i Kolding viser kunst og dansk møbeldesign ved fjorden?",
+      "svar": "Trapholt"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Vandtårnet af C.H. Clausen?",
+      "svar": "Esbjerg"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Store Torv på Bornholm?",
+      "svar": "Rønne"
+    },
+    {
+      "sporgsmaal": "Hvilket år åbnede Øresundsforbindelsen for vejtrafik?",
+      "svar": "2000"
+    },
+    {
+      "sporgsmaal": "Hvilken helgen har lagt navn til sankthans?",
+      "svar": "Johannes Døberen"
+    },
+    {
+      "sporgsmaal": "Hvilken konge underskrev Junigrundloven?",
+      "svar": "Frederik 7."
+    },
+    {
+      "sporgsmaal": "I hvilken by blev fredstraktaten mellem Danmark og Sverige i januar 1814 underskrevet?",
+      "svar": "Kiel"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Frederiksborgs barokhave?",
+      "svar": "Hillerød"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk arkitekt tegnede Grundtvigs Kirke i København oprindeligt?",
+      "svar": "P.V. Jensen-Klint"
+    },
+    {
+      "sporgsmaal": "Hvilken dag i ugen ligger Store Bededag traditionelt på?",
+      "svar": "Fredag"
+    },
+    {
+      "sporgsmaal": "Hvilken dato i 1945 om aftenen hørte danskerne budskabet om befrielsen fra London?",
+      "svar": "4. maj"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Brandts Klædefabrik?",
+      "svar": "Odense"
+    },
+    {
+      "sporgsmaal": "Hvilket år fandt slaget ved Fodevig sted?",
+      "svar": "1134"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Christiansminde?",
+      "svar": "Svendborg"
+    },
+    {
+      "sporgsmaal": "Hvilken helgendag falder den 13. december og fejres med lysoptog?",
+      "svar": "Luciadag"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Ragnarock?",
+      "svar": "Roskilde"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Mariager Fjords vestlige ende?",
+      "svar": "Hobro"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med det middelalderlige danehof på slottet ved Storebælt?",
+      "svar": "Nyborg"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Økolariet?",
+      "svar": "Vejle"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Prinsens Port?",
+      "svar": "Fredericia"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Nordslesvig genforenet med Danmark?",
+      "svar": "1920"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Dokk1?",
+      "svar": "Aarhus"
+    },
+    {
+      "sporgsmaal": "Hvilken dato fejres Valdemarsdag?",
+      "svar": "15. juni"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk konge afstod Skåne ved Roskildefreden?",
+      "svar": "Frederik 3."
+    },
+    {
+      "sporgsmaal": "I hvilket år blev Kalmarunionen formelt etableret?",
+      "svar": "1397"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Borgvold?",
+      "svar": "Viborg"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Brøndums Hotel?",
+      "svar": "Skagen"
+    },
+    {
+      "sporgsmaal": "Hvilket år fik Danmark sin første frie grundlov?",
+      "svar": "1849"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Tollundmanden?",
+      "svar": "Silkeborg"
+    },
+    {
+      "sporgsmaal": "I hvilken by ligger museet for maleren Michael Kvium og billedhuggeren Bjørn Nørgaards værker ved Caroline Amalie Lund?",
+      "svar": "Horsens"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Kulturværftet?",
+      "svar": "Helsingør"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev den første Lillebæltsbro indviet?",
+      "svar": "1935"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev kvinder valgbare til Rigsdagen ved en grundlovsændring?",
+      "svar": "1915"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med LEGO House?",
+      "svar": "Billund"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Musikkens Hus ved Limfjorden?",
+      "svar": "Aalborg"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Stormflodssøjlen?",
+      "svar": "Ribe"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Geografisk Have?",
+      "svar": "Kolding"
+    },
+    {
+      "sporgsmaal": "Hvilken by forbinder Kong Christian X’s Bro med fastlandet over Alssund?",
+      "svar": "Sønderborg"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med færgerne til Kristiansand?",
+      "svar": "Hirtshals"
+    },
+    {
+      "sporgsmaal": "I hvilken by ligger det gamle rådhus på Rådhustorvet med statuen af Niels Ebbesen?",
+      "svar": "Randers"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den tirsdag i fastelavnstiden hvor man traditionelt spiste hvid mad?",
+      "svar": "Hvide tirsdag"
+    },
+    {
+      "sporgsmaal": "Hvilket år åbnede Storebæltsforbindelsen for biler?",
+      "svar": "1998"
+    },
+    {
+      "sporgsmaal": "Hvilket år løb det første danske passagertog mellem København og Roskilde?",
+      "svar": "1847"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk konge lod Børsen i København opføre?",
+      "svar": "Christian 4."
+    },
+    {
+      "sporgsmaal": "Hvem skrev teksten til Kong Christian stod ved højen mast?",
+      "svar": "Johannes Ewald"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Nordhøjen og Sydhøjen?",
+      "svar": "Jelling"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk by forbindes med Nyboder?",
+      "svar": "København"
+    },
+    {
+      "sporgsmaal": "Hvem skrev teksten til Der er et yndigt land?",
+      "svar": "Adam Oehlenschläger"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev stavnsbåndets gradvise ophævelse besluttet?",
+      "svar": "1788"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev den danske enevælde indført?",
+      "svar": "1660"
+    },
+    {
+      "sporgsmaal": "Hvilken konge forbindes med sagnet om Dannebrogs fald i Estland?",
+      "svar": "Valdemar Sejr"
+    }
+  ]
+}

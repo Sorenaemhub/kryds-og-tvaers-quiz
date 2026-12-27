@@ -1,0 +1,609 @@
+{
+  "kategori": "Cykelsport",
+  "let": [
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1998 – Egan Bernal, Chris Froome eller Marco Pantani?",
+      "svar": "Marco Pantani"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Tadej Pogačar fra ved Tour-sejren i 2024 – Italien, Slovenien eller Storbritannien?",
+      "svar": "Slovenien"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1995 – Geraint Thomas, Vincenzo Nibali eller Miguel Indurain?",
+      "svar": "Miguel Indurain"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1991 – Stephen Roche, Miguel Indurain eller Vincenzo Nibali?",
+      "svar": "Miguel Indurain"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1988 – Miguel Indurain, Egan Bernal eller Pedro Delgado?",
+      "svar": "Pedro Delgado"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Jonas Vingegaard fra ved Tour-sejren i 2022 – Irland, Storbritannien eller Danmark?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Chris Froome fra ved Tour-sejren i 2015 – Irland, Danmark eller Storbritannien?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Pedro Delgado fra ved Tour-sejren i 1988 – Irland, Tyskland eller Spanien?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Stephen Roche fra ved Tour-sejren i 1987 – Colombia, Spanien eller Irland?",
+      "svar": "Irland"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Vincenzo Nibali fra ved Tour-sejren i 2014 – Italien, Danmark eller Storbritannien?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 2023 – Vincenzo Nibali, Jonas Vingegaard eller Pedro Delgado?",
+      "svar": "Jonas Vingegaard"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1990 – Greg LeMond, Geraint Thomas eller Tadej Pogačar?",
+      "svar": "Greg LeMond"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1985 – Chris Froome, Marco Pantani eller Bernard Hinault?",
+      "svar": "Bernard Hinault"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1987 – Tadej Pogačar, Jan Ullrich eller Stephen Roche?",
+      "svar": "Stephen Roche"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Greg LeMond fra ved Tour-sejren i 1989 – USA, Tyskland eller Frankrig?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Miguel Indurain fra ved Tour-sejren i 1992 – Spanien, Italien eller Frankrig?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1989 – Marco Pantani, Jan Ullrich eller Greg LeMond?",
+      "svar": "Greg LeMond"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1986 – Greg LeMond, Marco Pantani eller Tadej Pogačar?",
+      "svar": "Greg LeMond"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 2021 – Jonas Vingegaard, Egan Bernal eller Tadej Pogačar?",
+      "svar": "Tadej Pogačar"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 2020 – Vincenzo Nibali, Tadej Pogačar eller Bjarne Riis?",
+      "svar": "Tadej Pogačar"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Bjarne Riis fra ved Tour-sejren i 1996 – Frankrig, Irland eller Danmark?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 2022 – Jonas Vingegaard, Stephen Roche eller Pedro Delgado?",
+      "svar": "Jonas Vingegaard"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 2017 – Chris Froome, Tadej Pogačar eller Greg LeMond?",
+      "svar": "Chris Froome"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Chris Froome fra ved Tour-sejren i 2016 – Storbritannien, Italien eller Spanien?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 2024 – Jan Ullrich, Geraint Thomas eller Tadej Pogačar?",
+      "svar": "Tadej Pogačar"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Greg LeMond fra ved Tour-sejren i 1990 – Colombia, USA eller Frankrig?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Geraint Thomas fra ved Tour-sejren i 2018 – Irland, Tyskland eller Storbritannien?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 2016 – Chris Froome, Greg LeMond eller Bjarne Riis?",
+      "svar": "Chris Froome"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 2018 – Egan Bernal, Vincenzo Nibali eller Geraint Thomas?",
+      "svar": "Geraint Thomas"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 2019 – Egan Bernal, Marco Pantani eller Greg LeMond?",
+      "svar": "Egan Bernal"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Jonas Vingegaard fra ved Tour-sejren i 2023 – Slovenien, USA eller Danmark?",
+      "svar": "Danmark"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1996 – Bjarne Riis, Stephen Roche eller Egan Bernal?",
+      "svar": "Bjarne Riis"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Tadej Pogačar fra ved Tour-sejren i 2021 – Slovenien, USA eller Colombia?",
+      "svar": "Slovenien"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Chris Froome fra ved Tour-sejren i 2017 – Storbritannien, Danmark eller Spanien?",
+      "svar": "Storbritannien"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Marco Pantani fra ved Tour-sejren i 1998 – Italien, Colombia eller Spanien?",
+      "svar": "Italien"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Miguel Indurain fra ved Tour-sejren i 1993 – Irland, Slovenien eller Spanien?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1997 – Jan Ullrich, Stephen Roche eller Pedro Delgado?",
+      "svar": "Jan Ullrich"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 2014 – Chris Froome, Vincenzo Nibali eller Miguel Indurain?",
+      "svar": "Vincenzo Nibali"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Greg LeMond fra ved Tour-sejren i 1986 – Frankrig, USA eller Italien?",
+      "svar": "USA"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Miguel Indurain fra ved Tour-sejren i 1991 – Slovenien, Spanien eller Danmark?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Egan Bernal fra ved Tour-sejren i 2019 – Colombia, Tyskland eller Storbritannien?",
+      "svar": "Colombia"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Jan Ullrich fra ved Tour-sejren i 1997 – Irland, Danmark eller Tyskland?",
+      "svar": "Tyskland"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Tadej Pogačar fra ved Tour-sejren i 2020 – Danmark, Colombia eller Slovenien?",
+      "svar": "Slovenien"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1992 – Miguel Indurain, Jonas Vingegaard eller Stephen Roche?",
+      "svar": "Miguel Indurain"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Miguel Indurain fra ved Tour-sejren i 1994 – Slovenien, Frankrig eller Spanien?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Bernard Hinault fra ved Tour-sejren i 1985 – Spanien, Storbritannien eller Frankrig?",
+      "svar": "Frankrig"
+    },
+    {
+      "sporgsmaal": "Hvilket land kom Miguel Indurain fra ved Tour-sejren i 1995 – Tyskland, Spanien eller Danmark?",
+      "svar": "Spanien"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1994 – Miguel Indurain, Jonas Vingegaard eller Bernard Hinault?",
+      "svar": "Miguel Indurain"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 2015 – Vincenzo Nibali, Jan Ullrich eller Chris Froome?",
+      "svar": "Chris Froome"
+    },
+    {
+      "sporgsmaal": "Hvem vandt Tour de France for herrer i 1993 – Bjarne Riis, Miguel Indurain eller Chris Froome?",
+      "svar": "Miguel Indurain"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1986?",
+      "svar": "Eric Vanderaerden"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1989?",
+      "svar": "Laurent Fignon"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 2015?",
+      "svar": "Peter Sagan"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 2017?",
+      "svar": "Rigoberto Urán"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1995?",
+      "svar": "Laurent Jalabert"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1994?",
+      "svar": "Piotr Ugrumov"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 2019?",
+      "svar": "Geraint Thomas"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 2014?",
+      "svar": "Jean-Christophe Péraud"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1993?",
+      "svar": "Djamolidine Abdoujaparov"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 2019?",
+      "svar": "Peter Sagan"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1990?",
+      "svar": "Olaf Ludwig"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 2023?",
+      "svar": "Tadej Pogačar"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1993?",
+      "svar": "Tony Rominger"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1988?",
+      "svar": "Steven Rooks"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 2020?",
+      "svar": "Sam Bennett"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1990?",
+      "svar": "Claudio Chiappucci"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1998?",
+      "svar": "Erik Zabel"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1985?",
+      "svar": "Greg LeMond"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 2016?",
+      "svar": "Romain Bardet"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1997?",
+      "svar": "Erik Zabel"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 2018?",
+      "svar": "Peter Sagan"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1998?",
+      "svar": "Jan Ullrich"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1995?",
+      "svar": "Alex Zülle"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 2021?",
+      "svar": "Jonas Vingegaard"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1996?",
+      "svar": "Erik Zabel"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1985?",
+      "svar": "Sean Kelly"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 2014?",
+      "svar": "Peter Sagan"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 2018?",
+      "svar": "Tom Dumoulin"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 2022?",
+      "svar": "Wout van Aert"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1987?",
+      "svar": "Jean-Paul van Poppel"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1997?",
+      "svar": "Richard Virenque"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1987?",
+      "svar": "Pedro Delgado"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 2020?",
+      "svar": "Primož Roglič"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 2024?",
+      "svar": "Biniam Girmay"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1988?",
+      "svar": "Eddy Planckaert"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1989?",
+      "svar": "Sean Kelly"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 2024?",
+      "svar": "Jonas Vingegaard"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1992?",
+      "svar": "Laurent Jalabert"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 2021?",
+      "svar": "Mark Cavendish"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 2016?",
+      "svar": "Peter Sagan"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1996?",
+      "svar": "Jan Ullrich"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 2023?",
+      "svar": "Jasper Philipsen"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1986?",
+      "svar": "Bernard Hinault"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 2017?",
+      "svar": "Michael Matthews"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1992?",
+      "svar": "Claudio Chiappucci"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1994?",
+      "svar": "Djamolidine Abdoujaparov"
+    },
+    {
+      "sporgsmaal": "Hvem vandt den grønne pointtrøje i Tour de France i 1991?",
+      "svar": "Djamolidine Abdoujaparov"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 2015?",
+      "svar": "Nairo Quintana"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 2022?",
+      "svar": "Tadej Pogačar"
+    },
+    {
+      "sporgsmaal": "Hvem blev nummer to samlet i mændenes Tour de France i 1991?",
+      "svar": "Gianni Bugno"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 2017?",
+      "svar": "Düsseldorf"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 2024?",
+      "svar": "Firenze"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 2018?",
+      "svar": "Noirmoutier-en-l’Île"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 2015?",
+      "svar": "Utrecht"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 2015?",
+      "svar": "Chris Froome"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1993?",
+      "svar": "Tony Rominger"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1986?",
+      "svar": "Bernard Hinault"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1998?",
+      "svar": "Dublin"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1996?",
+      "svar": "Richard Virenque"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 2020?",
+      "svar": "Tadej Pogačar"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1990?",
+      "svar": "Thierry Claveyrolat"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 2023?",
+      "svar": "Giulio Ciccone"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1991?",
+      "svar": "Lyon"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1988?",
+      "svar": "La Baule / Pornichet"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1990?",
+      "svar": "Futuroscope"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1998?",
+      "svar": "Christophe Rinero"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1988?",
+      "svar": "Steven Rooks"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1993?",
+      "svar": "Le Puy du Fou"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 2018?",
+      "svar": "Julian Alaphilippe"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 2024?",
+      "svar": "Richard Carapaz"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1987?",
+      "svar": "Luis Herrera"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1985?",
+      "svar": "Luis Herrera"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1996?",
+      "svar": "’s-Hertogenbosch"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1992?",
+      "svar": "San Sebastián"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1987?",
+      "svar": "Vestberlin"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 2020?",
+      "svar": "Nice"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1997?",
+      "svar": "Richard Virenque"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 2019?",
+      "svar": "Bruxelles"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1985?",
+      "svar": "Plumelec"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 2016?",
+      "svar": "Mont-Saint-Michel"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1989?",
+      "svar": "Luxembourg"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 2021?",
+      "svar": "Tadej Pogačar"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1997?",
+      "svar": "Rouen"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 2016?",
+      "svar": "Rafał Majka"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 2014?",
+      "svar": "Leeds"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 2023?",
+      "svar": "Bilbao"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 2021?",
+      "svar": "Brest"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1994?",
+      "svar": "Richard Virenque"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1995?",
+      "svar": "Saint-Brieuc"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1989?",
+      "svar": "Gert-Jan Theunisse"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1986?",
+      "svar": "Boulogne-Billancourt"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 2022?",
+      "svar": "Jonas Vingegaard"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 1994?",
+      "svar": "Lille"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 2017?",
+      "svar": "Warren Barguil"
+    },
+    {
+      "sporgsmaal": "Hvilket sted var vært for Grand Départ i Tour de France i 2022?",
+      "svar": "København"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 2019?",
+      "svar": "Romain Bardet"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 2014?",
+      "svar": "Rafał Majka"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1992?",
+      "svar": "Claudio Chiappucci"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1991?",
+      "svar": "Claudio Chiappucci"
+    },
+    {
+      "sporgsmaal": "Hvem vandt bjergkonkurrencen i Tour de France i 1995?",
+      "svar": "Richard Virenque"
+    }
+  ]
+}

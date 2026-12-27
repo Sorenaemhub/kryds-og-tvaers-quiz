@@ -1,0 +1,609 @@
+{
+  "kategori": "Kunst",
+  "let": [
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Bacchus (Uffiziernes version)« – Viggo Johansen, Caravaggio eller Sandro Botticelli?",
+      "svar": "Caravaggio"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »American Gothic« – Grant Wood, Christen Købke eller Bertel Thorvaldsen?",
+      "svar": "Grant Wood"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Mona Lisa« – Leonardo da Vinci, Paul Cézanne eller Pablo Picasso?",
+      "svar": "Leonardo da Vinci"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Friheden fører folket« – Théodore Géricault, Salvador Dalí eller Eugène Delacroix?",
+      "svar": "Eugène Delacroix"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Udsigt fra Dosseringen ved Sortedamssøen« – Martinus Rørbye, Hieronymus Bosch eller Christen Købke?",
+      "svar": "Christen Købke"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Impression, soleil levant« – Claude Monet, Pablo Picasso eller J.M.W. Turner?",
+      "svar": "Claude Monet"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Vandreren over tågehavet« – Rafael, Caspar David Friedrich eller Leonardo da Vinci?",
+      "svar": "Caspar David Friedrich"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »En søndag eftermiddag på øen La Grande Jatte« – Georges Seurat, Pablo Picasso eller Paul Cézanne?",
+      "svar": "Georges Seurat"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Babelstårnet (den store version)« – Caravaggio, Pieter Bruegel den Ældre eller P.S. Krøyer?",
+      "svar": "Pieter Bruegel den Ældre"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Frokost i det grønne« – Rafael, Édouard Manet eller Salvador Dalí?",
+      "svar": "Édouard Manet"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Primavera« – Michelangelo, Frida Kahlo eller Sandro Botticelli?",
+      "svar": "Sandro Botticelli"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Bebudelsen (Uffiziernes version fra ca. 1472)« – Grant Wood, Leonardo da Vinci eller J.Th. Lundbye?",
+      "svar": "Leonardo da Vinci"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Nighthawks« – Bertel Thorvaldsen, Caravaggio eller Edward Hopper?",
+      "svar": "Edward Hopper"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Jason med det gyldne skind« – Bertel Thorvaldsen, Artemisia Gentileschi eller Hieronymus Bosch?",
+      "svar": "Bertel Thorvaldsen"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Den 3. maj 1808« – Claude Monet, Francisco Goya eller J.M.W. Turner?",
+      "svar": "Francisco Goya"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Skolen i Athen« – Rafael, Johannes Vermeer eller Georges Seurat?",
+      "svar": "Rafael"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Pige med perleørering« – Théodore Géricault, Jacques-Louis David eller Johannes Vermeer?",
+      "svar": "Johannes Vermeer"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »David i marmor (1501–1504)« – John Constable, Théodore Géricault eller Michelangelo?",
+      "svar": "Michelangelo"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Bal du moulin de la Galette« – Francisco Goya, John Constable eller Pierre-Auguste Renoir?",
+      "svar": "Pierre-Auguste Renoir"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Jægere i sneen« – Michael Ancher, Pieter Bruegel den Ældre eller Andy Warhol?",
+      "svar": "Pieter Bruegel den Ældre"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Laocoön (maleriet fra ca. 1610–1614)« – El Greco, Bertel Thorvaldsen eller Sandro Botticelli?",
+      "svar": "El Greco"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Venus’ fødsel« – Leonardo da Vinci, Rafael eller Sandro Botticelli?",
+      "svar": "Sandro Botticelli"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »The Fighting Temeraire« – Paul Cézanne, Caspar David Friedrich eller J.M.W. Turner?",
+      "svar": "J.M.W. Turner"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Den sårede hjort« – Hieronymus Bosch, Pieter Bruegel den Ældre eller Frida Kahlo?",
+      "svar": "Frida Kahlo"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Guernica« – Francisco Goya, Paul Cézanne eller Pablo Picasso?",
+      "svar": "Pablo Picasso"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Absinten« – Johannes Vermeer, Edgar Degas eller Vincent van Gogh?",
+      "svar": "Edgar Degas"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Nattevagten« – Théodore Géricault, Leonardo da Vinci eller Rembrandt?",
+      "svar": "Rembrandt"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Skriget (1893)« – Rembrandt, Edvard Munch eller Gustav Klimt?",
+      "svar": "Edvard Munch"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Udsigt fra kunstnerens vindue« – C.W. Eckersberg, Martinus Rørbye eller Michelangelo?",
+      "svar": "Martinus Rørbye"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Hip, hip, hurra!« – Andy Warhol, Pieter Bruegel den Ældre eller P.S. Krøyer?",
+      "svar": "P.S. Krøyer"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Glade jul« – Viggo Johansen, Christen Købke eller Michael Ancher?",
+      "svar": "Viggo Johansen"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Den sidste nadver i refektoriet i Milano« – Leonardo da Vinci, Michael Ancher eller Andy Warhol?",
+      "svar": "Leonardo da Vinci"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Vil han klare pynten?«? Grant Wood, Bertel Thorvaldsen eller Michael Ancher?",
+      "svar": "Michael Ancher"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Medusas flåde« – Francisco Goya, Jacques-Louis David eller Théodore Géricault?",
+      "svar": "Théodore Géricault"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »En dansk kyst. Motiv fra Kitnæs ved Roskilde Fjord« – J.Th. Lundbye, Andy Warhol eller Grant Wood?",
+      "svar": "J.Th. Lundbye"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Las Meninas« – Leonardo da Vinci, Georges Seurat eller Diego Velázquez?",
+      "svar": "Diego Velázquez"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Napoleons kroning (Louvre-versionen)« – Rembrandt, J.M.W. Turner eller Jacques-Louis David?",
+      "svar": "Jacques-Louis David"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Judith halshugger Holofernes (Uffiziernes version)« – Michelangelo, Artemisia Gentileschi eller Anna Ancher?",
+      "svar": "Artemisia Gentileschi"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Adams skabelse« – Leonardo da Vinci, Michelangelo eller Bertel Thorvaldsen?",
+      "svar": "Michelangelo"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Hukommelsens bestandighed« – Salvador Dalí, John Constable eller Eugène Delacroix?",
+      "svar": "Salvador Dalí"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Stjernenatten« – Francisco Goya, Edvard Munch eller Vincent van Gogh?",
+      "svar": "Vincent van Gogh"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Solskin i den blå stue« – Michelangelo, C.W. Eckersberg eller Anna Ancher?",
+      "svar": "Anna Ancher"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Sommeraften ved Skagen Sønderstrand« – P.S. Krøyer, Christen Købke eller Grant Wood?",
+      "svar": "P.S. Krøyer"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Kortspillerne (Orsay-versionen)« – Edvard Munch, Paul Cézanne eller Vincent van Gogh?",
+      "svar": "Paul Cézanne"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »De to Fridaer« – Pieter Bruegel den Ældre, Frida Kahlo eller Sandro Botticelli?",
+      "svar": "Frida Kahlo"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Campbell’s Soup Cans« – Andy Warhol, Bertel Thorvaldsen eller Grant Wood?",
+      "svar": "Andy Warhol"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Høvognen« – Théodore Géricault, John Constable eller Édouard Manet?",
+      "svar": "John Constable"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »Kysset (1907–1908)« – Paul Cézanne, Sandro Botticelli eller Gustav Klimt?",
+      "svar": "Gustav Klimt"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »De jordiske lysters have« – Anna Ancher, Hieronymus Bosch eller Frida Kahlo?",
+      "svar": "Hieronymus Bosch"
+    },
+    {
+      "sporgsmaal": "Hvem skabte kunstværket »En nøgen kvinde sætter sit hår foran et spejl« – C.W. Eckersberg, Christen Købke eller Sandro Botticelli?",
+      "svar": "C.W. Eckersberg"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Hamburger Kunsthalle med »Vandreren over tågehavet« af Caspar David Friedrich?",
+      "svar": "Hamborg"
+    },
+    {
+      "sporgsmaal": "Hvilken fjord ligger Kitnæs ved i Lundbyes maleri fra 1843?",
+      "svar": "Roskilde Fjord"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Prado med »De jordiske lysters have« af Hieronymus Bosch?",
+      "svar": "Madrid"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Rijksmuseum med »Nattevagten« af Rembrandt?",
+      "svar": "Amsterdam"
+    },
+    {
+      "sporgsmaal": "I hvilket italiensk kloster malede Leonardo da Vinci Den sidste nadver?",
+      "svar": "Santa Maria delle Grazie i Milano"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Musée d’Orsay med »Kortspillerne (Orsay-versionen)« af Paul Cézanne?",
+      "svar": "Paris"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Museo de Arte Moderno med »De to Fridaer« af Frida Kahlo?",
+      "svar": "Mexico City"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Uffizierne med »Judith halshugger Holofernes (Uffiziernes version)« af Artemisia Gentileschi?",
+      "svar": "Firenze"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Mauritshuis med »Pige med perleørering« af Johannes Vermeer?",
+      "svar": "Haag"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Thorvaldsens Museum med »Jason med det gyldne skind« af Bertel Thorvaldsen?",
+      "svar": "København"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat rummer Det Sixtinske Kapel med »Adams skabelse« af Michelangelo?",
+      "svar": "Vatikanstaten"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Musée d’Orsay med »Bal du moulin de la Galette« af Pierre-Auguste Renoir?",
+      "svar": "Paris"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk malerkoloni tilhørte Anna Ancher?",
+      "svar": "Skagensmalerne"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Uffizierne med »Venus’ fødsel« af Sandro Botticelli?",
+      "svar": "Firenze"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Art Institute med »En søndag eftermiddag på øen La Grande Jatte« af Georges Seurat?",
+      "svar": "Chicago"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Uffizierne med »Bebudelsen (Uffiziernes version fra ca. 1472)« af Leonardo da Vinci?",
+      "svar": "Firenze"
+    },
+    {
+      "sporgsmaal": "Hvilken mexicansk by rummer Frida Kahlos blå hus i Coyoacán?",
+      "svar": "Mexico City"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Uffizierne med »Bacchus (Uffiziernes version)« af Caravaggio?",
+      "svar": "Firenze"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Uffizierne med »Primavera« af Sandro Botticelli?",
+      "svar": "Firenze"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Musée d’Orsay med »Frokost i det grønne« af Édouard Manet?",
+      "svar": "Paris"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser MoMA med »Campbell’s Soup Cans« af Andy Warhol?",
+      "svar": "New York"
+    },
+    {
+      "sporgsmaal": "Hvilken juletradition viser Viggo Johansens Glade jul?",
+      "svar": "Dans om juletræet"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Art Institute med »American Gothic« af Grant Wood?",
+      "svar": "Chicago"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser MoMA med »Hukommelsens bestandighed« af Salvador Dalí?",
+      "svar": "New York"
+    },
+    {
+      "sporgsmaal": "Hvor i Danmark foregik C.W. Eckersbergs undervisning på Kunstakademiet – København eller Aarhus?",
+      "svar": "København"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk kunstepoke tilhører Martinus Rørbye?",
+      "svar": "Guldalderen"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Louvre med »Mona Lisa« af Leonardo da Vinci?",
+      "svar": "Paris"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Musée d’Orsay med »Absinten« af Edgar Degas?",
+      "svar": "Paris"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Prado med »Las Meninas« af Diego Velázquez?",
+      "svar": "Madrid"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Kunsthistorisches Museum med »Babelstårnet (den store version)« af Pieter Bruegel den Ældre?",
+      "svar": "Wien"
+    },
+    {
+      "sporgsmaal": "Hvilken kunstnerkoloni tilhørte Michael Ancher, som malede Vil han klare pynten?",
+      "svar": "Skagensmalerne"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Prado med »Den 3. maj 1808« af Francisco Goya?",
+      "svar": "Madrid"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Art Institute med »Nighthawks« af Edward Hopper?",
+      "svar": "Chicago"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Kunsthistorisches Museum med »Jægere i sneen« af Pieter Bruegel den Ældre?",
+      "svar": "Wien"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Belvedere med »Kysset (1907–1908)« af Gustav Klimt?",
+      "svar": "Wien"
+    },
+    {
+      "sporgsmaal": "Ved hvilken dansk by går de to kvinder på stranden i Krøyers maleri fra 1893?",
+      "svar": "Skagen"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Galleria dell’Accademia med »David i marmor (1501–1504)« af Michelangelo?",
+      "svar": "Firenze"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser National Gallery med »The Fighting Temeraire« af J.M.W. Turner?",
+      "svar": "London"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser MoMA med »Stjernenatten« af Vincent van Gogh?",
+      "svar": "New York"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat rummer det apostolske palads med »Skolen i Athen« af Rafael?",
+      "svar": "Vatikanstaten"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Reina Sofía med »Guernica« af Pablo Picasso?",
+      "svar": "Madrid"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser National Gallery med »Høvognen« af John Constable?",
+      "svar": "London"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Louvre med »Friheden fører folket« af Eugène Delacroix?",
+      "svar": "Paris"
+    },
+    {
+      "sporgsmaal": "Hvilken bys søer optræder i Christen Købkes motiver fra Dosseringen?",
+      "svar": "København"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Göteborgs konstmuseum med »Hip, hip, hurra!« af P.S. Krøyer?",
+      "svar": "Göteborg"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser National Gallery of Art med »Laocoön (maleriet fra ca. 1610–1614)« af El Greco?",
+      "svar": "Washington D.C."
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Musée Marmottan Monet med »Impression, soleil levant« af Claude Monet?",
+      "svar": "Paris"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Louvre med »Medusas flåde« af Théodore Géricault?",
+      "svar": "Paris"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Nasjonalmuseet med »Skriget (1893)« af Edvard Munch?",
+      "svar": "Oslo"
+    },
+    {
+      "sporgsmaal": "Hvilken by eller bystat huser Louvre med »Napoleons kroning (Louvre-versionen)« af Jacques-Louis David?",
+      "svar": "Paris"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilket bløddyrs skal står Venus på i Botticellis Venus’ fødsel?",
+      "svar": "En kammusling"
+    },
+    {
+      "sporgsmaal": "Hvilket ædelmetal er karakteristisk for Klimts gyldne periode?",
+      "svar": "Guld"
+    },
+    {
+      "sporgsmaal": "Hvad hed Viggo Johansens hustru som var kusine til Anna Ancher?",
+      "svar": "Martha Møller"
+    },
+    {
+      "sporgsmaal": "Hvilket træ er Mona Lisas malerplade lavet af?",
+      "svar": "Poppel"
+    },
+    {
+      "sporgsmaal": "Hvilket norsk navn har Edvard Munchs Skriget?",
+      "svar": "Skrik"
+    },
+    {
+      "sporgsmaal": "Hvilket fæstningsanlæg i København voksede Christen Købke op i som søn af bageren?",
+      "svar": "Kastellet"
+    },
+    {
+      "sporgsmaal": "I hvilket parisisk kvarter lå Moulin de la Galette?",
+      "svar": "Montmartre"
+    },
+    {
+      "sporgsmaal": "Hvilken mexicansk muralist giftede Frida Kahlo sig med to gange?",
+      "svar": "Diego Rivera"
+    },
+    {
+      "sporgsmaal": "Hvilken årstid viser Bruegels Jægere i sneen?",
+      "svar": "Vinter"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Rembrandts Nattevagten færdiggjort?",
+      "svar": "1642"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den lille infanta i centrum af Las Meninas?",
+      "svar": "Margarita Teresa"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes en figur set bagfra som hos Caspar David Friedrich med et tysk kunsthistorisk udtryk?",
+      "svar": "Rückenfigur"
+    },
+    {
+      "sporgsmaal": "Hvad hed Anna og Michael Anchers datter der ses i Solskin i den blå stue?",
+      "svar": "Helga Ancher"
+    },
+    {
+      "sporgsmaal": "Hvilken britisk kunstsamler bestilte marmorudgaven af Thorvaldsens Jason?",
+      "svar": "Thomas Hope"
+    },
+    {
+      "sporgsmaal": "Ved hvilken fransk by lå hospitalet hvor van Gogh malede Stjernenatten?",
+      "svar": "Saint-Rémy-de-Provence"
+    },
+    {
+      "sporgsmaal": "Hvilken pave bestilte Michelangelos loft i Det Sixtinske Kapel?",
+      "svar": "Julius 2."
+    },
+    {
+      "sporgsmaal": "Hvilke genstande hænger slapt i Dalís Hukommelsens bestandighed?",
+      "svar": "Lommeure"
+    },
+    {
+      "sporgsmaal": "På hvilken middelhavsø blev El Greco født?",
+      "svar": "Kreta"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Krøyers Hip, hip, hurra! færdigt?",
+      "svar": "1888"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk guldaldermaler var lærer for både Christen Købke og Wilhelm Bendz?",
+      "svar": "C.W. Eckersberg"
+    },
+    {
+      "sporgsmaal": "Hvilken engelsk flod ses i Constables Høvognen?",
+      "svar": "Stour"
+    },
+    {
+      "sporgsmaal": "Hvilken maleteknik forbindes med Seurats små separate farveprikker?",
+      "svar": "Pointillisme"
+    },
+    {
+      "sporgsmaal": "Hvilken munkeorden tilhørte klosteret Santa Maria delle Grazie i Milano?",
+      "svar": "Dominikanerne"
+    },
+    {
+      "sporgsmaal": "Hvilken bibelsk bog rummer historien bag Bruegels skildring af Babelstårnet?",
+      "svar": "Første Mosebog"
+    },
+    {
+      "sporgsmaal": "Hvor mange personer ses inde i dineren i Hoppers Nighthawks inklusive medarbejderen?",
+      "svar": "Fire"
+    },
+    {
+      "sporgsmaal": "Hvilken havneby viser Monets Impression, soleil levant?",
+      "svar": "Le Havre"
+    },
+    {
+      "sporgsmaal": "I hvilken norsk by blev Martinus Rørbye født?",
+      "svar": "Drammen"
+    },
+    {
+      "sporgsmaal": "Hvilken ærkeengel bringer budskabet til Maria i den traditionelle bebudelsesscene?",
+      "svar": "Gabriel"
+    },
+    {
+      "sporgsmaal": "Hvilken revolution i Frankrig skildrer Delacroix i Friheden fører folket?",
+      "svar": "Julirevolutionen i 1830"
+    },
+    {
+      "sporgsmaal": "Hvem går sammen med Marie Krøyer i Sommeraften ved Skagen Sønderstrand?",
+      "svar": "Anna Ancher"
+    },
+    {
+      "sporgsmaal": "I hvilken amerikansk delstat ligger huset fra American Gothic?",
+      "svar": "Iowa"
+    },
+    {
+      "sporgsmaal": "Hvad hed Michael Anchers hustru til føden?",
+      "svar": "Anna Brøndum"
+    },
+    {
+      "sporgsmaal": "Hvad hed det franske skib hvis forlis inspirerede Géricaults store flådemaleri?",
+      "svar": "Méduse"
+    },
+    {
+      "sporgsmaal": "Hvad var maleren Caravaggios borgerlige navn?",
+      "svar": "Michelangelo Merisi"
+    },
+    {
+      "sporgsmaal": "Hvor mange kortspillere ses i Cézannes version af Kortspillerne på Musée d’Orsay?",
+      "svar": "To"
+    },
+    {
+      "sporgsmaal": "Hvad hed Artemisia Gentileschis far der også var maler?",
+      "svar": "Orazio Gentileschi"
+    },
+    {
+      "sporgsmaal": "Hvilken vindgud ses yderst til højre i Botticellis Primavera?",
+      "svar": "Zefyr"
+    },
+    {
+      "sporgsmaal": "Hvilken parisisk udstilling for afviste værker viste Manets Frokost i det grønne i 1863?",
+      "svar": "Salon des Refusés"
+    },
+    {
+      "sporgsmaal": "Hvilke to græske filosoffer går i midten af Rafaels Skolen i Athen?",
+      "svar": "Platon og Aristoteles"
+    },
+    {
+      "sporgsmaal": "Hvem sætter Napoleon kronen på i Jacques-Louis Davids kroningsbillede?",
+      "svar": "Joséphine"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den nederlandske billedtype med et karakterstudie som Pige med perleørering?",
+      "svar": "Tronie"
+    },
+    {
+      "sporgsmaal": "Hvor mange lærreder indgår i Warhols oprindelige Campbell’s Soup Cans?",
+      "svar": "32"
+    },
+    {
+      "sporgsmaal": "Hvilket år malede Frida Kahlo De to Fridaer?",
+      "svar": "1939"
+    },
+    {
+      "sporgsmaal": "Til hvilken verdensudstilling malede Picasso Guernica?",
+      "svar": "Paris 1937"
+    },
+    {
+      "sporgsmaal": "Hvilket år malede Goya Den 3. maj 1808?",
+      "svar": "1814"
+    },
+    {
+      "sporgsmaal": "Hvilket søslag i 1805 deltog skibet i Turners The Fighting Temeraire i?",
+      "svar": "Trafalgar"
+    },
+    {
+      "sporgsmaal": "Hvilken grøn anisdrik gav navn til Edgar Degas’ billede med to cafégæster fra 1870’erne?",
+      "svar": "Absint"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Michelangelos David afsløret i Firenze?",
+      "svar": "1504"
+    },
+    {
+      "sporgsmaal": "Hvad står initialerne J.Th. for i maleren Lundbyes navn?",
+      "svar": "Johan Thomas"
+    },
+    {
+      "sporgsmaal": "Hvilken betegnelse bruges om et tredelt værk som Boschs De jordiske lysters have?",
+      "svar": "Triptykon"
+    }
+  ]
+}

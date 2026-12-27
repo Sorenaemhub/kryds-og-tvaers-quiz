@@ -1,0 +1,609 @@
+{
+  "kategori": "Dansk sport",
+  "let": [
+    {
+      "sporgsmaal": "Hvilken sportsgren er Thomas Bjørn især kendt for – boksning, golf eller håndbold?",
+      "svar": "golf"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Wilson Kipketer især kendt for – boksning, atletik eller cykling?",
+      "svar": "atletik"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Mads Pedersen især kendt for – badminton, cykling eller roning?",
+      "svar": "cykling"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Anja Andersen især kendt for – håndbold, svømning eller atletik?",
+      "svar": "håndbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Paul Elvstrøm især kendt for – sejlsport, golf eller roning?",
+      "svar": "sejlsport"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Eskild Ebbesen især kendt for – fodbold, tennis eller roning?",
+      "svar": "roning"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Rikke Møller Pedersen især kendt for – håndbold, fodbold eller svømning?",
+      "svar": "svømning"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Nikolaj Jacobsen især kendt for – badminton, håndbold eller roning?",
+      "svar": "håndbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Jan Magnussen især kendt for – tennis, motorsport eller roning?",
+      "svar": "motorsport"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Christian Eriksen især kendt for – fodbold, håndbold eller svømning?",
+      "svar": "fodbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Niklas Landin især kendt for – roning, håndbold eller sejlsport?",
+      "svar": "håndbold"
+    },
+    {
+      "sporgsmaal": "I hvilken sport dyrkede Pernille Blume disciplinen 50 meter fri?",
+      "svar": "Svømning"
+    },
+    {
+      "sporgsmaal": "Hvilken holdsport trænede Ulrik Wilbek på landsholdsplan?",
+      "svar": "Håndbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Camilla Martin især kendt for – svømning, roning eller badminton?",
+      "svar": "badminton"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Brian Laudrup især kendt for – cykling, golf eller fodbold?",
+      "svar": "fodbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Rolf Sørensen især kendt for – cykling, atletik eller badminton?",
+      "svar": "cykling"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Jon Dahl Tomasson især kendt for – fodbold, cykling eller svømning?",
+      "svar": "fodbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Kasper Schmeichel især kendt for – roning, atletik eller fodbold?",
+      "svar": "fodbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Allan Simonsen især kendt for – sejlsport, tennis eller fodbold?",
+      "svar": "fodbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Brian Nielsen især kendt for – roning, boksning eller håndbold?",
+      "svar": "boksning"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Peter Gade især kendt for – badminton, roning eller cykling?",
+      "svar": "badminton"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Mikkel Hansen især kendt for – golf, håndbold eller tennis?",
+      "svar": "håndbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Sara Slott Petersen især kendt for – tennis, atletik eller roning?",
+      "svar": "atletik"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Poul-Erik Høyer især kendt for – golf, badminton eller roning?",
+      "svar": "badminton"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Tine Baun især kendt for – badminton, roning eller fodbold?",
+      "svar": "badminton"
+    },
+    {
+      "sporgsmaal": "Hvilken boldtype spiller Viktor Axelsen med?",
+      "svar": "En fjerbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Richard Møller Nielsen især kendt for – golf, fodbold eller roning?",
+      "svar": "fodbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Bjarne Riis især kendt for – svømning, cykling eller atletik?",
+      "svar": "cykling"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Mikkel Kessler især kendt for – boksning, tennis eller fodbold?",
+      "svar": "boksning"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Michael Laudrup især kendt for – fodbold, svømning eller atletik?",
+      "svar": "fodbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Jonas Vingegaard især kendt for – badminton, boksning eller cykling?",
+      "svar": "cykling"
+    },
+    {
+      "sporgsmaal": "I hvilken gren af cykling vandt Lasse Norman Hansen OL-guld i 2012?",
+      "svar": "Banecykling"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren spillede Pernille Harder professionelt for Chelsea?",
+      "svar": "Fodbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Frederik Løchte Nielsen især kendt for – golf, tennis eller sejlsport?",
+      "svar": "tennis"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Tom Kristensen især kendt for – roning, motorsport eller sejlsport?",
+      "svar": "motorsport"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Kevin Magnussen især kendt for – motorsport, badminton eller boksning?",
+      "svar": "motorsport"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Michael Rasmussen især kendt for – fodbold, cykling eller boksning?",
+      "svar": "cykling"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Anne-Marie Rindom især kendt for – svømning, sejlsport eller roning?",
+      "svar": "sejlsport"
+    },
+    {
+      "sporgsmaal": "I hvilken sportsgren konkurrerer man i butterfly?",
+      "svar": "Svømning"
+    },
+    {
+      "sporgsmaal": "Hvilken vintersport med lange klinger dyrkede Viktor Hald Thorup ved OL i 2018?",
+      "svar": "Hurtigløb på skøjter"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren dyrkede Caroline Wozniacki ved Australian Open – tennis eller badminton?",
+      "svar": "Tennis"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Preben Elkjær især kendt for – fodbold, tennis eller svømning?",
+      "svar": "fodbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Clara Tauson især kendt for – atletik, golf eller tennis?",
+      "svar": "tennis"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Holger Rune især kendt for – tennis, svømning eller roning?",
+      "svar": "tennis"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Peter Schmeichel især kendt for – fodbold, cykling eller håndbold?",
+      "svar": "fodbold"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Sverri Nielsen især kendt for – boksning, roning eller håndbold?",
+      "svar": "roning"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren vandt Viktor Axelsen olympisk guld i ved legene i Tokyo?",
+      "svar": "Badminton"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Jeanette Ottesen især kendt for – svømning, tennis eller badminton?",
+      "svar": "svømning"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Lotte Friis især kendt for – svømning, håndbold eller fodbold?",
+      "svar": "svømning"
+    },
+    {
+      "sporgsmaal": "Hvilken sportsgren er Kurt Nielsen især kendt for – tennis, golf eller fodbold?",
+      "svar": "tennis"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver scorede hattrick i Dublin i VM-playoffkampen i 2017?",
+      "svar": "Christian Eriksen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver var landstræner for de danske håndboldkvinder ved OL-guldet i 1996?",
+      "svar": "Ulrik Wilbek"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt fem OL-medaljer som medlem af Guldfireren?",
+      "svar": "Eskild Ebbesen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver blev kåret til verdens bedste kvindelige håndboldspiller for 1997?",
+      "svar": "Anja Andersen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver var målmand og dansk anfører ved VM i herrehåndbold i 2019?",
+      "svar": "Niklas Landin"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver satte verdensrekord i 200 meter brystsvømning ved VM i 2013?",
+      "svar": "Rikke Møller Pedersen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver boksede under navnet The Viking Warrior?",
+      "svar": "Mikkel Kessler"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt OL-guld i Laser Radial i Tokyo?",
+      "svar": "Anne-Marie Rindom"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt Le Mans ni gange samlet?",
+      "svar": "Tom Kristensen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt OL-guld i 50 meter fri i Rio?",
+      "svar": "Pernille Blume"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver stod på mål for Leicester ved Premier League-triumfen i 2016?",
+      "svar": "Kasper Schmeichel"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt Ballon d’Or i 1977?",
+      "svar": "Allan Simonsen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt sin første WTA-singletitel i Lyon i 2021?",
+      "svar": "Clara Tauson"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt Tourens bjergtrøje i både 2005 og 2006?",
+      "svar": "Michael Rasmussen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver blev nummer fire i herrernes singlesculler ved OL i Tokyo?",
+      "svar": "Sverri Nielsen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt Tour de France i både 2022 og 2023?",
+      "svar": "Jonas Vingegaard"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt Paris Masters i herresingle i 2022?",
+      "svar": "Holger Rune"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver stod på mål i Danmarks EM-finale i 1992?",
+      "svar": "Peter Schmeichel"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt All England i damesingle i 2008, 2010 og 2013?",
+      "svar": "Tine Baun"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver debuterede for McLaren i Formel 1 i Australien i 2014?",
+      "svar": "Kevin Magnussen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt OL-sølv i 400 meter hæk i Rio?",
+      "svar": "Sara Slott Petersen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt Wimbledon i herredouble i 2012?",
+      "svar": "Frederik Løchte Nielsen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver scorede fire mål for Danmark ved VM i 2002?",
+      "svar": "Jon Dahl Tomasson"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk kvindelig svømmer vandt OL-guld i 100 meter fri i London i 1948?",
+      "svar": "Greta Andersen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver var herrelandstræner i håndbold ved Danmarks første VM-guld?",
+      "svar": "Nikolaj Jacobsen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt VM i damesingle i København i 1999?",
+      "svar": "Camilla Martin"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt VM-guld på langbane i 50 meter butterfly i 2013?",
+      "svar": "Jeanette Ottesen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver kørte Formel 1 for Stewart i 1997 og 1998?",
+      "svar": "Jan Magnussen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver mødte Mike Tyson i Parken i 2001?",
+      "svar": "Brian Nielsen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver spillede Wimbledon-finaler i herresingle i 1953 og 1955?",
+      "svar": "Kurt Nielsen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt OL-guld i herresingle både i Tokyo og Paris?",
+      "svar": "Viktor Axelsen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt OL-guld i herresingle i Atlanta?",
+      "svar": "Poul-Erik Høyer"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver bar gult til Paris som dansker i 1996?",
+      "svar": "Bjarne Riis"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt OL-guld i herrernes omnium i 2012?",
+      "svar": "Lasse Norman Hansen"
+    },
+    {
+      "sporgsmaal": "Hvem var herrelandstræner i fodbold ved Danmarks EM-triumf i 1992?",
+      "svar": "Richard Møller Nielsen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver scorede det danske 2-2-mål mod Brasilien ved VM i 1998?",
+      "svar": "Brian Laudrup"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk skøjteløber med efternavnet Thorup blev nummer fem i massestart ved vinter-OL 2018?",
+      "svar": "Viktor Hald Thorup"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver blev verdensmester i herresingle i Glasgow i 2017?",
+      "svar": "Viktor Axelsen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver var europæisk Ryder Cup-kaptajn i 2018?",
+      "svar": "Thomas Bjørn"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt All England i herresingle i 1999?",
+      "svar": "Peter Gade"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt VM-guld i 800 meter fri i Rom i 2009?",
+      "svar": "Lotte Friis"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver løb 800 meter på 1.41,11 for Danmark i 1997?",
+      "svar": "Wilson Kipketer"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver blev UEFA’s bedste kvindelige spiller i både 2018 og 2020?",
+      "svar": "Pernille Harder"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt Australian Open i damesingle i 2018?",
+      "svar": "Caroline Wozniacki"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt det italienske mesterskab med Verona i 1985?",
+      "svar": "Preben Elkjær"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt Flandern Rundt i 1997?",
+      "svar": "Rolf Sørensen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver blev topscorer ved herrernes håndbold-VM i 2019?",
+      "svar": "Mikkel Hansen"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver skiftede fra Barcelona til Real Madrid i 1994?",
+      "svar": "Michael Laudrup"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver vandt fire OL-guld i jollesejlads fra 1948 til 1960?",
+      "svar": "Paul Elvstrøm"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk sportsudøver blev første danske verdensmester i mændenes elite-landevejsløb i 2019?",
+      "svar": "Mads Pedersen"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvem blev olympisk mester i kvindernes 100 meter rygsvømning i 1948 for Danmark?",
+      "svar": "Karen Harup"
+    },
+    {
+      "sporgsmaal": "Hvilket land tabte VM-finalen i herrehåndbold til Danmark i 2019?",
+      "svar": "Norge"
+    },
+    {
+      "sporgsmaal": "Hvilken sydkoreansk værtsby lagde navn til Viktor Thorups vinter-OL i 2018?",
+      "svar": "Pyeongchang"
+    },
+    {
+      "sporgsmaal": "Hvem vandt over Camilla Martin i OL-finalen i 2000?",
+      "svar": "Gong Zhichao"
+    },
+    {
+      "sporgsmaal": "For hvilken nederlandsk klub fik Eriksen sin seniordebut?",
+      "svar": "Ajax"
+    },
+    {
+      "sporgsmaal": "Hvem var Lasse Normans makker ved OL-guldet i parløb i Tokyo?",
+      "svar": "Michael Mørkøv"
+    },
+    {
+      "sporgsmaal": "Hvem besejrede Kurt Nielsen i Wimbledon-finalen i 1955?",
+      "svar": "Tony Trabert"
+    },
+    {
+      "sporgsmaal": "Hvilken italiensk klub solgte Michael Laudrup til Barcelona?",
+      "svar": "Juventus"
+    },
+    {
+      "sporgsmaal": "Hvem besejrede Mikkel Kessler i Cardiff i 2007?",
+      "svar": "Joe Calzaghe"
+    },
+    {
+      "sporgsmaal": "Hvilket hold slog Leicester i FA Cup-finalen med Kasper Schmeichel i 2021?",
+      "svar": "Chelsea"
+    },
+    {
+      "sporgsmaal": "Hvem var Brian Nielsens modstander i comebackkampen i 2011?",
+      "svar": "Evander Holyfield"
+    },
+    {
+      "sporgsmaal": "Hvem tabte VM-finalen til Axelsen i Glasgow i 2017?",
+      "svar": "Lin Dan"
+    },
+    {
+      "sporgsmaal": "I hvilken bådklasse vandt Elvstrøm sit første OL-guld?",
+      "svar": "Firefly"
+    },
+    {
+      "sporgsmaal": "I hvilken by satte Rikke Møller Pedersen verdensrekord ved VM i 2013?",
+      "svar": "Barcelona"
+    },
+    {
+      "sporgsmaal": "Hvem slog Peter Gade i All England-finalen i 1999?",
+      "svar": "Taufik Hidayat"
+    },
+    {
+      "sporgsmaal": "Hvem slog Axelsen i OL-finalen i Paris 2024?",
+      "svar": "Kunlavut Vitidsarn"
+    },
+    {
+      "sporgsmaal": "Hvor mange mål scorede Mikkel Hansen ved VM i 2019?",
+      "svar": "72"
+    },
+    {
+      "sporgsmaal": "I hvilken tysk by løb Kipketer 1.41,11 i 1997?",
+      "svar": "Köln"
+    },
+    {
+      "sporgsmaal": "Hvilken sjællandsk by havde det hold som Anja Andersen trænede til tre Champions League-titler?",
+      "svar": "Slagelse"
+    },
+    {
+      "sporgsmaal": "Ved hvilke sommerlege vandt Ebbesen sin første olympiske guldmedalje?",
+      "svar": "Atlanta"
+    },
+    {
+      "sporgsmaal": "Ved hvilken fransk by sejlede Rindom sig til OL-sølv i 2024?",
+      "svar": "Marseille"
+    },
+    {
+      "sporgsmaal": "Hvilket land besejrede Wilbeks hold i OL-finalen i 1996?",
+      "svar": "Sydkorea"
+    },
+    {
+      "sporgsmaal": "I hvilken fransk by vandt Tauson sin første WTA-singletitel?",
+      "svar": "Lyon"
+    },
+    {
+      "sporgsmaal": "I hvilket år vandt Rolf Sørensen Liège-Bastogne-Liège?",
+      "svar": "1993"
+    },
+    {
+      "sporgsmaal": "Ved hvilket lands Grand Prix tog Jan Magnussen sit Formel 1-point i 1998?",
+      "svar": "Canada"
+    },
+    {
+      "sporgsmaal": "I hvilken engelsk by sluttede herrernes VM-linjeløb i 2019?",
+      "svar": "Harrogate"
+    },
+    {
+      "sporgsmaal": "Fra hvilken tysk klub kom Pernille Harder til Chelsea i 2020?",
+      "svar": "Wolfsburg"
+    },
+    {
+      "sporgsmaal": "Hvilken officiel placering fik Magnussen i sit første Formel 1-løb?",
+      "svar": "Andenpladsen"
+    },
+    {
+      "sporgsmaal": "Hvilken italiensk klub vandt Tomasson Champions League med i 2003?",
+      "svar": "AC Milan"
+    },
+    {
+      "sporgsmaal": "Hvilken nordatlantisk øgruppe kommer roeren Sverri Nielsen fra?",
+      "svar": "Færøerne"
+    },
+    {
+      "sporgsmaal": "Mod hvilket land lavede Elkjær hattrick ved VM i 1986?",
+      "svar": "Uruguay"
+    },
+    {
+      "sporgsmaal": "På hvilken distance og i hvilken stil delte Ottesen VM-guld med Aliaksandra Herasimenia i 2011?",
+      "svar": "100 meter fri"
+    },
+    {
+      "sporgsmaal": "På hvilken bane blev Ryder Cup spillet i 2018?",
+      "svar": "Le Golf National"
+    },
+    {
+      "sporgsmaal": "På hvilken distance vandt Lotte Friis VM-guld på langbane i 2011?",
+      "svar": "1.500 meter fri"
+    },
+    {
+      "sporgsmaal": "Hvilken tysk klub vandt Niklas Landin Champions League med i 2020?",
+      "svar": "THW Kiel"
+    },
+    {
+      "sporgsmaal": "Hvem var Tine Bauns finalemodstander ved All England 2013?",
+      "svar": "Ratchanok Intanon"
+    },
+    {
+      "sporgsmaal": "Hvem slog Rune i finalen i Paris Masters i 2022?",
+      "svar": "Novak Djokovic"
+    },
+    {
+      "sporgsmaal": "Hvilken tid vandt Pernille Blume OL-finalen i 50 meter fri i 2016 i?",
+      "svar": "24,07 sekunder"
+    },
+    {
+      "sporgsmaal": "Hvilket hold kørte Riis for under Touren i 1996?",
+      "svar": "Team Telekom"
+    },
+    {
+      "sporgsmaal": "Hvem var Wozniackis modstander i Australian Open-finalen i 2018?",
+      "svar": "Simona Halep"
+    },
+    {
+      "sporgsmaal": "I hvilket år vandt Tom Kristensen sit første Le Mans?",
+      "svar": "1997"
+    },
+    {
+      "sporgsmaal": "Hvis straffespark reddede Schmeichel i EM-semifinalens straffesparkskonkurrence i 1992?",
+      "svar": "Marco van Basten"
+    },
+    {
+      "sporgsmaal": "Hvem slog Poul-Erik Høyer i OL-finalen i 1996?",
+      "svar": "Dong Jiong"
+    },
+    {
+      "sporgsmaal": "Hvem vandt OL-finalen hvor Sara Slott tog sølv i 2016?",
+      "svar": "Dalilah Muhammad"
+    },
+    {
+      "sporgsmaal": "Hvilken klub i Glasgow spillede Brian Laudrup for fra 1994 til 1998?",
+      "svar": "Rangers"
+    },
+    {
+      "sporgsmaal": "For hvilket hold kørte Michael Rasmussen ved Touren i 2006?",
+      "svar": "Rabobank"
+    },
+    {
+      "sporgsmaal": "Hvilken tysk klub spillede Simonsen for da han vandt Ballon d’Or?",
+      "svar": "Borussia Mönchengladbach"
+    },
+    {
+      "sporgsmaal": "På hvilket bjerg tog Vingegaard sin første gule Tour-trøje i 2022?",
+      "svar": "Col du Granon"
+    },
+    {
+      "sporgsmaal": "Hvilket land slog Danmark i finalen i King Fahd Cup i 1995?",
+      "svar": "Argentina"
+    },
+    {
+      "sporgsmaal": "Hvad hed den brite der vandt Wimbledon i herredouble med Frederik Løchte Nielsen?",
+      "svar": "Jonathan Marray"
+    }
+  ]
+}

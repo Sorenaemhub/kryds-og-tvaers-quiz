@@ -400,7 +400,7 @@ for (const undo of [true, false]) {
 
 import { build } from "../scripts/build.js";
 import { readFileSync } from "node:fs";
-test("Testudgivelsen har 60 eksempelspørgsmål og separat Worker", () => {
+test("Testudgivelsen bruger hele spørgsmålsbanken og separat Worker", () => {
   const url = "https://kryds-quiz-test.example.workers.dev";
   assert.throws(() => build("production", url), /Worker-adresse/);
   assert.throws(
@@ -408,16 +408,22 @@ test("Testudgivelsen har 60 eksempelspørgsmål og separat Worker", () => {
     /Worker-adresse/,
   );
   assert.throws(() => build("demo", url), /miljø/);
-  assert.equal(build("test", url), b.version);
+  assert.throws(() => build("test", url, { examples: true }), /lokalt/);
+  const owner = bank(true);
+  assert.notEqual(owner.version, b.version);
+  assert.equal(build("test", url), owner.version);
   const read = (path) => JSON.parse(readFileSync(path));
   assert.deepEqual(read("dist/config.json"), { mode: "test", url });
-  assert.deepEqual(read(".generated/bank.json"), b);
+  assert.deepEqual(read(".generated/bank.json"), owner);
   assert.equal(
     read("dist/manifest.json").categories.reduce(
       (n, c) => n + c.let + c.middel + c.svaer,
       0,
     ),
-    60,
+    owner.categories.reduce(
+      (n, c) => n + c.let.length + c.middel.length + c.svaer.length,
+      0,
+    ),
   );
   const { env } = read("wrangler.jsonc");
   assert.equal(env.test.assets.directory, "./dist");

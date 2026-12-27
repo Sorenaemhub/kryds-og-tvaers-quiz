@@ -1,0 +1,609 @@
+{
+  "kategori": "TV-serier",
+  "let": [
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Carlton Banks – Sex and the City, The Fresh Prince of Bel-Air eller Stranger Things?",
+      "svar": "The Fresh Prince of Bel-Air"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Dana Scully – The X-Files, Twin Peaks eller House of Cards (USA)?",
+      "svar": "The X-Files"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Stig Helmer – Huset på Christianshavn, Frasier eller Riget?",
+      "svar": "Riget"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Samantha Jones – Sex and the City, House of Cards (USA) eller Dexter?",
+      "svar": "Sex and the City"
+    },
+    {
+      "sporgsmaal": "Hvad hedder den danske TV 2-serie om en folkeskolelærer spillet af Mille Dinesen?",
+      "svar": "Rita"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Walter White – Sherlock, Borgen eller Breaking Bad?",
+      "svar": "Breaking Bad"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Don Draper – Seinfeld, Herrens veje eller Mad Men?",
+      "svar": "Mad Men"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Sarah Lund – Herrens veje, Forbrydelsen eller Arvingerne?",
+      "svar": "Forbrydelsen"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Michael Scofield – Sex and the City, Miami Vice eller Prison Break?",
+      "svar": "Prison Break"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Penny over for Leonard Hofstadter – The Big Bang Theory, Mad Men eller Frasier?",
+      "svar": "The Big Bang Theory"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Meredith Grey – House of Cards (USA), Grey’s Anatomy eller Dynasty (den oprindelige amerikanske serie)?",
+      "svar": "Grey’s Anatomy"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Jon Snow – Ørnen, Game of Thrones eller Friends?",
+      "svar": "Game of Thrones"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Hallgrim Hallgrimsson – The Big Bang Theory, Seinfeld eller Ørnen?",
+      "svar": "Ørnen"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Gregory House – How I Met Your Mother, House of Cards (USA) eller House M.D.?",
+      "svar": "House M.D."
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Mads Skjern – Matador, Badehotellet eller The Office (USA)?",
+      "svar": "Matador"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Ingrid Dahl – Rejseholdet, Arvingerne eller Huset på Christianshavn?",
+      "svar": "Rejseholdet"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Mitch Buchannon – Baywatch, Stranger Things eller Modern Family?",
+      "svar": "Baywatch"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Tommy Shelby – Twin Peaks, The Mandalorian eller Peaky Blinders?",
+      "svar": "Peaky Blinders"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Signe Larsen – Rejseholdet, Forbrydelsen eller Arvingerne?",
+      "svar": "Arvingerne"
+    },
+    {
+      "sporgsmaal": "I hvilken serie træner en amerikansk fodboldtræner det engelske hold AFC Richmond?",
+      "svar": "Ted Lasso"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Tony Soprano – Sherlock, The Sopranos eller Badehotellet?",
+      "svar": "The Sopranos"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Doug Ross – Sex and the City, The Mandalorian eller ER?",
+      "svar": "ER"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Barney Stinson – The Mandalorian, House M.D. eller How I Met Your Mother?",
+      "svar": "How I Met Your Mother"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man J.R. Ewing – Peaky Blinders, How I Met Your Mother eller Dallas?",
+      "svar": "Dallas"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Jimmy McNulty – The Wire, 24 eller Magnum, P.I.?",
+      "svar": "The Wire"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man flyttemand Olsen – Breaking Bad, Huset på Christianshavn eller Matador?",
+      "svar": "Huset på Christianshavn"
+    },
+    {
+      "sporgsmaal": "Hvilken dansk serie fra 1997 følger chauffører på en københavnsk hyrevognscentral?",
+      "svar": "Taxa"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Saga Norén – Game of Thrones, Krøniken eller Broen?",
+      "svar": "Broen"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Niles Crane – Taxa, Huset på Christianshavn eller Frasier?",
+      "svar": "Frasier"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Din Djarin – The Wire, The Mandalorian eller Peaky Blinders?",
+      "svar": "The Mandalorian"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Birgitte Nyborg – Mad Men, The Sopranos eller Borgen?",
+      "svar": "Borgen"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Ida Nørregaard – Friends, Frasier eller Krøniken?",
+      "svar": "Krøniken"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Phil Dunphy – Modern Family, 24 eller ER?",
+      "svar": "Modern Family"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man George Costanza – Seinfeld, Forbrydelsen eller The Office (USA)?",
+      "svar": "Seinfeld"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Edward Weyse – Badehotellet, Friends eller Klovn?",
+      "svar": "Badehotellet"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Sonny Crockett – Miami Vice, Peaky Blinders eller Wednesday?",
+      "svar": "Miami Vice"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Jack Bauer – 24, Dexter eller Ted Lasso?",
+      "svar": "24"
+    },
+    {
+      "sporgsmaal": "I hvilken dansk tv-komedie fra 2005 følger man Frank og Casper i pinlige situationer?",
+      "svar": "Klovn"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Alexis Colby – Wednesday, Magnum, P.I. eller Dynasty (den oprindelige amerikanske serie)?",
+      "svar": "Dynasty (den oprindelige amerikanske serie)"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Johannes Krogh – Klovn, Herrens veje eller Breaking Bad?",
+      "svar": "Herrens veje"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Dale Cooper – How I Met Your Mother, Twin Peaks eller Stranger Things?",
+      "svar": "Twin Peaks"
+    },
+    {
+      "sporgsmaal": "I hvilken krimiserie fra Hawaii optræder privatdetektiven Thomas Sullivan Magnum?",
+      "svar": "Magnum, P.I."
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Frank Underwood – Ted Lasso, Twin Peaks eller House of Cards (USA)?",
+      "svar": "House of Cards (USA)"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Rachel Green – Friends, Game of Thrones eller Ørnen?",
+      "svar": "Friends"
+    },
+    {
+      "sporgsmaal": "Hvad hedder Netflix-serien om datteren i familien Addams på Nevermore Academy?",
+      "svar": "Wednesday"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Michael Scott – The Office (USA), Huset på Christianshavn eller Sherlock?",
+      "svar": "The Office (USA)"
+    },
+    {
+      "sporgsmaal": "Hvilken amerikansk serie fra 2006 følger en blodstænksanalytiker der også er seriemorder?",
+      "svar": "Dexter"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Eleven – Stranger Things, Lost eller House of Cards (USA)?",
+      "svar": "Stranger Things"
+    },
+    {
+      "sporgsmaal": "I hvilken BBC-serie spiller Benedict Cumberbatch en moderne udgave af Holmes?",
+      "svar": "Sherlock"
+    },
+    {
+      "sporgsmaal": "I hvilken tv-serie møder man Jack Shephard – Lost, Magnum, P.I. eller Grey’s Anatomy?",
+      "svar": "Lost"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvem spillede Frank Underwood i den oprindelige serie »House of Cards (USA)«?",
+      "svar": "Kevin Spacey"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Jack Shephard i »Lost«?",
+      "svar": "Matthew Fox"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Jack Bauer i »24«?",
+      "svar": "Kiefer Sutherland"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Phil Dunphy i »Modern Family«?",
+      "svar": "Ty Burrell"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Sarah Lund i »Forbrydelsen«?",
+      "svar": "Sofie Gråbøl"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Mads Skjern i den oprindelige serie »Matador«?",
+      "svar": "Jørgen Buckhøj"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Saga Norén i den oprindelige serie »Broen«?",
+      "svar": "Sofia Helin"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Mitch Buchannon i den oprindelige serie »Baywatch«?",
+      "svar": "David Hasselhoff"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Signe Larsen i den oprindelige serie »Arvingerne«?",
+      "svar": "Marie Bach Hansen"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Michael Scofield i den oprindelige serie »Prison Break«?",
+      "svar": "Wentworth Miller"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Barney Stinson i den oprindelige serie »How I Met Your Mother«?",
+      "svar": "Neil Patrick Harris"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Johannes Krogh i »Herrens veje«?",
+      "svar": "Lars Mikkelsen"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Ingrid Dahl i »Rejseholdet«?",
+      "svar": "Charlotte Fich"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Dana Scully i »The X-Files«?",
+      "svar": "Gillian Anderson"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Dale Cooper i »Twin Peaks«?",
+      "svar": "Kyle MacLachlan"
+    },
+    {
+      "sporgsmaal": "Hvem spillede George Costanza i den oprindelige serie »Seinfeld«?",
+      "svar": "Jason Alexander"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til læreren Rita Madsen i »Rita«?",
+      "svar": "Mille Dinesen"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Birgitte Nyborg i »Borgen«?",
+      "svar": "Sidse Babett Knudsen"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Gregory House i den oprindelige serie »House M.D.«?",
+      "svar": "Hugh Laurie"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Tony Soprano i den oprindelige serie »The Sopranos«?",
+      "svar": "James Gandolfini"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Penny over for Leonard Hofstadter i »The Big Bang Theory«?",
+      "svar": "Kaley Cuoco"
+    },
+    {
+      "sporgsmaal": "Hvem spillede den amerikanske cheftræner i første sæson i den oprindelige serie »Ted Lasso«?",
+      "svar": "Jason Sudeikis"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Jon Snow i »Game of Thrones«?",
+      "svar": "Kit Harington"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Rachel Green i »Friends«?",
+      "svar": "Jennifer Aniston"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Hallgrim Hallgrimsson i den oprindelige serie »Ørnen«?",
+      "svar": "Jens Albinus"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Din Djarin i »The Mandalorian«?",
+      "svar": "Pedro Pascal"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Dexter Morgan i Miami i den oprindelige serie »Dexter«?",
+      "svar": "Michael C. Hall"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Tommy Shelby i »Peaky Blinders«?",
+      "svar": "Cillian Murphy"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Jimmy McNulty i den oprindelige serie »The Wire«?",
+      "svar": "Dominic West"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Eleven i den oprindelige serie »Stranger Things«?",
+      "svar": "Millie Bobby Brown"
+    },
+    {
+      "sporgsmaal": "Hvem spiller dr. John Watson i BBC-serien Sherlock?",
+      "svar": "Martin Freeman"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Edward Weyse i »Badehotellet«?",
+      "svar": "Jens Jacob Tychsen"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Stig Helmer i »Riget«?",
+      "svar": "Ernst-Hugo Järegård"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Ida Nørregaard i »Krøniken«?",
+      "svar": "Anne Louise Hassing"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Wednesday Addams som elev på Nevermore i den oprindelige serie »Wednesday«?",
+      "svar": "Jenna Ortega"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Don Draper i den oprindelige serie »Mad Men«?",
+      "svar": "Jon Hamm"
+    },
+    {
+      "sporgsmaal": "Hvem spillede flyttemand Olsen i den oprindelige serie »Huset på Christianshavn«?",
+      "svar": "Poul Reichhardt"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Carlton Banks i »The Fresh Prince of Bel-Air«?",
+      "svar": "Alfonso Ribeiro"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Mia i tv-serien Klovn?",
+      "svar": "Mia Lyhne"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Alexis Colby i den oprindelige serie »Dynasty (den oprindelige amerikanske serie)«?",
+      "svar": "Joan Collins"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Thomas Magnum i den oprindelige Magnum, P.I. fra 1980?",
+      "svar": "Tom Selleck"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Walter White i »Breaking Bad«?",
+      "svar": "Bryan Cranston"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Meredith Grey i den oprindelige serie »Grey’s Anatomy«?",
+      "svar": "Ellen Pompeo"
+    },
+    {
+      "sporgsmaal": "Hvem spillede J.R. Ewing i den oprindelige serie »Dallas«?",
+      "svar": "Larry Hagman"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Doug Ross i den oprindelige serie »ER«?",
+      "svar": "George Clooney"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Michael Scott i »The Office (USA)«?",
+      "svar": "Steve Carell"
+    },
+    {
+      "sporgsmaal": "Hvem spiller Mike i den danske serie Taxa?",
+      "svar": "Peter Mygind"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Samantha Jones i den oprindelige serie »Sex and the City«?",
+      "svar": "Kim Cattrall"
+    },
+    {
+      "sporgsmaal": "Hvem spillede Niles Crane i den oprindelige serie »Frasier«?",
+      "svar": "David Hyde Pierce"
+    },
+    {
+      "sporgsmaal": "Hvilken skuespiller gav liv til Sonny Crockett i »Miami Vice«?",
+      "svar": "Don Johnson"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »ER« vist i seriens hjemland?",
+      "svar": "1994"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Dexter« vist i seriens hjemland?",
+      "svar": "2006"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »How I Met Your Mother« vist i seriens hjemland?",
+      "svar": "2005"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Twin Peaks« vist i seriens hjemland?",
+      "svar": "1990"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »The Wire« vist i seriens hjemland?",
+      "svar": "2002"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »The Big Bang Theory« vist i seriens hjemland?",
+      "svar": "2007"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Wednesday« vist i seriens hjemland?",
+      "svar": "2022"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Matador« vist i seriens hjemland?",
+      "svar": "1978"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Sex and the City« vist i seriens hjemland?",
+      "svar": "1998"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Baywatch« vist i seriens hjemland?",
+      "svar": "1989"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Herrens veje« vist i seriens hjemland?",
+      "svar": "2017"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Peaky Blinders« vist i seriens hjemland?",
+      "svar": "2013"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Breaking Bad« vist i seriens hjemland?",
+      "svar": "2008"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Klovn« vist i seriens hjemland?",
+      "svar": "2005"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Rejseholdet« vist i seriens hjemland?",
+      "svar": "2000"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Friends« vist i seriens hjemland?",
+      "svar": "1994"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Broen« vist i Danmark?",
+      "svar": "2011"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Sherlock« vist i seriens hjemland?",
+      "svar": "2010"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Lost« vist i seriens hjemland?",
+      "svar": "2004"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Seinfeld« vist i seriens hjemland?",
+      "svar": "1989"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »The Fresh Prince of Bel-Air« vist i seriens hjemland?",
+      "svar": "1990"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Dynasty (den oprindelige amerikanske serie)« vist i seriens hjemland?",
+      "svar": "1981"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »24« vist i seriens hjemland?",
+      "svar": "2001"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Borgen« vist i seriens hjemland?",
+      "svar": "2010"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Arvingerne« vist i seriens hjemland?",
+      "svar": "2014"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »The Mandalorian« vist i seriens hjemland?",
+      "svar": "2019"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »The Office (USA)« vist i seriens hjemland?",
+      "svar": "2005"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Ørnen« vist i seriens hjemland?",
+      "svar": "2004"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Modern Family« vist i seriens hjemland?",
+      "svar": "2009"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Taxa« vist i seriens hjemland?",
+      "svar": "1997"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Magnum, P.I.« vist i seriens hjemland?",
+      "svar": "1980"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Prison Break« vist i seriens hjemland?",
+      "svar": "2005"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »House of Cards (USA)« vist i seriens hjemland?",
+      "svar": "2013"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Badehotellet« vist i seriens hjemland?",
+      "svar": "2013"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »The Sopranos« vist i seriens hjemland?",
+      "svar": "1999"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Frasier« vist i seriens hjemland?",
+      "svar": "1993"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Mad Men« vist i seriens hjemland?",
+      "svar": "2007"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »The X-Files« vist i seriens hjemland?",
+      "svar": "1993"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Stranger Things« vist i seriens hjemland?",
+      "svar": "2016"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Riget« vist i seriens hjemland?",
+      "svar": "1994"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Dallas« vist i seriens hjemland?",
+      "svar": "1978"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Grey’s Anatomy« vist i seriens hjemland?",
+      "svar": "2005"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Miami Vice« vist i seriens hjemland?",
+      "svar": "1984"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Krøniken« vist i seriens hjemland?",
+      "svar": "2004"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Ted Lasso« vist i seriens hjemland?",
+      "svar": "2020"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Game of Thrones« vist i seriens hjemland?",
+      "svar": "2011"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Rita« vist i seriens hjemland?",
+      "svar": "2012"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »House M.D.« vist i seriens hjemland?",
+      "svar": "2004"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Forbrydelsen« vist i seriens hjemland?",
+      "svar": "2007"
+    },
+    {
+      "sporgsmaal": "I hvilket år blev første afsnit af »Huset på Christianshavn« vist i seriens hjemland?",
+      "svar": "1970"
+    }
+  ]
+}

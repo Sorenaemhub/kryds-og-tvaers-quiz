@@ -1,0 +1,609 @@
+{
+  "kategori": "Natur",
+  "let": [
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører muldvarpen – spindlere, fugle eller pattedyr?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører tigeren – pattedyr, krebsdyr eller bløddyr?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører havørnen – krebsdyr, pattedyr eller fugle?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører pindsvinet – pattedyr, bløddyr eller padder?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører det europæiske egern – bløddyr, krybdyr eller pattedyr?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører den syvplettede mariehøne – fugle, insekter eller krebsdyr?",
+      "svar": "insekter"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører blåhvalen – fisk, pattedyr eller padder?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører dagpåfugleøje – bløddyr, insekter eller padder?",
+      "svar": "insekter"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører den europæiske bæver – pattedyr, fugle eller insekter?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører løven – fisk, spindlere eller pattedyr?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører komodovaranen – insekter, krybdyr eller krebsdyr?",
+      "svar": "krybdyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører knopsvanen – insekter, fugle eller pattedyr?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører spækhuggeren – fugle, fisk eller pattedyr?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører rødræven – pattedyr, spindlere eller padder?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører nilkrokodillen – pattedyr, fisk eller krybdyr?",
+      "svar": "krybdyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører citronsommerfuglen – krebsdyr, bløddyr eller insekter?",
+      "svar": "insekter"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører torsken – bløddyr, spindlere eller fisk?",
+      "svar": "fisk"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører hugormen – bløddyr, krybdyr eller fisk?",
+      "svar": "krybdyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører honningbien – insekter, fisk eller pattedyr?",
+      "svar": "insekter"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører gøgen – pattedyr, bløddyr eller fugle?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører skovhornuglen – krybdyr, padder eller fugle?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører skrubtudsen – padder, krebsdyr eller insekter?",
+      "svar": "padder"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører hvidhajen – krebsdyr, fisk eller padder?",
+      "svar": "fisk"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører koalaen – pattedyr, bløddyr eller krybdyr?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører blåmejsen – fugle, pattedyr eller insekter?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører musvitten – pattedyr, fugle eller krybdyr?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører kæmpepandaen – fugle, padder eller pattedyr?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører kejserpingvinen – fugle, bløddyr eller fisk?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører odderen – krebsdyr, pattedyr eller krybdyr?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører husskaden – fisk, fugle eller padder?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører gedden – krebsdyr, pattedyr eller fisk?",
+      "svar": "fisk"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører stor flagspætte – pattedyr, fugle eller krybdyr?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører lunden – fugle, fisk eller spindlere?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører strudsen – fugle, spindlere eller krybdyr?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører vinbjergsneglen – spindlere, bløddyr eller fugle?",
+      "svar": "bløddyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører vandrefalken – fisk, fugle eller pattedyr?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører strandkrabben – pattedyr, fisk eller krebsdyr?",
+      "svar": "krebsdyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører den europæiske ål – padder, insekter eller fisk?",
+      "svar": "fisk"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører stålormen – krybdyr, fugle eller krebsdyr?",
+      "svar": "krybdyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører isbjørnen – fisk, pattedyr eller krybdyr?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører grævlingen – pattedyr, krybdyr eller spindlere?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører rødspætten – fisk, bløddyr eller spindlere?",
+      "svar": "fisk"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører næbdyret – insekter, fugle eller pattedyr?",
+      "svar": "pattedyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører løvfrøen – krybdyr, padder eller fisk?",
+      "svar": "padder"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører solsorten – fugle, padder eller spindlere?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører snogen – padder, spindlere eller krybdyr?",
+      "svar": "krybdyr"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører viben – krybdyr, padder eller fugle?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører rødhalsen – padder, krebsdyr eller fugle?",
+      "svar": "fugle"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører stor vandsalamander – spindlere, padder eller insekter?",
+      "svar": "padder"
+    },
+    {
+      "sporgsmaal": "Hvilken af disse dyregrupper tilhører korsedderkoppen – fugle, spindlere eller bløddyr?",
+      "svar": "spindlere"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Social bestøver der meddeler retning og afstand ved en vrikkedans. Hvilket dyr er det?",
+      "svar": "honningbi"
+    },
+    {
+      "sporgsmaal": "Sort-hvid bjørn fra Kina med bambus på menuen. Hvilket dyr er det?",
+      "svar": "kæmpepanda"
+    },
+    {
+      "sporgsmaal": "Sort-hvid dansk spætte med store hvide skulderfelter og rød undergump. Hvilket dyr er det?",
+      "svar": "stor flagspætte"
+    },
+    {
+      "sporgsmaal": "Falk kendt for styrtdyk på over 300 km/t. Hvilket dyr er det?",
+      "svar": "vandrefalk"
+    },
+    {
+      "sporgsmaal": "Antarktisk pingvin hvis han ruger på fødderne gennem polarvinteren. Hvilket dyr er det?",
+      "svar": "kejserpingvin"
+    },
+    {
+      "sporgsmaal": "Dansk trækfugl der siger kuk-kuk og lægger æg i andre fugles reder. Hvilket dyr er det?",
+      "svar": "gøg"
+    },
+    {
+      "sporgsmaal": "Underjordisk graver med skovlformede forpoter og jordskud på plænen. Hvilket dyr er det?",
+      "svar": "muldvarp"
+    },
+    {
+      "sporgsmaal": "Arktisk bjørn der jager sæler fra havisen. Hvilket dyr er det?",
+      "svar": "isbjørn"
+    },
+    {
+      "sporgsmaal": "Kæmpeøgle fra blandt andet øen Komodo. Hvilket dyr er det?",
+      "svar": "komodovaran"
+    },
+    {
+      "sporgsmaal": "Fladfisk med karakteristiske orangerøde pletter på øjensiden. Hvilket dyr er det?",
+      "svar": "rødspætte"
+    },
+    {
+      "sporgsmaal": "Mejse med sort hoved og sort slips på gul bug. Hvilket dyr er det?",
+      "svar": "musvit"
+    },
+    {
+      "sporgsmaal": "Sort-hvid delfin med en stor hvid plet bag øjet. Hvilket dyr er det?",
+      "svar": "spækhugger"
+    },
+    {
+      "sporgsmaal": "Grønlig eller brunlig krabbe med fem tænder på hver side af skjoldet, på latin Carcinus maenas. Hvilket dyr er det?",
+      "svar": "strandkrabbe"
+    },
+    {
+      "sporgsmaal": "Æglæggende pattedyr med andelignende næb. Hvilket dyr er det?",
+      "svar": "næbdyr"
+    },
+    {
+      "sporgsmaal": "Hvid svane med orange næb og sort knop ved næbroden. Hvilket dyr er det?",
+      "svar": "knopsvane"
+    },
+    {
+      "sporgsmaal": "Stor spiselig landsnegl med lyst kugleformet hus kendt som romersnegl. Hvilket dyr er det?",
+      "svar": "vinbjergsnegl"
+    },
+    {
+      "sporgsmaal": "Nordatlantisk alkefugl med stort farvet næb, også kaldet søpapegøje. Hvilket dyr er det?",
+      "svar": "lunde"
+    },
+    {
+      "sporgsmaal": "Vortet dansk tudse med kobberfarvede øjne og vandret pupil. Hvilket dyr er det?",
+      "svar": "skrubtudse"
+    },
+    {
+      "sporgsmaal": "Rød bille med syv sorte pletter som æder bladlus. Hvilket dyr er det?",
+      "svar": "syvplettet mariehøne"
+    },
+    {
+      "sporgsmaal": "Langstrakt dansk rovfisk med et bredt andenæbsagtigt gab. Hvilket dyr er det?",
+      "svar": "gedde"
+    },
+    {
+      "sporgsmaal": "Dansk trælevende gnaver med øreduske om vinteren. Hvilket dyr er det?",
+      "svar": "egern"
+    },
+    {
+      "sporgsmaal": "Eurasisk gnaver der bygger dæmninger og har flad hale. Hvilket dyr er det?",
+      "svar": "europæisk bæver"
+    },
+    {
+      "sporgsmaal": "Hos denne almindelige danske havedrossel er den voksne han helt sort med gult næb. Hvilket dyr er det?",
+      "svar": "solsort"
+    },
+    {
+      "sporgsmaal": "Hjulspinder med lyst kors på bagkroppen. Hvilket dyr er det?",
+      "svar": "korsedderkop"
+    },
+    {
+      "sporgsmaal": "Bardehval der er den tungeste kendte nulevende dyreart. Hvilket dyr er det?",
+      "svar": "blåhval"
+    },
+    {
+      "sporgsmaal": "Sort-hvid kragefugl med lang metalskinnende hale. Hvilket dyr er det?",
+      "svar": "husskade"
+    },
+    {
+      "sporgsmaal": "Australsk pungdyr der spiser eukalyptusblade. Hvilket dyr er det?",
+      "svar": "koala"
+    },
+    {
+      "sporgsmaal": "Gravende mårdyr med to mørke striber på det hvide hoved. Hvilket dyr er det?",
+      "svar": "grævling"
+    },
+    {
+      "sporgsmaal": "Dansk insektædende dyr der ruller sig til en kugle af pigge. Hvilket dyr er det?",
+      "svar": "pindsvin"
+    },
+    {
+      "sporgsmaal": "Danmarks naturligt hjemmehørende giftslange med ofte zigzagformet rygstribe. Hvilket dyr er det?",
+      "svar": "hugorm"
+    },
+    {
+      "sporgsmaal": "Rødligt hundedyr med busket hale og ofte hvid halespids. Hvilket dyr er det?",
+      "svar": "rødræv"
+    },
+    {
+      "sporgsmaal": "Nordatlantisk spisefisk med skægtråd og lys sidelinje. Hvilket dyr er det?",
+      "svar": "torsk"
+    },
+    {
+      "sporgsmaal": "Stor dansk ørn med kileformet hvid hale som voksen. Hvilket dyr er det?",
+      "svar": "havørn"
+    },
+    {
+      "sporgsmaal": "Lille grøn dansk frø med hæfteskiver på tæerne. Hvilket dyr er det?",
+      "svar": "løvfrø"
+    },
+    {
+      "sporgsmaal": "Slangelignende fisk der vandrer fra europæiske åer til Sargassohavet. Hvilket dyr er det?",
+      "svar": "europæisk ål"
+    },
+    {
+      "sporgsmaal": "Asiatisk storkat med sorte striber på orange pels. Hvilket dyr er det?",
+      "svar": "tiger"
+    },
+    {
+      "sporgsmaal": "Lille mejse med blå isse og gult bryst. Hvilket dyr er det?",
+      "svar": "blåmejse"
+    },
+    {
+      "sporgsmaal": "Dansk dagsommerfugl med svovlgul han og bladformede vinger. Hvilket dyr er det?",
+      "svar": "citronsommerfugl"
+    },
+    {
+      "sporgsmaal": "Rødbrun dagsommerfugl med fire store farvede øjepletter. Hvilket dyr er det?",
+      "svar": "dagpåfugleøje"
+    },
+    {
+      "sporgsmaal": "Slank ugle med lange fjertoppe som ofte overvintrer i grupper. Hvilket dyr er det?",
+      "svar": "skovhornugle"
+    },
+    {
+      "sporgsmaal": "Dansk salamander hvis han får en høj takket rygkam i yngletiden. Hvilket dyr er det?",
+      "svar": "stor vandsalamander"
+    },
+    {
+      "sporgsmaal": "Stor afrikansk løbefugl med to tæer på hver fod. Hvilket dyr er det?",
+      "svar": "struds"
+    },
+    {
+      "sporgsmaal": "Dansk benløst firben med bevægelige øjenlåg. Hvilket dyr er det?",
+      "svar": "stålorm"
+    },
+    {
+      "sporgsmaal": "Stor haj med trekantede savtakkede tænder kendt fra filmen Dødens gab. Hvilket dyr er det?",
+      "svar": "hvidhaj"
+    },
+    {
+      "sporgsmaal": "Stor afrikansk krokodille opkaldt efter en flod i Egypten. Hvilket dyr er det?",
+      "svar": "nilkrokodille"
+    },
+    {
+      "sporgsmaal": "Sort-hvid vadefugl med tynd, opadbøjet fjertop. Hvilket dyr er det?",
+      "svar": "vibe"
+    },
+    {
+      "sporgsmaal": "Dansk mårdyr med svømmehud som jager fisk i vandløb. Hvilket dyr er det?",
+      "svar": "europæisk odder"
+    },
+    {
+      "sporgsmaal": "Dansk ugiftig slange med typisk to lyse nakkepletter. Hvilket dyr er det?",
+      "svar": "snog"
+    },
+    {
+      "sporgsmaal": "Lille dansk sangfugl med orange ansigt og bryst, også kaldet rødkælk. Hvilket dyr er det?",
+      "svar": "rødhals"
+    },
+    {
+      "sporgsmaal": "Hannen har ofte en stor manke og lever i flok på savannen. Hvilket dyr er det?",
+      "svar": "løve"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Ursus maritimus?",
+      "svar": "isbjørnen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Cygnus olor?",
+      "svar": "knopsvanen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Phascolarctos cinereus?",
+      "svar": "koalaen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Carcharodon carcharias?",
+      "svar": "hvidhajen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Orcinus orca?",
+      "svar": "spækhuggeren"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Pleuronectes platessa?",
+      "svar": "rødspætten"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Gonepteryx rhamni?",
+      "svar": "citronsommerfuglen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Pica pica?",
+      "svar": "husskaden"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Talpa europaea?",
+      "svar": "muldvarpen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Vulpes vulpes?",
+      "svar": "rødræven"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Anguis fragilis?",
+      "svar": "stålormen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Vipera berus?",
+      "svar": "hugormen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Ailuropoda melanoleuca?",
+      "svar": "kæmpepandaen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Haliaeetus albicilla?",
+      "svar": "havørnen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Crocodylus niloticus?",
+      "svar": "nilkrokodillen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Aglais io?",
+      "svar": "dagpåfugleøje"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Meles meles?",
+      "svar": "grævlingen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Bufo bufo?",
+      "svar": "skrubtudsen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Asio otus?",
+      "svar": "skovhornuglen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Parus major?",
+      "svar": "musvitten"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Fratercula arctica?",
+      "svar": "lunden"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Hyla arborea?",
+      "svar": "løvfrøen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Cuculus canorus?",
+      "svar": "gøgen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Cyanistes caeruleus?",
+      "svar": "blåmejsen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Turdus merula?",
+      "svar": "solsorten"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Varanus komodoensis?",
+      "svar": "komodovaranen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Balaenoptera musculus?",
+      "svar": "blåhvalen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Esox lucius?",
+      "svar": "gedden"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Dendrocopos major?",
+      "svar": "stor flagspætte"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Anguilla anguilla?",
+      "svar": "den europæiske ål"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Erinaceus europaeus?",
+      "svar": "pindsvinet"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Struthio camelus?",
+      "svar": "strudsen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Carcinus maenas?",
+      "svar": "strandkrabben"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Coccinella septempunctata?",
+      "svar": "den syvplettede mariehøne"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Helix pomatia?",
+      "svar": "vinbjergsneglen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Erithacus rubecula?",
+      "svar": "rødhalsen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Triturus cristatus?",
+      "svar": "stor vandsalamander"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Gadus morhua?",
+      "svar": "torsken"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Sciurus vulgaris?",
+      "svar": "det europæiske egern"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Ornithorhynchus anatinus?",
+      "svar": "næbdyret"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Castor fiber?",
+      "svar": "den europæiske bæver"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Aptenodytes forsteri?",
+      "svar": "kejserpingvinen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Lutra lutra?",
+      "svar": "odderen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Araneus diadematus?",
+      "svar": "korsedderkoppen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Apis mellifera?",
+      "svar": "honningbien"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Falco peregrinus?",
+      "svar": "vandrefalken"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Natrix natrix?",
+      "svar": "snogen"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Panthera leo?",
+      "svar": "løven"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Panthera tigris?",
+      "svar": "tigeren"
+    },
+    {
+      "sporgsmaal": "Hvilket dyr har det videnskabelige navn Vanellus vanellus?",
+      "svar": "viben"
+    }
+  ]
+}

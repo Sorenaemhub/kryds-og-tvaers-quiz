@@ -1,0 +1,609 @@
+{
+  "kategori": "Religion",
+  "let": [
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Guru Granth Sahib med – nordisk mytologi, sikhisme eller shinto?",
+      "svar": "sikhisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Bhagavadgita med – buddhisme, shinto eller hinduisme?",
+      "svar": "hinduisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes minaret med – shinto, sikhisme eller islam?",
+      "svar": "islam"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Amaterasu med – sikhisme, jødedom eller shinto?",
+      "svar": "shinto"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition kalder sine fem Mosebøger for Toraen – islam, buddhisme eller jødedom?",
+      "svar": "jødedom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes eid al-fitr med – islam, nordisk mytologi eller jødedom?",
+      "svar": "islam"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes zakat med – islam, buddhisme eller nordisk mytologi?",
+      "svar": "islam"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes kippa med – nordisk mytologi, jødedom eller buddhisme?",
+      "svar": "jødedom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes gurdwara med – islam, kristendom eller sikhisme?",
+      "svar": "sikhisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Valhal med – buddhisme, nordisk mytologi eller islam?",
+      "svar": "nordisk mytologi"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes nadver med – islam, buddhisme eller kristendom?",
+      "svar": "kristendom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Ramayana med – buddhisme, kristendom eller hinduisme?",
+      "svar": "hinduisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Tripitaka med – islam, jødedom eller buddhisme?",
+      "svar": "buddhisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes synagoge med – shinto, sikhisme eller jødedom?",
+      "svar": "jødedom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes treenigheden med – nordisk mytologi, shinto eller kristendom?",
+      "svar": "kristendom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes reformationen med – nordisk mytologi, kristendom eller buddhisme?",
+      "svar": "kristendom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Lakshmi med – sikhisme, hinduisme eller nordisk mytologi?",
+      "svar": "hinduisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Yggdrasil med – shinto, nordisk mytologi eller kristendom?",
+      "svar": "nordisk mytologi"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes den ottefoldige vej med – buddhisme, islam eller sikhisme?",
+      "svar": "buddhisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Bodhi-træet med – buddhisme, islam eller jødedom?",
+      "svar": "buddhisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Vesak med – sikhisme, islam eller buddhisme?",
+      "svar": "buddhisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Vishnu med – nordisk mytologi, hinduisme eller islam?",
+      "svar": "hinduisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes rosenkransen med – islam, buddhisme eller kristendom?",
+      "svar": "kristendom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes zen med – buddhisme, kristendom eller nordisk mytologi?",
+      "svar": "buddhisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes advent med – shinto, nordisk mytologi eller kristendom?",
+      "svar": "kristendom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes purim med – islam, sikhisme eller jødedom?",
+      "svar": "jødedom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Mjölner med – buddhisme, nordisk mytologi eller sikhisme?",
+      "svar": "nordisk mytologi"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes hanukkah med – jødedom, sikhisme eller shinto?",
+      "svar": "jødedom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes skærtorsdag med – islam, nordisk mytologi eller kristendom?",
+      "svar": "kristendom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Dalai Lama med – sikhisme, buddhisme eller jødedom?",
+      "svar": "buddhisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Bifrost med – nordisk mytologi, islam eller jødedom?",
+      "svar": "nordisk mytologi"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes pesach med – shinto, nordisk mytologi eller jødedom?",
+      "svar": "jødedom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes hajj med – kristendom, islam eller sikhisme?",
+      "svar": "islam"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes yom kippur med – islam, buddhisme eller jødedom?",
+      "svar": "jødedom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Shiva med – hinduisme, jødedom eller shinto?",
+      "svar": "hinduisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes langfredag med – shinto, nordisk mytologi eller kristendom?",
+      "svar": "kristendom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes torii med – shinto, jødedom eller kristendom?",
+      "svar": "shinto"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition bruger betegnelsen shabbat om hviledagen fra fredag aften – sikhisme, islam eller jødedom?",
+      "svar": "jødedom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes palmesøndag med – nordisk mytologi, islam eller kristendom?",
+      "svar": "kristendom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes hijra med – sikhisme, kristendom eller islam?",
+      "svar": "islam"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Koranen med – kristendom, islam eller buddhisme?",
+      "svar": "islam"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Guru Nanak med – jødedom, sikhisme eller islam?",
+      "svar": "sikhisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Ganesha med – kristendom, hinduisme eller buddhisme?",
+      "svar": "hinduisme"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes rosh hashana med – buddhisme, islam eller jødedom?",
+      "svar": "jødedom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes ramadan med – sikhisme, islam eller jødedom?",
+      "svar": "islam"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes pinse med – islam, buddhisme eller kristendom?",
+      "svar": "kristendom"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes shahada med – shinto, buddhisme eller islam?",
+      "svar": "islam"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Kabaen med – sikhisme, islam eller buddhisme?",
+      "svar": "islam"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes Ragnarok med – kristendom, jødedom eller nordisk mytologi?",
+      "svar": "nordisk mytologi"
+    },
+    {
+      "sporgsmaal": "Hvilken tradition forbindes sangha med – shinto, kristendom eller buddhisme?",
+      "svar": "buddhisme"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvad kaldes islams hellige bog med 114 suraer?",
+      "svar": "Koranen"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes højtiden til minde om Helligåndens komme over disciplene?",
+      "svar": "pinse"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den japanske buddhistiske tradition der udspringer af kinesisk chan?",
+      "svar": "zen"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes træet hvorunder Buddha ifølge traditionen blev oplyst?",
+      "svar": "Bodhi-træet"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes Thors hammer?",
+      "svar": "Mjölner"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes Muhammeds udvandring fra Mekka til Medina?",
+      "svar": "hijra"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den traditionelle port ved en japansk shintohelligdom?",
+      "svar": "torii"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den hinduistiske gudinde for velstand der er Vishnus hustru?",
+      "svar": "Lakshmi"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes sikhernes hellige bog og evige guru?",
+      "svar": "Guru Granth Sahib"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes det jødiske nytår i måneden Tishri?",
+      "svar": "rosh hashana"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den hellige dialog mellem Krishna og Arjuna?",
+      "svar": "Bhagavadgita"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den gud der i hinduismen afbildes som dansens herre Nataraja?",
+      "svar": "Shiva"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes søndagen til minde om Jesu indtog i Jerusalem?",
+      "svar": "palmesøndag"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den buddhistiske tekstsamling hvis navn betyder tre kurve?",
+      "svar": "Tripitaka"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes de fem Mosebøger samlet i jødedommen?",
+      "svar": "Toraen"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes højtiden der i theravada fejrer Buddhas fødsel, oplysning og død?",
+      "svar": "Vesak"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes et tårn ved en moské knyttet til bønnekald?",
+      "svar": "minaret"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den hinduistiske gud med elefanthoved?",
+      "svar": "Ganesha"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes højtiden for jødernes udvandring fra Egypten?",
+      "svar": "pesach"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den islamiske trosbekendelse?",
+      "svar": "shahada"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den store muslimske pilgrimsrejse til Mekka?",
+      "svar": "hajj"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes regnbuebroen til Asgård?",
+      "svar": "Bifrost"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den kirkelige forberedelsestid før jul i folkekirken?",
+      "svar": "advent"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den lille jødiske kalot?",
+      "svar": "kippa"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den jødiske lysfest der varer otte dage?",
+      "svar": "hanukkah"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den kirkelige omvæltning i 1500-tallet forbundet med Luther?",
+      "svar": "reformationen"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den jødiske forsoningsdag?",
+      "svar": "yom kippur"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes verdenstræet i nordisk mytologi?",
+      "svar": "Yggdrasil"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes festen til minde om redningen af jøderne i Esters Bog?",
+      "svar": "purim"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den kubeformede helligdom i Mekka?",
+      "svar": "Kabaen"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes Odins hal for faldne krigere?",
+      "svar": "Valhal"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes eposset om Rama og redningen af Sita?",
+      "svar": "Ramayana"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den katolske bedekrans med grupper af ti Ave Maria-bønner?",
+      "svar": "rosenkransen"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes dagen i påskeugen hvor Jesu sidste måltid mindes?",
+      "svar": "skærtorsdag"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes festen der markerer afslutningen på ramadanen?",
+      "svar": "eid al-fitr"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den obligatoriske almisse blandt islams fem søjler?",
+      "svar": "zakat"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes det buddhistiske fællesskab der er en af de tre juveler?",
+      "svar": "sangha"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes jødedommens ugentlige hviledag?",
+      "svar": "sabbat"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den hinduistiske gud der har Rama og Krishna som avatarer?",
+      "svar": "Vishnu"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes gudernes sidste kamp i nordisk mytologi?",
+      "svar": "Ragnarok"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes folkekirkens sakramente med brød og vin?",
+      "svar": "nadver"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes et jødisk bede- og forsamlingshus?",
+      "svar": "synagoge"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes Buddhas vej med blandt andet ret tale og ret handling?",
+      "svar": "den ottefoldige vej"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes læren om Faderen, Sønnen og Helligånden som én Gud?",
+      "svar": "treenigheden"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den muslimske fastemåned?",
+      "svar": "ramadan"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes dagen til minde om Jesu korsfæstelse?",
+      "svar": "langfredag"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes titlen på den tibetanske religiøse leder Tenzin Gyatso?",
+      "svar": "Dalai Lama"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den japanske solgudinde?",
+      "svar": "Amaterasu"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes sikhernes gudshus?",
+      "svar": "gurdwara"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes sikhismens grundlægger og første guru?",
+      "svar": "Guru Nanak"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "I hvilken by blev det første økumeniske kirkemøde holdt i 325?",
+      "svar": "Nikæa"
+    },
+    {
+      "sporgsmaal": "I hvilken islamisk måned foregår hajj?",
+      "svar": "Dhu al-Hijjah"
+    },
+    {
+      "sporgsmaal": "Hvilken japansk by er kendt for den store shintohelligdom for Amaterasu?",
+      "svar": "Ise"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den katolske lære om brødets og vinens forvandling?",
+      "svar": "transsubstantiation"
+    },
+    {
+      "sporgsmaal": "Hvilken skrift bruges i Guru Granth Sahib?",
+      "svar": "gurmukhi"
+    },
+    {
+      "sporgsmaal": "Hvilket arabisk ord betegner frivillig velgørenhed i modsætning til zakat?",
+      "svar": "sadaqa"
+    },
+    {
+      "sporgsmaal": "Hvad hedder Vishnus fuglelignende ridedyr?",
+      "svar": "Garuda"
+    },
+    {
+      "sporgsmaal": "Hvad hedder Første Mosebog på hebraisk?",
+      "svar": "Bereshit"
+    },
+    {
+      "sporgsmaal": "Hvad hedder Thors styrkebælte?",
+      "svar": "Megingjord"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes læren blandt de tre buddhistiske juveler på sanskrit?",
+      "svar": "Dharma"
+    },
+    {
+      "sporgsmaal": "Hvilket evangelium beskriver Jesu fodvask af disciplene?",
+      "svar": "Johannesevangeliet"
+    },
+    {
+      "sporgsmaal": "Hvad hedder siddende meditation i zen på japansk?",
+      "svar": "zazen"
+    },
+    {
+      "sporgsmaal": "I hvilken nytestamentlig bog beskrives pinsedagens ildtunger i kapitel 2?",
+      "svar": "Apostlenes Gerninger"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes det rituelle festmåltid ved begyndelsen af pesach?",
+      "svar": "seder"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes de guddommelige væsener i shinto?",
+      "svar": "kami"
+    },
+    {
+      "sporgsmaal": "Hvor mange lyspladser har en hanukkiah inklusive hjælperlyset?",
+      "svar": "9"
+    },
+    {
+      "sporgsmaal": "På hvilket sprog er theravadas Tipitaka overleveret?",
+      "svar": "pali"
+    },
+    {
+      "sporgsmaal": "Hvilket lille dyr er traditionelt Ganeshas ridedyr?",
+      "svar": "en mus eller rotte"
+    },
+    {
+      "sporgsmaal": "Hvilken blomst står eller sidder Lakshmi ofte på?",
+      "svar": "lotus"
+    },
+    {
+      "sporgsmaal": "Hvilket nummer har ramadanen i den islamiske kalender?",
+      "svar": "9"
+    },
+    {
+      "sporgsmaal": "Hvilket arabisk begreb betegner læren om Guds enhed i islam?",
+      "svar": "tawhid"
+    },
+    {
+      "sporgsmaal": "Hvilket år efter gængs vestlig tidsregning fandt hijra sted?",
+      "svar": "622"
+    },
+    {
+      "sporgsmaal": "Hvilken indisk by forbindes med Buddhas oplysning?",
+      "svar": "Bodh Gaya"
+    },
+    {
+      "sporgsmaal": "I hvilken jødisk måned falder yom kippur?",
+      "svar": "Tishri"
+    },
+    {
+      "sporgsmaal": "Hvad hedder Koranens første sura?",
+      "svar": "Al-Fatiha"
+    },
+    {
+      "sporgsmaal": "Hvilken universitetsby forbindes med Luthers 95 teser?",
+      "svar": "Wittenberg"
+    },
+    {
+      "sporgsmaal": "Hvilken af Odins sønner hævner ham ved at dræbe Fenrisulven?",
+      "svar": "Vidar"
+    },
+    {
+      "sporgsmaal": "Hvad hedder Shivas tyr?",
+      "svar": "Nandi"
+    },
+    {
+      "sporgsmaal": "Hvor mange ædle sandheder indgår i Buddhas grundlæggende lære?",
+      "svar": "4"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes det gratis fælleskøkken i en gurdwara?",
+      "svar": "langar"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes krigerne i Valhal?",
+      "svar": "einherjer"
+    },
+    {
+      "sporgsmaal": "Hvilken profetbog omtaler i kapitel 9 en konge ridende på et æsel?",
+      "svar": "Zakarias"
+    },
+    {
+      "sporgsmaal": "Hvor mange menneskelige guruer tæller sikhismens traditionelle række?",
+      "svar": "10"
+    },
+    {
+      "sporgsmaal": "Hvad hedder ceremonien ved afslutningen af den jødiske sabbat?",
+      "svar": "havdala"
+    },
+    {
+      "sporgsmaal": "Hvad hedder egernet i Yggdrasil?",
+      "svar": "Ratatosk"
+    },
+    {
+      "sporgsmaal": "Hvad hedder dæmonkongen der bortfører Sita?",
+      "svar": "Ravana"
+    },
+    {
+      "sporgsmaal": "Hvilket latinsk ord for ankomst ligger bag ordet advent?",
+      "svar": "adventus"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det hellige skab til Torarullerne i en synagoge på hebraisk?",
+      "svar": "aron ha-kodesh"
+    },
+    {
+      "sporgsmaal": "Hvor mange dekader indgår i en almindelig enkelt rosenkransbøn?",
+      "svar": "5"
+    },
+    {
+      "sporgsmaal": "Hvilket sted i Nepal regnes traditionelt som Buddhas fødested?",
+      "svar": "Lumbini"
+    },
+    {
+      "sporgsmaal": "Hvilken gud vogter Bifrost?",
+      "svar": "Heimdal"
+    },
+    {
+      "sporgsmaal": "Hvilket nummer i rækken af Dalai Lamaer er Tenzin Gyatso?",
+      "svar": "14"
+    },
+    {
+      "sporgsmaal": "Hvilken modstander af Mordokaj optræder i Esters Bog?",
+      "svar": "Haman"
+    },
+    {
+      "sporgsmaal": "Hvilken måned følger umiddelbart efter ramadanen?",
+      "svar": "Shawwal"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes klædet omkring Kabaen på arabisk?",
+      "svar": "kiswa"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes den person der udfører det muslimske bønnekald?",
+      "svar": "muezzin"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det jødiske bedesjal?",
+      "svar": "tallit"
+    },
+    {
+      "sporgsmaal": "I hvilket større indisk epos indgår Bhagavadgita?",
+      "svar": "Mahabharata"
+    },
+    {
+      "sporgsmaal": "Hvad hedder vædderhornet der blæses i ved jødisk nytår?",
+      "svar": "shofar"
+    },
+    {
+      "sporgsmaal": "Hvad hedder korsfæstelsesstedet ifølge evangelierne?",
+      "svar": "Golgata"
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "kategori": "Litteratur",
+  "let": [
+    {
+      "sporgsmaal": "Hvem skrev »Sult« – Erich Maria Remarque, Johannes V. Jensen eller Knut Hamsun?",
+      "svar": "Knut Hamsun"
+    },
+    {
+      "sporgsmaal": "Hvem skrev romanen Det forsømte forår?",
+      "svar": "Hans Scherfig"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Kvinden i buret« – Stieg Larsson, Jussi Adler-Olsen eller Ole Lund Kirkegaard?",
+      "svar": "Jussi Adler-Olsen"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »1984« – George Orwell, William Golding eller J.R.R. Tolkien?",
+      "svar": "George Orwell"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Pippi Langstrømpe« – Gabriel García Márquez, Astrid Lindgren eller Selma Lagerlöf?",
+      "svar": "Astrid Lindgren"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Moby Dick« – J.R.R. Tolkien, Herman Melville eller Mary Shelley?",
+      "svar": "Herman Melville"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Norwegian Wood« – Lene Kaaberbøl, Haruki Murakami eller Paulo Coelho?",
+      "svar": "Haruki Murakami"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Stolthed og fordom« – George Orwell, Jane Austen eller F. Scott Fitzgerald?",
+      "svar": "Jane Austen"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Dræb ikke en sangfugl« – Harper Lee, George Orwell eller Charlotte Brontë?",
+      "svar": "Harper Lee"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Hobbitten« – J.R.R. Tolkien, Franz Kafka eller Bram Stoker?",
+      "svar": "J.R.R. Tolkien"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Fluernes herre« – George Orwell, William Golding eller Jane Austen?",
+      "svar": "William Golding"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Brødrene Løvehjerte« – Ole Lund Kirkegaard, Astrid Lindgren eller Stieg Larsson?",
+      "svar": "Astrid Lindgren"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Peter Plys« – Lewis Carroll, Franz Kafka eller A.A. Milne?",
+      "svar": "A.A. Milne"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Hodja fra Pjort« – Knut Hamsun, Selma Lagerlöf eller Ole Lund Kirkegaard?",
+      "svar": "Ole Lund Kirkegaard"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Madame Bovary« – Victor Hugo, Gustave Flaubert eller Thomas Mann?",
+      "svar": "Gustave Flaubert"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Den kroniske uskyld« – Peter Høeg, Selma Lagerlöf eller Klaus Rifbjerg?",
+      "svar": "Klaus Rifbjerg"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Alkymisten« – Paulo Coelho, Jussi Adler-Olsen eller Umberto Eco?",
+      "svar": "Paulo Coelho"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Emma« – Victor Hugo, Jane Austen eller F. Scott Fitzgerald?",
+      "svar": "Jane Austen"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Den store Gatsby« – William Golding, Lewis Carroll eller F. Scott Fitzgerald?",
+      "svar": "F. Scott Fitzgerald"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Pesten« – Antoine de Saint-Exupéry, Albert Camus eller Charlotte Brontë?",
+      "svar": "Albert Camus"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Jane Eyre« – A.A. Milne, Gustave Flaubert eller Charlotte Brontë?",
+      "svar": "Charlotte Brontë"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Processen« – Gustave Flaubert, Mary Shelley eller Franz Kafka?",
+      "svar": "Franz Kafka"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Frøken Smillas fornemmelse for sne« – Peter Høeg, Klaus Rifbjerg eller Erich Maria Remarque?",
+      "svar": "Peter Høeg"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Stormfulde højder« – Bram Stoker, Thomas Mann eller Emily Brontë?",
+      "svar": "Emily Brontë"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Den lille prins« – Thomas Mann, George Orwell eller Antoine de Saint-Exupéry?",
+      "svar": "Antoine de Saint-Exupéry"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Gösta Berlings saga« – Peter Høeg, Isabel Allende eller Selma Lagerlöf?",
+      "svar": "Selma Lagerlöf"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Den afrikanske farm« – Jostein Gaarder, Astrid Lindgren eller Karen Blixen?",
+      "svar": "Karen Blixen"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Løgneren« – Martin A. Hansen, Tom Kristensen eller Jostein Gaarder?",
+      "svar": "Martin A. Hansen"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Mus og mænd« – J.R.R. Tolkien, Victor Hugo eller John Steinbeck?",
+      "svar": "John Steinbeck"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Buddenbrooks« – Antoine de Saint-Exupéry, Thomas Mann eller Ernest Hemingway?",
+      "svar": "Thomas Mann"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Intet nyt fra Vestfronten« – Erich Maria Remarque, Karen Blixen eller Paulo Coelho?",
+      "svar": "Erich Maria Remarque"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Åndernes hus« – Martin A. Hansen, Astrid Lindgren eller Isabel Allende?",
+      "svar": "Isabel Allende"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »De elendige« – Harper Lee, Emily Brontë eller Victor Hugo?",
+      "svar": "Victor Hugo"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Barndommens gade« – Peter Høeg, Martin A. Hansen eller Tove Ditlevsen?",
+      "svar": "Tove Ditlevsen"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Frankenstein« – F. Scott Fitzgerald, Mary Shelley eller Albert Camus?",
+      "svar": "Mary Shelley"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Dracula« – Bram Stoker, Charlotte Brontë eller F. Scott Fitzgerald?",
+      "svar": "Bram Stoker"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Harry Potter og De Vises Sten« – J.K. Rowling, Antoine de Saint-Exupéry eller A.A. Milne?",
+      "svar": "J.K. Rowling"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Alice i Eventyrland« – Victor Hugo, Lewis Carroll eller Gustave Flaubert?",
+      "svar": "Lewis Carroll"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Gummi-Tarzan« – Klaus Rifbjerg, Ole Lund Kirkegaard eller Gabriel García Márquez?",
+      "svar": "Ole Lund Kirkegaard"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Blindhed« – Lene Kaaberbøl, José Saramago eller Tom Kristensen?",
+      "svar": "José Saramago"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Kongens fald« – Lene Kaaberbøl, Johannes V. Jensen eller Tom Kristensen?",
+      "svar": "Johannes V. Jensen"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Rosens navn« – Martin A. Hansen, Umberto Eco eller Astrid Lindgren?",
+      "svar": "Umberto Eco"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Skammerens datter« – Lene Kaaberbøl, Haruki Murakami eller Jussi Adler-Olsen?",
+      "svar": "Lene Kaaberbøl"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Mænd der hader kvinder« – Stieg Larsson, Ole Lund Kirkegaard eller Isabel Allende?",
+      "svar": "Stieg Larsson"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Den fremmede« – George Orwell, Albert Camus eller Gustave Flaubert?",
+      "svar": "Albert Camus"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Sofies verden« – Isabel Allende, Jostein Gaarder eller Jussi Adler-Olsen?",
+      "svar": "Jostein Gaarder"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Den gamle mand og havet« – Ernest Hemingway, Jane Austen eller Mary Shelley?",
+      "svar": "Ernest Hemingway"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Hundrede års ensomhed« – Gabriel García Márquez, Haruki Murakami eller Paulo Coelho?",
+      "svar": "Gabriel García Márquez"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Kammerat Napoleon« – Gustave Flaubert, George Orwell eller William Golding?",
+      "svar": "George Orwell"
+    },
+    {
+      "sporgsmaal": "Hvem skrev »Hærværk« – Peter Høeg, Tom Kristensen eller Ole Lund Kirkegaard?",
+      "svar": "Tom Kristensen"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvilket sprog blev »Frankenstein« af Mary Shelley oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Pippi Langstrømpe« af Astrid Lindgren oprindeligt skrevet på?",
+      "svar": "svensk"
+    },
+    {
+      "sporgsmaal": "Hvilket afrikansk land ligger Karen Blixens farm i med nutidens landegrænser?",
+      "svar": "Kenya"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Skammerens datter« af Lene Kaaberbøl oprindeligt skrevet på?",
+      "svar": "dansk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Stolthed og fordom« af Jane Austen oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Kammerat Napoleon« af George Orwell oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Fluernes herre« af William Golding oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Den kroniske uskyld« af Klaus Rifbjerg oprindeligt skrevet på?",
+      "svar": "dansk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Mus og mænd« af John Steinbeck oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Stormfulde højder« af Emily Brontë oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Den lille prins« af Antoine de Saint-Exupéry oprindeligt skrevet på?",
+      "svar": "fransk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Jane Eyre« af Charlotte Brontë oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Den gamle mand og havet« af Ernest Hemingway oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Peter Plys« af A.A. Milne oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Norwegian Wood« af Haruki Murakami oprindeligt skrevet på?",
+      "svar": "japansk"
+    },
+    {
+      "sporgsmaal": "Hvilken skoleform er rammen om størstedelen af tilbageblikkene i Det forsømte forår?",
+      "svar": "Gymnasiet (latinskolen)"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Intet nyt fra Vestfronten« af Erich Maria Remarque oprindeligt skrevet på?",
+      "svar": "tysk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Mænd der hader kvinder« af Stieg Larsson oprindeligt skrevet på?",
+      "svar": "svensk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Alice i Eventyrland« af Lewis Carroll oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Hobbitten« af J.R.R. Tolkien oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »1984« af George Orwell oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Kongens fald« af Johannes V. Jensen oprindeligt skrevet på?",
+      "svar": "dansk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Åndernes hus« af Isabel Allende oprindeligt skrevet på?",
+      "svar": "spansk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Gummi-Tarzan« af Ole Lund Kirkegaard oprindeligt skrevet på?",
+      "svar": "dansk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Hærværk« af Tom Kristensen oprindeligt skrevet på?",
+      "svar": "dansk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Madame Bovary« af Gustave Flaubert oprindeligt skrevet på?",
+      "svar": "fransk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Den store Gatsby« af F. Scott Fitzgerald oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Kvinden i buret« af Jussi Adler-Olsen oprindeligt skrevet på?",
+      "svar": "dansk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Pesten« af Albert Camus oprindeligt skrevet på?",
+      "svar": "fransk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Dræb ikke en sangfugl« af Harper Lee oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Gösta Berlings saga« af Selma Lagerlöf oprindeligt skrevet på?",
+      "svar": "svensk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Hodja fra Pjort« af Ole Lund Kirkegaard oprindeligt skrevet på?",
+      "svar": "dansk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »De elendige« af Victor Hugo oprindeligt skrevet på?",
+      "svar": "fransk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Alkymisten« af Paulo Coelho oprindeligt skrevet på?",
+      "svar": "portugisisk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Løgneren« af Martin A. Hansen oprindeligt skrevet på?",
+      "svar": "dansk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Harry Potter og De Vises Sten« af J.K. Rowling oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Hundrede års ensomhed« af Gabriel García Márquez oprindeligt skrevet på?",
+      "svar": "spansk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Buddenbrooks« af Thomas Mann oprindeligt skrevet på?",
+      "svar": "tysk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Barndommens gade« af Tove Ditlevsen oprindeligt skrevet på?",
+      "svar": "dansk"
+    },
+    {
+      "sporgsmaal": "Hvilken faglig disciplin bliver Sofie undervist i gennem brevene i Sofies verden?",
+      "svar": "Filosofi"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Blindhed« af José Saramago oprindeligt skrevet på?",
+      "svar": "portugisisk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Emma« af Jane Austen oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Frøken Smillas fornemmelse for sne« af Peter Høeg oprindeligt skrevet på?",
+      "svar": "dansk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Rosens navn« af Umberto Eco oprindeligt skrevet på?",
+      "svar": "italiensk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Den fremmede« af Albert Camus oprindeligt skrevet på?",
+      "svar": "fransk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Dracula« af Bram Stoker oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "I hvilken by foregår Knut Hamsuns Sult?",
+      "svar": "Kristiania (Oslo)"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Brødrene Løvehjerte« af Astrid Lindgren oprindeligt skrevet på?",
+      "svar": "svensk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Moby Dick« af Herman Melville oprindeligt skrevet på?",
+      "svar": "engelsk"
+    },
+    {
+      "sporgsmaal": "Hvilket sprog blev »Processen« af Franz Kafka oprindeligt skrevet på?",
+      "svar": "tysk"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilket år udkom »Den afrikanske farm« af Karen Blixen første gang som bog på originalsproget?",
+      "svar": "1937"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Intet nyt fra Vestfronten« af Erich Maria Remarque første gang som bog på originalsproget?",
+      "svar": "1929"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Blindhed« af José Saramago første gang som bog på originalsproget?",
+      "svar": "1995"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Alkymisten« af Paulo Coelho første gang som bog på originalsproget?",
+      "svar": "1988"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Hodja fra Pjort« af Ole Lund Kirkegaard første gang som bog på originalsproget?",
+      "svar": "1970"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Sult« af Knut Hamsun første gang som bog på originalsproget?",
+      "svar": "1890"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Buddenbrooks« af Thomas Mann første gang som bog på originalsproget?",
+      "svar": "1901"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Den store Gatsby« af F. Scott Fitzgerald første gang som bog på originalsproget?",
+      "svar": "1925"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Hundrede års ensomhed« af Gabriel García Márquez første gang som bog på originalsproget?",
+      "svar": "1967"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »De elendige« af Victor Hugo første gang som bog på originalsproget?",
+      "svar": "1862"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Fluernes herre« af William Golding første gang som bog på originalsproget?",
+      "svar": "1954"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Dræb ikke en sangfugl« af Harper Lee første gang som bog på originalsproget?",
+      "svar": "1960"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Pesten« af Albert Camus første gang som bog på originalsproget?",
+      "svar": "1947"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Gösta Berlings saga« af Selma Lagerlöf første gang som bog på originalsproget?",
+      "svar": "1891"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Jane Eyre« af Charlotte Brontë første gang som bog på originalsproget?",
+      "svar": "1847"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Kammerat Napoleon« af George Orwell første gang som bog på originalsproget?",
+      "svar": "1945"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Madame Bovary« af Gustave Flaubert første gang som bog på originalsproget?",
+      "svar": "1857"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Den fremmede« af Albert Camus første gang som bog på originalsproget?",
+      "svar": "1942"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Norwegian Wood« af Haruki Murakami første gang som bog på originalsproget?",
+      "svar": "1987"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Åndernes hus« af Isabel Allende første gang som bog på originalsproget?",
+      "svar": "1982"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Hærværk« af Tom Kristensen første gang som bog på originalsproget?",
+      "svar": "1930"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Stolthed og fordom« af Jane Austen første gang som bog på originalsproget?",
+      "svar": "1813"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Kvinden i buret« af Jussi Adler-Olsen første gang som bog på originalsproget?",
+      "svar": "2007"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Stormfulde højder« af Emily Brontë første gang som bog på originalsproget?",
+      "svar": "1847"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom Hans Scherfigs Det forsømte forår?",
+      "svar": "1940"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Løgneren« af Martin A. Hansen første gang som bog på originalsproget?",
+      "svar": "1950"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Emma« af Jane Austen første gang som bog på originalsproget?",
+      "svar": "1815"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Hobbitten« af J.R.R. Tolkien første gang som bog på originalsproget?",
+      "svar": "1937"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Mus og mænd« af John Steinbeck første gang som bog på originalsproget?",
+      "svar": "1937"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Processen« af Franz Kafka første gang som bog på originalsproget?",
+      "svar": "1925"
+    },
+    {
+      "sporgsmaal": "I hvilket år udkom sidste del af Johannes V. Jensens Kongens fald?",
+      "svar": "1901"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Peter Plys« af A.A. Milne første gang som bog på originalsproget?",
+      "svar": "1926"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Pippi Langstrømpe« af Astrid Lindgren første gang som bog på originalsproget?",
+      "svar": "1945"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Frøken Smillas fornemmelse for sne« af Peter Høeg første gang som bog på originalsproget?",
+      "svar": "1992"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Sofies verden« af Jostein Gaarder første gang som bog på originalsproget?",
+      "svar": "1991"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Dracula« af Bram Stoker første gang som bog på originalsproget?",
+      "svar": "1897"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Harry Potter og De Vises Sten« af J.K. Rowling første gang som bog på originalsproget?",
+      "svar": "1997"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Alice i Eventyrland« af Lewis Carroll første gang som bog på originalsproget?",
+      "svar": "1865"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Mænd der hader kvinder« af Stieg Larsson første gang som bog på originalsproget?",
+      "svar": "2005"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Gummi-Tarzan« af Ole Lund Kirkegaard første gang som bog på originalsproget?",
+      "svar": "1975"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Den kroniske uskyld« af Klaus Rifbjerg første gang som bog på originalsproget?",
+      "svar": "1958"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Den gamle mand og havet« af Ernest Hemingway første gang som bog på originalsproget?",
+      "svar": "1952"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Brødrene Løvehjerte« af Astrid Lindgren første gang som bog på originalsproget?",
+      "svar": "1973"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »1984« af George Orwell første gang som bog på originalsproget?",
+      "svar": "1949"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Skammerens datter« af Lene Kaaberbøl første gang som bog på originalsproget?",
+      "svar": "2000"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom Herman Melvilles roman Moby Dick første gang i USA?",
+      "svar": "1851"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Frankenstein« af Mary Shelley første gang som bog på originalsproget?",
+      "svar": "1818"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Rosens navn« af Umberto Eco første gang som bog på originalsproget?",
+      "svar": "1980"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Den lille prins« af Antoine de Saint-Exupéry første gang som bog på originalsproget?",
+      "svar": "1943"
+    },
+    {
+      "sporgsmaal": "Hvilket år udkom »Barndommens gade« af Tove Ditlevsen første gang som bog på originalsproget?",
+      "svar": "1943"
+    }
+  ]
+}

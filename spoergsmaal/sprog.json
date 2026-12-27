@@ -1,0 +1,609 @@
+{
+  "kategori": "Sprog",
+  "let": [
+    {
+      "sporgsmaal": "Hvad hedder »kat« på engelsk?",
+      "svar": "cat"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hest« på engelsk?",
+      "svar": "horse"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »skole« på engelsk?",
+      "svar": "school"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sne« på engelsk?",
+      "svar": "snow"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »vindue« på engelsk?",
+      "svar": "window"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »bi (insekt)« på engelsk?",
+      "svar": "bee"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »æble« på engelsk?",
+      "svar": "apple"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »mælk« på engelsk?",
+      "svar": "milk"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hjerte« på engelsk?",
+      "svar": "heart"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »ost« på engelsk?",
+      "svar": "cheese"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hus« på engelsk?",
+      "svar": "house"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »øre« på engelsk?",
+      "svar": "ear"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »træ (planten)« på engelsk?",
+      "svar": "tree"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »ild« på engelsk?",
+      "svar": "fire"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »vand« på engelsk?",
+      "svar": "water"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »bjerg« på engelsk?",
+      "svar": "mountain"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »smør« på engelsk?",
+      "svar": "butter"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hoved (kropsdel)« på engelsk?",
+      "svar": "head"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »skildpadde (landdyr)« på engelsk?",
+      "svar": "tortoise"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sommerfugl« på engelsk?",
+      "svar": "butterfly"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hånd« på engelsk?",
+      "svar": "hand"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hund« på engelsk?",
+      "svar": "dog"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »tand« på engelsk?",
+      "svar": "tooth"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »dag« på engelsk?",
+      "svar": "day"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »dør« på engelsk?",
+      "svar": "door"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »salt« på engelsk?",
+      "svar": "salt"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »blomst« på engelsk?",
+      "svar": "flower"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »æg« på engelsk?",
+      "svar": "egg"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sko (ental)« på engelsk?",
+      "svar": "shoe"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »seng« på engelsk?",
+      "svar": "bed"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »løg (grøntsag)« på engelsk?",
+      "svar": "onion"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »bog« på engelsk?",
+      "svar": "book"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »fugl« på engelsk?",
+      "svar": "bird"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »fisk« på engelsk?",
+      "svar": "fish"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »nøgle« på engelsk?",
+      "svar": "key"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »edderkop« på engelsk?",
+      "svar": "spider"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sukker« på engelsk?",
+      "svar": "sugar"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sol« på engelsk?",
+      "svar": "sun"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »mund« på engelsk?",
+      "svar": "mouth"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »fod (kropsdel)« på engelsk?",
+      "svar": "foot"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »nat« på engelsk?",
+      "svar": "night"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »haj« på engelsk?",
+      "svar": "shark"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »stjerne« på engelsk?",
+      "svar": "star"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »måne« på engelsk?",
+      "svar": "moon"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »øje« på engelsk?",
+      "svar": "eye"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »skjorte« på engelsk?",
+      "svar": "shirt"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »bord (møbel)« på engelsk?",
+      "svar": "table"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »brød« på engelsk?",
+      "svar": "bread"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »stol (møbel)« på engelsk?",
+      "svar": "chair"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »regn« på engelsk?",
+      "svar": "rain"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvad hedder »skjorte« på tysk?",
+      "svar": "Hemd"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »skildpadde (landdyr)« på tysk?",
+      "svar": "Landschildkröte"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »mund« på tysk?",
+      "svar": "Mund"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »seng« på tysk?",
+      "svar": "Bett"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »løg (grøntsag)« på tysk?",
+      "svar": "Zwiebel"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »edderkop« på tysk?",
+      "svar": "Spinne"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »skole« på tysk?",
+      "svar": "Schule"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »øje« på tysk?",
+      "svar": "Auge"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hest« på tysk?",
+      "svar": "Pferd"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »bjerg« på tysk?",
+      "svar": "Berg"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »regn« på tysk?",
+      "svar": "Regen"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »æble« på tysk?",
+      "svar": "Apfel"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »mælk« på tysk?",
+      "svar": "Milch"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »bog« på tysk?",
+      "svar": "Buch"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »bord (møbel)« på tysk?",
+      "svar": "Tisch"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hoved (kropsdel)« på tysk?",
+      "svar": "Kopf"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »bi (insekt)« på tysk?",
+      "svar": "Biene"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sukker« på tysk?",
+      "svar": "Zucker"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »fugl« på tysk?",
+      "svar": "Vogel"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »stol (møbel)« på tysk?",
+      "svar": "Stuhl"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »træ (planten)« på tysk?",
+      "svar": "Baum"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »fisk« på tysk?",
+      "svar": "Fisch"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sko (ental)« på tysk?",
+      "svar": "Schuh"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sol« på tysk?",
+      "svar": "Sonne"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »salt« på tysk?",
+      "svar": "Salz"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »fod (kropsdel)« på tysk?",
+      "svar": "Fuß"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hund« på tysk?",
+      "svar": "Hund"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »vand« på tysk?",
+      "svar": "Wasser"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »nat« på tysk?",
+      "svar": "Nacht"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »ild« på tysk?",
+      "svar": "Feuer"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »vindue« på tysk?",
+      "svar": "Fenster"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »blomst« på tysk?",
+      "svar": "Blume"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »tand« på tysk?",
+      "svar": "Zahn"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »måne« på tysk?",
+      "svar": "Mond"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »dag« på tysk?",
+      "svar": "Tag"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »smør« på tysk?",
+      "svar": "Butter"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »kat« på tysk?",
+      "svar": "Katze"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »haj« på tysk?",
+      "svar": "Hai"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »øre« på tysk?",
+      "svar": "Ohr"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hus« på tysk?",
+      "svar": "Haus"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »ost« på tysk?",
+      "svar": "Käse"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hjerte« på tysk?",
+      "svar": "Herz"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »brød« på tysk?",
+      "svar": "Brot"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »æg« på tysk?",
+      "svar": "Ei"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sommerfugl« på tysk?",
+      "svar": "Schmetterling"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »stjerne« på tysk?",
+      "svar": "Stern"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »nøgle« på tysk?",
+      "svar": "Schlüssel"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sne« på tysk?",
+      "svar": "Schnee"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »dør« på tysk?",
+      "svar": "Tür"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hånd« på tysk?",
+      "svar": "Hand"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvad hedder »skjorte« på spansk?",
+      "svar": "camisa"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »ost« på spansk?",
+      "svar": "queso"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hund« på fransk?",
+      "svar": "chien"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sko (ental)« på italiensk?",
+      "svar": "scarpa"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hånd« på fransk?",
+      "svar": "main"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »fod (kropsdel)« på fransk?",
+      "svar": "pied"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sol« på italiensk?",
+      "svar": "sole"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »stol (møbel)« på fransk?",
+      "svar": "chaise"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sukker« på spansk?",
+      "svar": "azúcar"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »vand« på fransk?",
+      "svar": "eau"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »træ (planten)« på fransk?",
+      "svar": "arbre"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »skole« på italiensk?",
+      "svar": "scuola"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »tand« på italiensk?",
+      "svar": "dente"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »øje« på italiensk?",
+      "svar": "occhio"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »seng« på italiensk?",
+      "svar": "letto"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hoved (kropsdel)« på spansk?",
+      "svar": "cabeza"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »haj« på spansk?",
+      "svar": "tiburón"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »bi (insekt)« på fransk?",
+      "svar": "abeille"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »ild« på spansk?",
+      "svar": "fuego"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »æble« på spansk?",
+      "svar": "manzana"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »bjerg« på italiensk?",
+      "svar": "montagna"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sne« på italiensk?",
+      "svar": "neve"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »skildpadde (landdyr)« på italiensk?",
+      "svar": "testuggine (landskildpadde)"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »måne« på spansk?",
+      "svar": "luna"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »bord (møbel)« på spansk?",
+      "svar": "mesa"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »kat« på italiensk?",
+      "svar": "gatto"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »nøgle« på fransk?",
+      "svar": "clé"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »æg« på fransk?",
+      "svar": "œuf"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hest« på spansk?",
+      "svar": "caballo"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »vindue« på italiensk?",
+      "svar": "finestra"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hjerte« på italiensk?",
+      "svar": "cuore"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »edderkop« på spansk?",
+      "svar": "araña"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »sommerfugl« på fransk?",
+      "svar": "papillon"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »nat« på italiensk?",
+      "svar": "notte"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »smør« på fransk?",
+      "svar": "beurre"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »øre« på spansk?",
+      "svar": "oreja"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »løg (grøntsag)« på italiensk?",
+      "svar": "cipolla"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »hus« på fransk?",
+      "svar": "maison"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »fisk« på fransk?",
+      "svar": "poisson"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »mælk« på spansk?",
+      "svar": "leche"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »fugl« på italiensk?",
+      "svar": "uccello"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »bog« på fransk?",
+      "svar": "livre"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »dag« på spansk?",
+      "svar": "día"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »regn« på fransk?",
+      "svar": "pluie"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »dør« på spansk?",
+      "svar": "puerta"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »blomst« på spansk?",
+      "svar": "flor"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »salt« på italiensk?",
+      "svar": "sale"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »brød« på italiensk?",
+      "svar": "pane"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »stjerne« på fransk?",
+      "svar": "étoile"
+    },
+    {
+      "sporgsmaal": "Hvad hedder »mund« på fransk?",
+      "svar": "bouche"
+    }
+  ]
+}

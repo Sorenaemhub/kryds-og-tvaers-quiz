@@ -1,0 +1,609 @@
+{
+  "kategori": "Kendte mennesker",
+  "let": [
+    {
+      "sporgsmaal": "Hvem er kendt som den italienske forsker der observerede Jupiters fire store måner i 1610 – Isaac Newton, Galileo Galilei eller Leonardo da Vinci?",
+      "svar": "Galileo Galilei"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som skuespilleren der vandt en Oscar for Prinsessen holder fridag – Audrey Hepburn, Charles Darwin eller Frida Kahlo?",
+      "svar": "Audrey Hepburn"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som forfatteren til Oliver Twist – Charles Dickens, Michelangelo eller Frida Kahlo?",
+      "svar": "Charles Dickens"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som fysikeren der skrev A Brief History of Time – Michael Jordan, Usain Bolt eller Stephen Hawking?",
+      "svar": "Stephen Hawking"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som den franske forsker bag pasteurisering – Louis Pasteur, David Bowie eller Rosa Parks?",
+      "svar": "Louis Pasteur"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som den jamaicanske reggaesanger fra The Wailers med fornavnet Robert – Louis Pasteur, Bob Marley eller Coco Chanel?",
+      "svar": "Bob Marley"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som billedhuggeren bag marmorstatuen David i Firenze – Galileo Galilei, Ludwig van Beethoven eller Michelangelo?",
+      "svar": "Michelangelo"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som kunstneren der malede Stjernenatten i 1889 – H.C. Andersen, Vincent van Gogh eller Marilyn Monroe?",
+      "svar": "Vincent van Gogh"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som jamaicaneren bag 9,58 sekunder i Berlin i 2009 – Usain Bolt, John Lennon eller Michael Jordan?",
+      "svar": "Usain Bolt"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som forskeren der lagde navn til Turingtesten – Alan Turing, Coco Chanel eller Rosa Parks?",
+      "svar": "Alan Turing"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som stifteren af Nobelpriserne – Florence Nightingale, Alfred Nobel eller Serena Williams?",
+      "svar": "Alfred Nobel"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som komponisten bag Tryllefløjten – J.R.R. Tolkien, Wolfgang Amadeus Mozart eller Leonardo da Vinci?",
+      "svar": "Wolfgang Amadeus Mozart"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som komponisten bag Brandenburgkoncerterne – Astrid Lindgren, Johann Sebastian Bach eller William Shakespeare?",
+      "svar": "Johann Sebastian Bach"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som bokseren der blev født Cassius Clay – Rosa Parks, Muhammad Ali eller Serena Williams?",
+      "svar": "Muhammad Ali"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som Queens forsanger født som Farrokh Bulsara – David Bowie, Freddie Mercury eller Rosa Parks?",
+      "svar": "Freddie Mercury"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som animatoren der grundlagde et filmselskab med sin bror Roy – Alfred Nobel, Michael Jordan eller Walt Disney?",
+      "svar": "Walt Disney"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som sangeren med tilnavnet King of Pop – Astrid Lindgren, Michael Jackson eller Galileo Galilei?",
+      "svar": "Michael Jackson"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som den mexicanske maler bag De to Fridaer – Frida Kahlo, Wolfgang Amadeus Mozart eller Agatha Christie?",
+      "svar": "Frida Kahlo"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som skaberen af Hercule Poirot – Leonardo da Vinci, Agatha Christie eller Albert Einstein?",
+      "svar": "Agatha Christie"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som forskeren der fik Nobelpriser i både fysik og kemi – Leonardo da Vinci, Agatha Christie eller Marie Curie?",
+      "svar": "Marie Curie"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som Beatles-medlemmet der blev gift med Yoko Ono – John Lennon, Usain Bolt eller Stephen Hawking?",
+      "svar": "John Lennon"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som sygeplejersken med tilnavnet Damen med lampen – Walt Disney, Amelia Earhart eller Florence Nightingale?",
+      "svar": "Florence Nightingale"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som den spanske maler bag Guernica – Leonardo da Vinci, Pablo Picasso eller J.R.R. Tolkien?",
+      "svar": "Pablo Picasso"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som basketspilleren med nummer 23 på Chicago Bulls i 1990’erne – Stephen Hawking, Florence Nightingale eller Michael Jordan?",
+      "svar": "Michael Jordan"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som sangeren med tilnavnet The King of Rock and Roll – Galileo Galilei, Elvis Presley eller Ludwig van Beethoven?",
+      "svar": "Elvis Presley"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som argentineren bag Guds hånd ved VM i 1986 – Michael Jordan, John Lennon eller Diego Maradona?",
+      "svar": "Diego Maradona"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som matematikeren der var datter af digteren Lord Byron – Diego Maradona, Ada Lovelace eller Walt Disney?",
+      "svar": "Ada Lovelace"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som forfatteren til Fornuft og følelse – Jane Austen, Michelangelo eller William Shakespeare?",
+      "svar": "Jane Austen"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som forfatteren bag Emil fra Lønneberg – William Shakespeare, Pablo Picasso eller Astrid Lindgren?",
+      "svar": "Astrid Lindgren"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som dramatikeren bag Hamlet – William Shakespeare, Leonardo da Vinci eller Wolfgang Amadeus Mozart?",
+      "svar": "William Shakespeare"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som designeren bag modehuset med to sammenflettede C’er – Walt Disney, Coco Chanel eller Steve Jobs?",
+      "svar": "Coco Chanel"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som forfatteren bag Ringenes Herre – Agatha Christie, J.R.R. Tolkien eller Elvis Presley?",
+      "svar": "J.R.R. Tolkien"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som musikeren der skabte figuren Ziggy Stardust – Ada Lovelace, Bob Marley eller David Bowie?",
+      "svar": "David Bowie"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som forfatteren til Arternes oprindelse – Johann Sebastian Bach, Charles Darwin eller Agatha Christie?",
+      "svar": "Charles Darwin"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som komponisten bag Måneskinssonaten – Ludwig van Beethoven, Elvis Presley eller Charles Dickens?",
+      "svar": "Ludwig van Beethoven"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som dagbogsskriveren der skjulte sig i baghuset i Amsterdam – Anne Frank, Florence Nightingale eller Alan Turing?",
+      "svar": "Anne Frank"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som forfatteren bag Den grimme ælling – H.C. Andersen, Audrey Hepburn eller J.R.R. Tolkien?",
+      "svar": "H.C. Andersen"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som kvinden hvis anholdelse udløste busboykotten i Montgomery – Rosa Parks, Bob Marley eller Steve Jobs?",
+      "svar": "Rosa Parks"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som Venus Williams’ yngre tennissøster – Serena Williams, Michael Jordan eller Amelia Earhart?",
+      "svar": "Serena Williams"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som forfatteren til Principia om bevægelse og tyngdekraft – Isaac Newton, Charlie Chaplin eller H.C. Andersen?",
+      "svar": "Isaac Newton"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som filmstjernen der blev født Norma Jeane Mortenson – Marilyn Monroe, H.C. Andersen eller Charles Dickens?",
+      "svar": "Marilyn Monroe"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som fodboldstjernen født Edson Arantes do Nascimento – Pelé, Diego Maradona eller Freddie Mercury?",
+      "svar": "Pelé"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som fysikeren bag relativitetsteorien – Michelangelo, Michael Jackson eller Albert Einstein?",
+      "svar": "Albert Einstein"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som den første kvinde der fløj alene over Atlanten uden stop – Amelia Earhart, Stephen Hawking eller Alfred Nobel?",
+      "svar": "Amelia Earhart"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som stumfilmsstjernen der skabte Vagabonden med stok og bowlerhat – Charlie Chaplin, Albert Einstein eller Jane Austen?",
+      "svar": "Charlie Chaplin"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som Apple-medstifteren der præsenterede den første iPhone – Steve Jobs, Stephen Hawking eller Anne Frank?",
+      "svar": "Steve Jobs"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som Microsoft-medstifteren med fornavnet William – Rosa Parks, Pelé eller Bill Gates?",
+      "svar": "Bill Gates"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som maleren bag Mona Lisa – Charles Darwin, Elvis Presley eller Leonardo da Vinci?",
+      "svar": "Leonardo da Vinci"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som countrysangeren der skrev Jolene – Diego Maradona, Neil Armstrong eller Dolly Parton?",
+      "svar": "Dolly Parton"
+    },
+    {
+      "sporgsmaal": "Hvem er kendt som den første mand på Månen – Neil Armstrong, Bob Marley eller David Bowie?",
+      "svar": "Neil Armstrong"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Frida Kahlo født – Lissabon, Moskva eller Coyoacán?",
+      "svar": "Coyoacán"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Muhammad Ali født – Liverpool, København eller Louisville?",
+      "svar": "Louisville"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Michelangelo født – Caprese, Hamborg eller Boston?",
+      "svar": "Caprese"
+    },
+    {
+      "sporgsmaal": "I hvilken fransk by ved Loire blev Coco Chanel født?",
+      "svar": "Saumur"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Stephen Hawking født – Oxford, København eller Tokyo?",
+      "svar": "Oxford"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Astrid Lindgren født – Amsterdam, Edinburgh eller Vimmerby (Näs)?",
+      "svar": "Vimmerby (Näs)"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Florence Nightingale født – Basel, Moskva eller Firenze?",
+      "svar": "Firenze"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev H.C. Andersen født – Berlin, Boston eller Odense?",
+      "svar": "Odense"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Marilyn Monroe født – Los Angeles, Hamborg eller Liverpool?",
+      "svar": "Los Angeles"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Elvis Presley født – Manchester, Berlin eller Tupelo?",
+      "svar": "Tupelo"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Charles Dickens født – Portsmouth, Helsinki eller Genève?",
+      "svar": "Portsmouth"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Walt Disney født – Toronto, Hamborg eller Chicago?",
+      "svar": "Chicago"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev William Shakespeare født – Edinburgh, Lissabon eller Stratford-upon-Avon?",
+      "svar": "Stratford-upon-Avon"
+    },
+    {
+      "sporgsmaal": "I hvilken amerikansk delstat blev Dolly Parton født?",
+      "svar": "Tennessee"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Johann Sebastian Bach født – Birmingham, Sydney eller Eisenach?",
+      "svar": "Eisenach"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Rosa Parks født – Athen, Oslo eller Tuskegee?",
+      "svar": "Tuskegee"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev David Bowie født – København, Amsterdam eller London?",
+      "svar": "London"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Ada Lovelace født – London, Los Angeles eller Birmingham?",
+      "svar": "London"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev John Lennon født – Tokyo, Wien eller Liverpool?",
+      "svar": "Liverpool"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Anne Frank født – Frankfurt am Main, Liverpool eller Rom?",
+      "svar": "Frankfurt am Main"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Diego Maradona født – Lanús, Madrid eller København?",
+      "svar": "Lanús"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Audrey Hepburn født – Ixelles i Bruxelles, New York eller Edinburgh?",
+      "svar": "Ixelles i Bruxelles"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Alan Turing født – København, London eller Los Angeles?",
+      "svar": "London"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Usain Bolt født – Manchester, New York eller Sherwood Content?",
+      "svar": "Sherwood Content"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Vincent van Gogh født – Sydney, Zundert eller Paris?",
+      "svar": "Zundert"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Galileo Galilei født – Toronto, Pisa eller Liverpool?",
+      "svar": "Pisa"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Bob Marley født – Leeds, Athen eller Nine Mile?",
+      "svar": "Nine Mile"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Neil Armstrong født – Wapakoneta, Dublin eller Oslo?",
+      "svar": "Wapakoneta"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Marie Curie født – Paris, Warszawa eller Athen?",
+      "svar": "Warszawa"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Serena Williams født – Saginaw, Sydney eller Moskva?",
+      "svar": "Saginaw"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Pelé født – Três Corações, Edinburgh eller Birmingham?",
+      "svar": "Três Corações"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Charles Darwin født – Liverpool, Madrid eller Shrewsbury?",
+      "svar": "Shrewsbury"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Ludwig van Beethoven født – Moskva, Liverpool eller Bonn?",
+      "svar": "Bonn"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Michael Jackson født – Sydney, Gary i Indiana eller Leeds?",
+      "svar": "Gary i Indiana"
+    },
+    {
+      "sporgsmaal": "I hvilken bydel i New York blev Michael Jordan født?",
+      "svar": "Brooklyn"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Freddie Mercury født – Stone Town på Zanzibar, Stockholm eller Berlin?",
+      "svar": "Stone Town på Zanzibar"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Jane Austen født – Leeds, Steventon eller Los Angeles?",
+      "svar": "Steventon"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Leonardo da Vinci født – Sydney, Vinci (området ved Anchiano) eller Oxford?",
+      "svar": "Vinci (området ved Anchiano)"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Albert Einstein født – Genève, Ulm eller Basel?",
+      "svar": "Ulm"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Steve Jobs født – London, San Francisco eller Moskva?",
+      "svar": "San Francisco"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Alfred Nobel født – Basel, Oxford eller Stockholm?",
+      "svar": "Stockholm"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Isaac Newton født – Amsterdam, Los Angeles eller Woolsthorpe?",
+      "svar": "Woolsthorpe"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Agatha Christie født – Manchester, Torquay eller Tokyo?",
+      "svar": "Torquay"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Wolfgang Amadeus Mozart født – Toronto, Salzburg eller Athen?",
+      "svar": "Salzburg"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Bill Gates født – Seattle, Edinburgh eller Paris?",
+      "svar": "Seattle"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Pablo Picasso født – Los Angeles, Málaga eller Hamborg?",
+      "svar": "Málaga"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev J.R.R. Tolkien født – Bloemfontein, Los Angeles eller Birmingham?",
+      "svar": "Bloemfontein"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Louis Pasteur født – Genève, Dole eller Manchester?",
+      "svar": "Dole"
+    },
+    {
+      "sporgsmaal": "Hvilken by i England var Charlie Chaplins barndomsby?",
+      "svar": "London"
+    },
+    {
+      "sporgsmaal": "Hvilket af disse steder blev Amelia Earhart født – Manchester, København eller Atchison?",
+      "svar": "Atchison"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilket år blev Anne Frank født?",
+      "svar": "1929"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Alfred Nobel født?",
+      "svar": "1833"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Leonardo da Vinci født?",
+      "svar": "1452"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev H.C. Andersen født?",
+      "svar": "1805"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Audrey Hepburn født?",
+      "svar": "1929"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Ada Lovelace født?",
+      "svar": "1815"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Charles Dickens født?",
+      "svar": "1812"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Galileo Galilei født?",
+      "svar": "1564"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Neil Armstrong født?",
+      "svar": "1930"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Walt Disney født?",
+      "svar": "1901"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Bob Marley født?",
+      "svar": "1945"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Albert Einstein født?",
+      "svar": "1879"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Jane Austen født?",
+      "svar": "1775"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Muhammad Ali født?",
+      "svar": "1942"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Amelia Earhart født?",
+      "svar": "1897"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Astrid Lindgren født?",
+      "svar": "1907"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Agatha Christie født?",
+      "svar": "1890"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Wolfgang Amadeus Mozart født?",
+      "svar": "1756"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Charlie Chaplin født?",
+      "svar": "1889"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev William Shakespeare født?",
+      "svar": "1564"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Michael Jackson født?",
+      "svar": "1958"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Michelangelo født?",
+      "svar": "1475"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Alan Turing født?",
+      "svar": "1912"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev J.R.R. Tolkien født?",
+      "svar": "1892"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Michael Jordan født?",
+      "svar": "1963"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Usain Bolt født?",
+      "svar": "1986"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev John Lennon født?",
+      "svar": "1940"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Johann Sebastian Bach født?",
+      "svar": "1685"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Pablo Picasso født?",
+      "svar": "1881"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Frida Kahlo født?",
+      "svar": "1907"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev David Bowie født?",
+      "svar": "1947"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Pelé født?",
+      "svar": "1940"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Freddie Mercury født?",
+      "svar": "1946"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Steve Jobs født?",
+      "svar": "1955"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Serena Williams født?",
+      "svar": "1981"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Dolly Parton født?",
+      "svar": "1946"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Stephen Hawking født?",
+      "svar": "1942"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Bill Gates født?",
+      "svar": "1955"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Marie Curie født?",
+      "svar": "1867"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Vincent van Gogh født?",
+      "svar": "1853"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Florence Nightingale født?",
+      "svar": "1820"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Coco Chanel født?",
+      "svar": "1883"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Marilyn Monroe født?",
+      "svar": "1926"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Charles Darwin født?",
+      "svar": "1809"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Rosa Parks født?",
+      "svar": "1913"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Elvis Presley født?",
+      "svar": "1935"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Diego Maradona født?",
+      "svar": "1960"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Ludwig van Beethoven født?",
+      "svar": "1770"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Louis Pasteur født?",
+      "svar": "1822"
+    },
+    {
+      "sporgsmaal": "Hvilket år blev Isaac Newton født efter den gregorianske kalender?",
+      "svar": "1643"
+    }
+  ]
+}

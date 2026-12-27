@@ -14,8 +14,14 @@ function localStore() {
 import { Miniflare, convertV4MiniflareOptions } from "miniflare";
 import { buildSync } from "esbuild";
 import { build } from "./build.js";
-export async function local(port = 8787, test = false, storage, bindings = {}) {
-  build();
+export async function local(
+  port = 8787,
+  test = false,
+  storage,
+  bindings = {},
+  options = {},
+) {
+  build("local", "", options);
   const url = "http://127.0.0.1:" + port;
   const bundle = buildSync({
     entryPoints: ["worker/index.js"],

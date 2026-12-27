@@ -1,0 +1,609 @@
+{
+  "kategori": "Menneskekroppen",
+  "let": [
+    {
+      "sporgsmaal": "Hvilken kropsdel forbinder brystbenet med skulderbladet – underkæben, milten eller nøglebenet?",
+      "svar": "nøglebenet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel ligger i underarmen på tommelfingersiden – albuebenet, spolebenet eller hypofysen?",
+      "svar": "spolebenet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel strækker sig fra skulder til albue – lægbenet, nethinden eller overarmsknoglen?",
+      "svar": "overarmsknoglen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel indeholder stemmelæberne – hjertet, lillehjernen eller strubehovedet?",
+      "svar": "strubehovedet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel ligger mellem sigmoideum og analkanalen – endetarmen, mellemgulvet eller æggestokken?",
+      "svar": "endetarmen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel indeholder både linse og nethinde – spiserøret, øjet eller luftrøret?",
+      "svar": "øjet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel udskiller saltsyre til fordøjelsen – nøglebenet, mavesækken eller hjernen?",
+      "svar": "mavesækken"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er en af brystkassens parvise buede knogler – knæskallen, livmoderen eller ribbenet?",
+      "svar": "ribbenet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel pumper blodet rundt i kroppen – hjertet, bugspytkirtlen eller lillehjernen?",
+      "svar": "hjertet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel består normalt af fem sammenvoksede hvirvler mellem hoftebenene – overarmsknoglen, korsbenet eller ribbenet?",
+      "svar": "korsbenet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel opbevarer urin før vandladning – nøglebenet, urinblæren eller tungen?",
+      "svar": "urinblæren"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel har to næsebor – nøglebenet, næsen eller øret?",
+      "svar": "næsen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel ligger i underarmen på lillefingersiden – albuebenet, ribbenet eller brystbenet?",
+      "svar": "albuebenet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er den kuppelformede åndedrætsmuskel mellem bryst og bug – nethinden, mellemgulvet eller æggestokken?",
+      "svar": "mellemgulvet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel ligger bag hjernestammen og koordinerer bevægelser – spiserøret, nyren eller lillehjernen?",
+      "svar": "lillehjernen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er et lymfatisk organ under venstre ribbenskant der nedbryder gamle røde blodlegemer – milten, lungen eller lillehjernen?",
+      "svar": "milten"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel producerer galde – luftrøret, mavesækken eller leveren?",
+      "svar": "leveren"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel ligger midt på brystkassens forside – halebenet, brystbenet eller stigbøjlen?",
+      "svar": "brystbenet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel oplagrer og koncentrerer galde – galdeblæren, underkæben eller leveren?",
+      "svar": "galdeblæren"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel danner den bageste del af fodens skelet – hælbenet, livmoderen eller skinnebenet?",
+      "svar": "hælbenet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel ligger foran knæleddet i en sene – knæskallen, skjoldbruskkirtlen eller tolvfingertarmen?",
+      "svar": "knæskallen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er det muskuløse organ hvor fosteret normalt udvikler sig – hornhinden, æggestokken eller livmoderen?",
+      "svar": "livmoderen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er den fælles passage bag næse og mund for luft og føde – næsen, svælget eller overkæbebenet?",
+      "svar": "svælget"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel bærer de øverste tænder – overkæbebenet, hjernen eller nyren?",
+      "svar": "overkæbebenet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er menneskets længste knogle – overarmsknoglen, lårbenet eller stigbøjlen?",
+      "svar": "lårbenet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel fører føden fra svælget til mavesækken – luftrøret, kraniet eller spiserøret?",
+      "svar": "spiserøret"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel rummer sneglehuset og buegangene – øret, mavesækken eller nyren?",
+      "svar": "øret"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel fører blod fra venstre hjertekammer ud i kroppen – skinnebenet, hornhinden eller hovedpulsåren?",
+      "svar": "hovedpulsåren"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel filtrerer blod og danner urin – hjertet, leveren eller nyren?",
+      "svar": "nyren"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er kroppens mindste knogle – skulderbladet, blindtarmen eller stigbøjlen?",
+      "svar": "stigbøjlen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er den bevægelige muskelmasse i munden med smagsløg – underkæben, tungen eller spiserøret?",
+      "svar": "tungen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel ligger i rygsøjlens kanal og leder nervesignaler – rygmarven, leveren eller spiserøret?",
+      "svar": "rygmarven"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er den slanke knogle på ydersiden af underbenet – lægbenet, hornhinden eller livmoderen?",
+      "svar": "lægbenet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel danner knoglekassen omkring hjernen – kraniet, luftrøret eller overkæbebenet?",
+      "svar": "kraniet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er en lille kirtel under hypothalamus i den tyrkiske sadel – lægbenet, skjoldbruskkirtlen eller hypofysen?",
+      "svar": "hypofysen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er den store vægtbærende knogle i underbenet – endetarmen, skinnebenet eller albuebenet?",
+      "svar": "skinnebenet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel producerer både insulin og glukagon – næsen, bugspytkirtlen eller galdeblæren?",
+      "svar": "bugspytkirtlen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel fører luft fra strubehovedet til de to hovedbronkier – mavesækken, luftrøret eller overkæbebenet?",
+      "svar": "luftrøret"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er første afsnit af tyndtarmen – tolvfingertarmen, mellemgulvet eller lægbenet?",
+      "svar": "tolvfingertarmen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel ligger i kraniehulen og omfatter storhjernen og lillehjernen – nyren, hjernen eller spiserøret?",
+      "svar": "hjernen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel sidder for enden af rygsøjlen under korsbenet – stigbøjlen, mellemgulvet eller halebenet?",
+      "svar": "halebenet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er den første sækformede del af tyktarmen – skulderbladet, overarmsknoglen eller blindtarmen?",
+      "svar": "blindtarmen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel dækker kroppens ydre og indeholder svedkirtler – underkæben, huden eller nøglebenet?",
+      "svar": "huden"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel sidder foran på halsen og danner thyroxin – halebenet, skjoldbruskkirtlen eller hornhinden?",
+      "svar": "skjoldbruskkirtlen"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel danner ægceller og kønshormoner – livmoderen, hypofysen eller æggestokken?",
+      "svar": "æggestokken"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel indeholder øjets stave og tappe – endetarmen, nethinden eller skjoldbruskkirtlen?",
+      "svar": "nethinden"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel bevæges ved tygning og bærer de nederste tænder – underkæben, mavesækken eller svælget?",
+      "svar": "underkæben"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er øjets gennemsigtige forreste overflade foran iris – livmoderen, hornhinden eller lægbenet?",
+      "svar": "hornhinden"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel er en flad trekantet knogle bag på brystkassen – skulderbladet, livmoderen eller ribbenet?",
+      "svar": "skulderbladet"
+    },
+    {
+      "sporgsmaal": "Hvilken kropsdel indeholder alveoler til gasudveksling – spiserøret, nøglebenet eller lungen?",
+      "svar": "lungen"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvilken side af bughulen ligger milten normalt i?",
+      "svar": "Venstre"
+    },
+    {
+      "sporgsmaal": "Hvilken klar struktur i øjet ændrer form når vi fokuserer på forskellige afstande?",
+      "svar": "Linsen"
+    },
+    {
+      "sporgsmaal": "Hvilke to mellemøreknogler findes ud over stigbøjlen?",
+      "svar": "Hammeren og ambolten"
+    },
+    {
+      "sporgsmaal": "Hvor mange permanente tænder har en fuldtallig voksen med alle visdomstænder?",
+      "svar": "32"
+    },
+    {
+      "sporgsmaal": "Hvor mange knogler indeholder håndroden i én hånd normalt?",
+      "svar": "8"
+    },
+    {
+      "sporgsmaal": "Hvilket protein transporterer størstedelen af blodets ilt?",
+      "svar": "Hæmoglobin"
+    },
+    {
+      "sporgsmaal": "Hvad hedder grundsmagen knyttet til glutamat?",
+      "svar": "Umami"
+    },
+    {
+      "sporgsmaal": "Hvor mange halshvirvler har et menneske normalt?",
+      "svar": "7"
+    },
+    {
+      "sporgsmaal": "Hvor mange lapper har højre lunge normalt?",
+      "svar": "Tre"
+    },
+    {
+      "sporgsmaal": "Hvad hedder det ormeformede vedhæng til blindtarmen på latin?",
+      "svar": "Appendix vermiformis"
+    },
+    {
+      "sporgsmaal": "Hvilken farvet del af øjet regulerer pupillens størrelse?",
+      "svar": "Regnbuehinden (iris)"
+    },
+    {
+      "sporgsmaal": "Hvad hedder de to halvmåneformede bruskskiver i et knæ?",
+      "svar": "Meniskerne"
+    },
+    {
+      "sporgsmaal": "Hvor mange mælketænder er der i et fuldt mælketandsæt?",
+      "svar": "20"
+    },
+    {
+      "sporgsmaal": "Bevæger mellemgulvet sig op eller ned når det trækker sig sammen under indånding?",
+      "svar": "Ned"
+    },
+    {
+      "sporgsmaal": "Hvad hedder forbindelsen af nervefibre mellem de to storhjernehalvdele?",
+      "svar": "Hjernebjælken"
+    },
+    {
+      "sporgsmaal": "Hvilket hormon fra bugspytkirtlen sænker blodsukkeret?",
+      "svar": "Insulin"
+    },
+    {
+      "sporgsmaal": "Hvor mange par rygmarvsnerver har et menneske normalt?",
+      "svar": "31"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes de bløde områder mellem spædbarnets kranieknogler?",
+      "svar": "Fontaneller"
+    },
+    {
+      "sporgsmaal": "Hvad hedder røret fra nyren til urinblæren?",
+      "svar": "Urinlederen"
+    },
+    {
+      "sporgsmaal": "Hvilken del af mellemhjernen er forbundet med hypofysen via hypofysestilken?",
+      "svar": "Hypothalamus"
+    },
+    {
+      "sporgsmaal": "Hvilken syre findes i mavesaften?",
+      "svar": "Saltsyre"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof indgår i hormonet thyroxin?",
+      "svar": "Jod"
+    },
+    {
+      "sporgsmaal": "Hvilken stor muskel på overarmens bagside strækker albuen?",
+      "svar": "Triceps"
+    },
+    {
+      "sporgsmaal": "Hvilken membran adskiller øregangen og mellemøret?",
+      "svar": "Trommehinden"
+    },
+    {
+      "sporgsmaal": "Hvilke to knogler danner leddet yderst på nøglebenet?",
+      "svar": "Nøglebenet og skulderbladet"
+    },
+    {
+      "sporgsmaal": "Hvor mange par ribben har et menneske normalt?",
+      "svar": "12"
+    },
+    {
+      "sporgsmaal": "Hvad hedder nyrens mikroskopiske funktionelle enhed?",
+      "svar": "Nefron"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes låget der hjælper med at lukke indgangen til strubehovedet ved synkning?",
+      "svar": "Strubelåget"
+    },
+    {
+      "sporgsmaal": "Hvilket organ danner væsken som galdeblæren opbevarer?",
+      "svar": "Leveren"
+    },
+    {
+      "sporgsmaal": "Hvilken del af brystbenet kaldes processus xiphoideus?",
+      "svar": "Sværdtappen"
+    },
+    {
+      "sporgsmaal": "Hvilken del af øret står via det eustakiske rør i forbindelse med næsesvælget?",
+      "svar": "Mellemøret"
+    },
+    {
+      "sporgsmaal": "Hvilket pigment giver huden en stor del af dens farve?",
+      "svar": "Melanin"
+    },
+    {
+      "sporgsmaal": "Hvilken stor sene hæfter bag på hælbenet?",
+      "svar": "Akillessenen"
+    },
+    {
+      "sporgsmaal": "Hvilken S-formet del af tyktarmen ligger umiddelbart før endetarmen?",
+      "svar": "Sigmoideum"
+    },
+    {
+      "sporgsmaal": "Hvad er det latinske navn for deltamusklen på skulderen?",
+      "svar": "Musculus deltoideus"
+    },
+    {
+      "sporgsmaal": "Hvad hedder livmoderens nederste smalle del?",
+      "svar": "Livmoderhalsen"
+    },
+    {
+      "sporgsmaal": "Hvilken struktur forbinder en æggestoks nærhed med livmoderen?",
+      "svar": "Æggelederen"
+    },
+    {
+      "sporgsmaal": "Hvilken knogle danner den indvendige ankelkno?",
+      "svar": "Skinnebenet"
+    },
+    {
+      "sporgsmaal": "Hvilket nummer har lugtenerven blandt kranienerverne?",
+      "svar": "1"
+    },
+    {
+      "sporgsmaal": "Hvor mange kamre har et normalt menneskehjerte med forkamrene medregnet?",
+      "svar": "Fire"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes det kugleformede led mellem lårben og bækken?",
+      "svar": "Hofteleddet"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes bølgebevægelserne der fører føde gennem spiserøret?",
+      "svar": "Peristaltik"
+    },
+    {
+      "sporgsmaal": "Hvor mange fingerknogler har tommelfingeren normalt?",
+      "svar": "2"
+    },
+    {
+      "sporgsmaal": "Hvor mange lændehvirvler har et menneske normalt?",
+      "svar": "5"
+    },
+    {
+      "sporgsmaal": "Hvilke sanseceller i nethinden er mest følsomme i svagt lys?",
+      "svar": "Stavene"
+    },
+    {
+      "sporgsmaal": "Hvad deler luftrøret sig i nederst?",
+      "svar": "De to hovedbronkier"
+    },
+    {
+      "sporgsmaal": "Hvilket hjertekammer sender blod til lungepulsåren?",
+      "svar": "Det højre"
+    },
+    {
+      "sporgsmaal": "Hvilken af tyndtarmens dele følger lige efter tolvfingertarmen?",
+      "svar": "Jejunum (tomtarmen)"
+    },
+    {
+      "sporgsmaal": "Hvilken del af hjernen hedder cerebrum på latin?",
+      "svar": "Storhjernen"
+    },
+    {
+      "sporgsmaal": "Hvilken knogle danner den udvendige ankelkno?",
+      "svar": "Lægbenet"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »cornea«?",
+      "svar": "hornhinden"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »tibia«?",
+      "svar": "skinnebenet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »aorta«?",
+      "svar": "hovedpulsåren"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »oesophagus«?",
+      "svar": "spiserøret"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »oculus«?",
+      "svar": "øjet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »scapula«?",
+      "svar": "skulderbladet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »cor«?",
+      "svar": "hjertet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »trachea«?",
+      "svar": "luftrøret"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »os sacrum«?",
+      "svar": "korsbenet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »diaphragma«?",
+      "svar": "mellemgulvet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »cerebellum«?",
+      "svar": "lillehjernen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »lingua«?",
+      "svar": "tungen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »vesica biliaris«?",
+      "svar": "galdeblæren"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »encephalon«?",
+      "svar": "hjernen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »femur«?",
+      "svar": "lårbenet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »sternum«?",
+      "svar": "brystbenet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »gaster«?",
+      "svar": "mavesækken"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »medulla spinalis«?",
+      "svar": "rygmarven"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »radius«?",
+      "svar": "spolebenet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »costa«?",
+      "svar": "ribbenet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »pulmo«?",
+      "svar": "lungen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »uterus«?",
+      "svar": "livmoderen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »ulna«?",
+      "svar": "albuebenet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »patella«?",
+      "svar": "knæskallen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »mandibula«?",
+      "svar": "underkæben"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »cutis«?",
+      "svar": "huden"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »nasus«?",
+      "svar": "næsen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »rectum«?",
+      "svar": "endetarmen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »hypophysis«?",
+      "svar": "hypofysen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »calcaneus«?",
+      "svar": "hælbenet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »pancreas«?",
+      "svar": "bugspytkirtlen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »clavicula«?",
+      "svar": "nøglebenet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »hepar«?",
+      "svar": "leveren"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »lien«?",
+      "svar": "milten"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »fibula«?",
+      "svar": "lægbenet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »duodenum«?",
+      "svar": "tolvfingertarmen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »humerus«?",
+      "svar": "overarmsknoglen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »glandula thyroidea«?",
+      "svar": "skjoldbruskkirtlen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »auris«?",
+      "svar": "øret"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »retina«?",
+      "svar": "nethinden"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »caecum«?",
+      "svar": "blindtarmen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »larynx«?",
+      "svar": "strubehovedet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »ovarium«?",
+      "svar": "æggestokken"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »vesica urinaria«?",
+      "svar": "urinblæren"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »pharynx«?",
+      "svar": "svælget"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »os coccygis«?",
+      "svar": "halebenet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »cranium«?",
+      "svar": "kraniet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »maxilla«?",
+      "svar": "overkæbebenet"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »stapes«?",
+      "svar": "stigbøjlen"
+    },
+    {
+      "sporgsmaal": "Hvad er det danske navn for den anatomiske struktur »ren«?",
+      "svar": "nyren"
+    }
+  ]
+}
