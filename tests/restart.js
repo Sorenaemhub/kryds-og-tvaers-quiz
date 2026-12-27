@@ -30,12 +30,18 @@ test("T06 T14 D5 genstart fra SQLite og genspilning med samme version", async (t
     await p.goto(link);
     await p.getByPlaceholder("Dit navn").fill(team + "1");
     await click(p, "Hold " + team);
+    await h
+      .locator(".teams")
+      .getByText(team + "1", { exact: true })
+      .and(h.locator(".card > div"))
+      .waitFor();
     await h.getByLabel("Leder " + team).selectOption({ label: team + "1" });
     await p.getByText(team + "1 · leder", { exact: true }).waitFor();
   }
   await click(h, "Gem opsætning");
   await click(h, "Start");
   await x.locator(".tile").first().click();
+  await h.locator(".prompt").waitFor();
   await click(h, "Pause");
   await x.getByText("Pause · Hold X").waitFor();
   const text = await x.locator(".prompt p").textContent();

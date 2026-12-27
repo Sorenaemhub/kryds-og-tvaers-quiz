@@ -46,7 +46,11 @@ async function setup(t, port) {
     await p.goto(link);
     await p.getByPlaceholder("Dit navn").fill(name);
     await click(p, "Hold " + team);
-    await visible(h, name);
+    await h
+      .locator(".teams")
+      .getByText(name, { exact: true })
+      .and(h.locator(".card > div"))
+      .waitFor();
     if (p === x || p === o) {
       await h.getByLabel("Leder " + team).selectOption({ label: name });
       await visible(s, name + " · leder");

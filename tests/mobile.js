@@ -55,6 +55,11 @@ test(
       await button(p, "Hold " + team).tap();
       await wait(p, "Gør klar til spil");
       await fits(p);
+      await h
+        .locator(".teams")
+        .getByText(name, { exact: true })
+        .and(h.locator(".card > div"))
+        .waitFor();
       await h.getByLabel("Leder " + team).selectOption({ label: name });
       await wait(s, name + " · leder");
     }
