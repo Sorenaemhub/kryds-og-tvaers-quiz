@@ -17,7 +17,7 @@ for (let i = 0; i < 4; i++) {
   const context = await browser.newContext();
   await context.route(pages + "**", (route) => {
     if (
-      ["/games", "/join", "/health"].includes(
+      ["/auth", "/games", "/join", "/health"].includes(
         new URL(route.request().url()).pathname,
       )
     )
