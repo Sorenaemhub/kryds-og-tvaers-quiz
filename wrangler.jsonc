@@ -1,0 +1,57 @@
+{
+  "name": "kryds-quiz-local",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-06-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "GAME",
+        "class_name": "GameRoom"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["GameRoom"]
+    }
+  ],
+  "vars": {
+    "ORIGIN": "http://127.0.0.1:8787",
+    "MODE": "local"
+  },
+  "env": {
+    "test": {
+      "name": "kryds-quiz-test",
+      "durable_objects": {
+        "bindings": [
+          {
+            "name": "GAME",
+            "class_name": "GameRoom"
+          }
+        ]
+      },
+      "vars": {
+        "MODE": "test",
+        "ORIGIN": "https://invalid.invalid"
+      }
+    },
+    "production": {
+      "name": "kryds-quiz-prod",
+      "durable_objects": {
+        "bindings": [
+          {
+            "name": "GAME",
+            "class_name": "GameRoom"
+          }
+        ]
+      },
+      "vars": {
+        "MODE": "production",
+        "ORIGIN": "https://invalid.invalid"
+      }
+    }
+  }
+}

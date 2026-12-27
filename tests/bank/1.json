@@ -1,0 +1,33 @@
+{
+  "kategori": "Dyr",
+  "let": [
+    {
+      "sporgsmaal": "Hvad kaldes en unge af arten hund?",
+      "svar": "hvalp"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes en ung kat?",
+      "svar": "killing"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvad kaldes en unge af arten hest?",
+      "svar": "føl"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes en ung ko, før den får sin første kalv?",
+      "svar": "kvie"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvad kaldes en unge af arten får?",
+      "svar": "lam"
+    },
+    {
+      "sporgsmaal": "Hvilket æglæggende pattedyr har et næb og svømmehud mellem tæerne?",
+      "svar": "næbdyr"
+    }
+  ]
+}

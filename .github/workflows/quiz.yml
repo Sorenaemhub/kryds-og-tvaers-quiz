@@ -1,0 +1,59 @@
+name: Quiz
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      target:
+        type: choice
+        required: true
+        options: [test, production]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run validate:bank && npm run lint && npm test && npm run test:integration && npm run test:e2e && npm run build
+      - name: Kontrollér ejerbank når den findes
+        run: if compgen -G 'spoergsmaal/*.json' >/dev/null; then npm run validate:bank -- --production; fi
+  release:
+    needs: checks
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    concurrency: quiz-release
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.target }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: npm run deploy:worker -- "${{ inputs.target }}"
+        env:
+          QUIZ_CONFIG: ${{ vars.QUIZ_CONFIG }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quiz-${{ inputs.target }}-${{ github.sha }}
+          path: dist/
+      - if: inputs.target == 'production'
+        uses: actions/configure-pages@v5
+      - if: inputs.target == 'production'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist/
+      - if: inputs.target == 'production'
+        uses: actions/deploy-pages@v4

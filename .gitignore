@@ -1,0 +1,16 @@
+node_modules/
+.wrangler/
+dist/
+.generated/
+.env*
+.dev.vars*
+config.json
+.DS_Store
+*.log
+
+*.md
+*.pdf
+*.docx
+*.zip
+*.txt
+docs/

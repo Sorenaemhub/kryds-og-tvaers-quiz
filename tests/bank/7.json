@@ -1,0 +1,33 @@
+{
+  "kategori": "Sport",
+  "let": [
+    {
+      "sporgsmaal": "Hvilken sport forbindes med Wimbledon?",
+      "svar": "tennis"
+    },
+    {
+      "sporgsmaal": "Hvilken sport forbindes med Super Bowl?",
+      "svar": "amerikansk fodbold"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvilken sport forbindes med Tour de France?",
+      "svar": "cykling"
+    },
+    {
+      "sporgsmaal": "Hvilken sport forbindes med Stanley Cup?",
+      "svar": "ishockey"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilken sport forbindes med Ryder Cup?",
+      "svar": "golf"
+    },
+    {
+      "sporgsmaal": "Hvilken sport forbindes med The Ashes?",
+      "svar": "cricket"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kategori": "Grundstoffer",
+  "let": [
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet O?",
+      "svar": "ilt"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet H?",
+      "svar": "brint"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Fe?",
+      "svar": "jern"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Ag?",
+      "svar": "sølv"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet W?",
+      "svar": "wolfram"
+    },
+    {
+      "sporgsmaal": "Hvilket grundstof har symbolet Sb?",
+      "svar": "antimon"
+    }
+  ]
+}

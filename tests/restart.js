@@ -1,0 +1,101 @@
+import test from "node:test";
+import { mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { local } from "../scripts/local.js";
+import { chromium } from "playwright";
+import assert from "node:assert/strict";
+test("T06 T14 D5 genstart fra SQLite og genspilning med samme version", async (t) => {
+  const dir = mkdtempSync(join(tmpdir(), "quiz-"));
+  let { mf, url } = await local(8794, false, dir);
+  const browser = await chromium.launch();
+  t.after(async () => {
+    await browser.close();
+    await mf.dispose();
+    rmSync(dir, { recursive: true, force: true });
+  });
+  const h = await browser.newPage(),
+    x = await browser.newPage(),
+    o = await browser.newPage();
+  for (const p of [x, o, h]) p.setDefaultTimeout(7500);
+  const click = (p, name) =>
+    p.getByRole("button", { name, exact: true }).click();
+  await h.goto(url);
+  await click(h, "Opret spil");
+  const link = await h.getByText("Deltag selv").getAttribute("href");
+  for (const [p, team] of [
+    [x, "X"],
+    [o, "O"],
+  ]) {
+    await p.goto(link);
+    await p.getByPlaceholder("Dit navn").fill(team + "1");
+    await click(p, "Hold " + team);
+    await h.getByLabel("Leder " + team).selectOption({ label: team + "1" });
+    await p.getByText(team + "1 · leder", { exact: true }).waitFor();
+  }
+  await click(h, "Gem opsætning");
+  await click(h, "Start");
+  await x.locator(".tile").first().click();
+  await click(h, "Pause");
+  await x.getByText("Pause · Hold X").waitFor();
+  const text = await x.locator(".prompt p").textContent();
+  await mf.dispose();
+  mf = (await local(8794, false, dir)).mf;
+  for (const p of [h, x, o]) {
+    await p.reload();
+    await p.getByText("Pause · Hold X").waitFor();
+  }
+  assert.equal(await x.locator(".prompt p").textContent(), text);
+  await click(h, "Genoptag");
+  await click(x, "Vi har et svar");
+  await click(x, "Se svar");
+  await click(x, "Korrekt svar");
+  await o.getByText("Hold O har turen").waitFor();
+
+  // Et korrekt svar på felt 2 kræver nu en flytning fra felt 8.
+  for (const [p, i] of [
+    [o, 3],
+    [x, 1],
+    [o, 5],
+    [x, 8],
+    [o, 6],
+    [x, 2],
+  ]) {
+    await p.locator(".tile").nth(i).click();
+    await click(p, "Vi har et svar");
+    await click(p, "Se svar");
+    await click(p, "Korrekt svar");
+  }
+  await x.getByText("Vælg en af holdets brikker").waitFor();
+  await x.evaluate(() => {
+    const send = WebSocket.prototype.send;
+    WebSocket.prototype.send = function (data) {
+      send.call(this, data);
+      if (JSON.parse(data).type === "MOVE_PIECE") send.call(this, data);
+    };
+  });
+  await x.locator(".tile").nth(8).click();
+  const checkFinal = async (p) => {
+    await p.getByRole("heading", { name: "Hold X har vundet!" }).waitFor();
+    assert.deepEqual(await p.locator(".tile strong").allTextContents(), [
+      "X",
+      "X",
+      "X",
+      "O",
+      "5",
+      "O",
+      "O",
+      "8",
+      "9",
+    ]);
+    assert.equal(await p.locator(".win").count(), 3);
+    assert.equal(await p.locator("#clock").isVisible(), false);
+  };
+  for (const p of [x, o, h]) await checkFinal(p);
+  await mf.dispose();
+  mf = (await local(8794, false, dir)).mf;
+  for (const p of [x, o, h]) {
+    await p.reload();
+    await checkFinal(p);
+  }
+});

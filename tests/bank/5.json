@@ -1,0 +1,33 @@
+{
+  "kategori": "Farver",
+  "let": [
+    {
+      "sporgsmaal": "Hvilken farve har en citron typisk?",
+      "svar": "gul"
+    },
+    {
+      "sporgsmaal": "Hvilken farve har et modent jordbær typisk?",
+      "svar": "rød"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvilken farve har en moden aubergine typisk?",
+      "svar": "lilla"
+    },
+    {
+      "sporgsmaal": "Hvilken farve har en safir typisk?",
+      "svar": "blå"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvilken farve har ir på kobber typisk?",
+      "svar": "grøn"
+    },
+    {
+      "sporgsmaal": "Hvilken farve har en vandig opløsning af kaliumpermanganat typisk?",
+      "svar": "violet"
+    }
+  ]
+}

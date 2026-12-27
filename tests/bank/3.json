@@ -1,0 +1,33 @@
+{
+  "kategori": "Sprog",
+  "let": [
+    {
+      "sporgsmaal": "Hvad betyder “cat” på dansk?",
+      "svar": "kat"
+    },
+    {
+      "sporgsmaal": "Hvad betyder “dog” på dansk?",
+      "svar": "hund"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvad betyder “hedgehog” på dansk?",
+      "svar": "pindsvin"
+    },
+    {
+      "sporgsmaal": "Hvad betyder “squirrel” på dansk?",
+      "svar": "egern"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvad betyder “quince” på dansk?",
+      "svar": "kvæde"
+    },
+    {
+      "sporgsmaal": "Hvad betyder “gooseberry” på dansk?",
+      "svar": "stikkelsbær"
+    }
+  ]
+}

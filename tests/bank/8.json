@@ -1,0 +1,33 @@
+{
+  "kategori": "Tal",
+  "let": [
+    {
+      "sporgsmaal": "Hvad er kvadratroden af 16?",
+      "svar": "4"
+    },
+    {
+      "sporgsmaal": "Hvad er kvadratroden af 25?",
+      "svar": "5"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvad er kvadratroden af 121?",
+      "svar": "11"
+    },
+    {
+      "sporgsmaal": "Hvad er kvadratroden af 144?",
+      "svar": "12"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvad er kvadratroden af 841?",
+      "svar": "29"
+    },
+    {
+      "sporgsmaal": "Hvad er kvadratroden af 961?",
+      "svar": "31"
+    }
+  ]
+}

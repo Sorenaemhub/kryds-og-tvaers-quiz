@@ -1,0 +1,30 @@
+{
+  "name": "kryds-quiz",
+  "version": "1.0.3",
+  "description": "",
+  "scripts": {
+    "validate:bank": "node scripts/build.js validate",
+    "lint": "eslint shared worker scripts tests web",
+    "test": "node --test tests/game.test.js",
+    "test:integration": "node --test --test-concurrency=1 tests/integration.js tests/restart.js",
+    "test:e2e": "node --test --test-concurrency=1 tests/mobile.js tests/display.js tests/rfc.js",
+    "build": "node scripts/build.js",
+    "dev": "node scripts/local.js",
+    "deploy:worker": "node scripts/deploy.js"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "esbuild": "0.28.2",
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
+    "miniflare": "5.20261217.1",
+    "playwright": "1.66.1",
+    "prettier": "3.8.1",
+    "wrangler": "4.177.0",
+    "ws": "8.23.1"
+  },
+  "private": true
+}

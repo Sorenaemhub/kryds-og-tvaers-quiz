@@ -1,0 +1,33 @@
+{
+  "kategori": "Geografi",
+  "let": [
+    {
+      "sporgsmaal": "Hvad er hovedstaden i Norge?",
+      "svar": "Oslo"
+    },
+    {
+      "sporgsmaal": "Hvad er hovedstaden i Sverige?",
+      "svar": "Stockholm"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvad er hovedstaden i Canada?",
+      "svar": "Ottawa"
+    },
+    {
+      "sporgsmaal": "Hvad er hovedstaden i Australien?",
+      "svar": "Canberra"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvad er hovedstaden i Bhutan?",
+      "svar": "Thimphu"
+    },
+    {
+      "sporgsmaal": "Hvad er hovedstaden i Mongoliet?",
+      "svar": "Ulaanbaatar"
+    }
+  ]
+}

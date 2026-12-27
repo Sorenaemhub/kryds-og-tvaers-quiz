@@ -1,0 +1,33 @@
+{
+  "kategori": "Romerne",
+  "let": [
+    {
+      "sporgsmaal": "Hvad er romertallet V?",
+      "svar": "5"
+    },
+    {
+      "sporgsmaal": "Hvad er romertallet X?",
+      "svar": "10"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvad er romertallet XL?",
+      "svar": "40"
+    },
+    {
+      "sporgsmaal": "Hvad er romertallet XC?",
+      "svar": "90"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvad er romertallet CMXC?",
+      "svar": "990"
+    },
+    {
+      "sporgsmaal": "Hvad er romertallet MCMXCIV?",
+      "svar": "1994"
+    }
+  ]
+}

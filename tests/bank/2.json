@@ -1,0 +1,33 @@
+{
+  "kategori": "Regning",
+  "let": [
+    {
+      "sporgsmaal": "Hvad er 3 + 4?",
+      "svar": "7"
+    },
+    {
+      "sporgsmaal": "Hvad er 9 − 3?",
+      "svar": "6"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvad er 13 × 4?",
+      "svar": "52"
+    },
+    {
+      "sporgsmaal": "Hvad er 96 divideret med 8?",
+      "svar": "12"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvad er 17 × 18?",
+      "svar": "306"
+    },
+    {
+      "sporgsmaal": "Hvad er 23 × 17?",
+      "svar": "391"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kategori": "Musik",
+  "let": [
+    {
+      "sporgsmaal": "Hvad kaldes en gruppe på 2 musikere?",
+      "svar": "duo"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes en gruppe på 3 musikere?",
+      "svar": "trio"
+    }
+  ],
+  "middel": [
+    {
+      "sporgsmaal": "Hvad kaldes en gruppe på 4 musikere?",
+      "svar": "kvartet"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes en gruppe på 5 musikere?",
+      "svar": "kvintet"
+    }
+  ],
+  "svaer": [
+    {
+      "sporgsmaal": "Hvad kaldes en gruppe på 8 musikere?",
+      "svar": "oktet"
+    },
+    {
+      "sporgsmaal": "Hvad kaldes en gruppe på 9 musikere?",
+      "svar": "nonet"
+    }
+  ]
+}
