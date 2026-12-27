@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { chromium, webkit } from "playwright";
 import { setTimeout as wait } from "node:timers/promises";
-import { local } from "../scripts/local.js";
+import { server as local, approve } from "./fixture.js";
 
 const button = (p, name) => p.getByRole("button", { name, exact: true });
 const click = (p, name) => button(p, name).click();
@@ -35,6 +35,7 @@ async function setup(t, port) {
   const all = (fn) => Promise.all([h, x, o, s, a, b].map(fn));
   await h.goto(url);
   await click(h, "Opret spil");
+  await approve(h);
   const link = await h.getByText("Deltag selv").getAttribute("href");
   await s.goto(await h.getByText("Fælles skærm").getAttribute("href"));
   for (const [p, name, team] of [
@@ -487,7 +488,7 @@ for (const undo of [true, false]) {
       await all((page) => page.locator(".release").waitFor());
       const picker = h.getByLabel("Skift felt 1", { exact: true });
       if (!(await picker.isVisible()))
-        await h.getByText("Skift niveau eller udtømt felt").click();
+        await h.getByText("Skift kategori eller niveau").click();
       const category = undo ? "Geografi" : "Musik";
       await picker.selectOption({
         label: category + (undo ? " · middel" : " · let"),
@@ -575,4 +576,111 @@ test("T19 eget hold og tur ved rulning, pause og genopkobling", async (t) => {
   await click(h, "Genoptag");
   await button(o, "Vi har et svar").waitFor();
   await checkStatus("O");
+});
+
+test("T20 T21 T23 gentagne skift, Ved ikke og tab af brik på seks skærme", async (t) => {
+  const { h, x, o, all } = await setup(t, 8822);
+  async function edit(label) {
+    const picker = h.getByLabel("Skift felt 1", { exact: true });
+    if (!(await picker.isVisible()))
+      await h.getByText("Skift kategori eller niveau").click();
+    await picker.selectOption({ label });
+    const [name, level] = label.split(" · ");
+    await all(async (p) => {
+      await p
+        .locator(".tile")
+        .first()
+        .getByText(name, { exact: true })
+        .waitFor();
+      await p
+        .locator(".tile")
+        .first()
+        .getByText(level, { exact: true })
+        .waitFor();
+      assert.equal(await p.locator(".tile").count(), 9);
+    });
+    assert.equal(await h.getByLabel(/^Skift felt /).count(), 9);
+  }
+  await edit("Musik · middel");
+  await edit("Musik · svær");
+  await h.reload();
+  await visible(h, "Hold X har turen");
+  await edit("Geografi · let");
+  for (const [p, n] of [
+    [x, 0],
+    [o, 3],
+    [x, 1],
+    [o, 5],
+  ]) {
+    await choose(p, n);
+    await reveal(p);
+    await click(p, "Korrekt svar");
+  }
+  await choose(x, 2);
+  await button(x, "Ved ikke").waitFor();
+  assert.equal(await button(o, "Ved ikke").count(), 0);
+  const old = await x.locator(".prompt p").first().innerText();
+  await button(x, "Ved ikke").evaluate((e) => {
+    e.click();
+    e.click();
+  });
+  await all(async (p) => {
+    await visible(p, "Hold O har turen");
+    await checkTiles(p, "XX-O-O---");
+    assert.equal(await p.locator("#clock").isVisible(), false);
+  });
+  await choose(o, 2);
+  await button(o, "Ved ikke").waitFor();
+  assert.notEqual(await o.locator(".prompt p").first().innerText(), old);
+  await click(o, "Ved ikke");
+  await choose(x, 8);
+  await reveal(x);
+  await click(x, "Korrekt svar");
+  await choose(o, 4);
+  await click(o, "Ved ikke");
+  await choose(x, 7);
+  await click(x, "Ved ikke");
+  await all(async (p) => {
+    await visible(p, "Hold X skal fjerne én af sine tre brikker");
+    assert.equal(await p.locator(".removable").count(), 3);
+    assert.equal(await p.locator(".tile:enabled").count(), p === x ? 3 : 0);
+  });
+  await x.reload();
+  await visible(h, "Pause · Hold X");
+  await visible(x, "Pause · Hold X");
+  await click(h, "Genoptag");
+  await choose(x, 8);
+  await all(async (p) => {
+    await visible(p, "Hold O har turen");
+    await checkTiles(p, "XX-O-O---");
+  });
+});
+test("T22 T24 pinkode, annullering og udskiftning under pause", async (t) => {
+  const { h, x, all } = await setup(t, 8823);
+  const second = await h
+    .context()
+    .browser()
+    .newPage({ viewport: { width: 320, height: 680 } });
+  second.setDefaultTimeout(7000);
+  await second.goto(new URL(h.url()).origin);
+  await click(second, "Opret spil");
+  const input = second.getByLabel("Værts-PIN", { exact: true });
+  assert.equal(await input.getAttribute("type"), "password");
+  assert.equal(await input.getAttribute("inputmode"), "numeric");
+  await input.fill("1");
+  await click(second, "Godkend");
+  await visible(second, "Indtast præcis seks cifre.");
+  await click(second, "Annuller");
+  await click(second, "Opret spil");
+  await approve(second);
+  await visible(second, "Luk eksisterende spil og opret nyt");
+  await click(second, "Annuller");
+  await choose(x, 0);
+  await click(h, "Pause");
+  await visible(x, "Pause · Hold X");
+  await click(second, "Opret spil");
+  await click(second, "Luk og opret nyt");
+  await visible(second, "Gør klar til spil");
+  await checkTiles(second, "---------");
+  await all((p) => visible(p, "Spillet er lukket, eller adgangen er udløbet."));
 });

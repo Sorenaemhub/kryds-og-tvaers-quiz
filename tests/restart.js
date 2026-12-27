@@ -2,7 +2,7 @@ import test from "node:test";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { local } from "../scripts/local.js";
+import { server as local, approve, pin } from "./fixture.js";
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
 test("T06 T14 D5 genstart fra SQLite og genspilning med samme version", async (t) => {
@@ -22,6 +22,7 @@ test("T06 T14 D5 genstart fra SQLite og genspilning med samme version", async (t
     p.getByRole("button", { name, exact: true }).click();
   await h.goto(url);
   await click(h, "Opret spil");
+  await approve(h);
   const link = await h.getByText("Deltag selv").getAttribute("href");
   for (const [p, team] of [
     [x, "X"],
@@ -122,10 +123,17 @@ test("Kun testmiljøet kan lukke spillet én gang pr. valgt udgivelse", async (t
     return (await (await fetch(instance.url + "/health")).json()).active;
   }
   async function create() {
+    const auth = await (
+      await fetch(instance.url + "/auth", {
+        method: "POST",
+        headers: { origin: instance.url },
+        body: JSON.stringify({ pin }),
+      })
+    ).json();
     const res = await fetch(instance.url + "/games", {
       method: "POST",
       headers: { origin: instance.url },
-      body: "{}",
+      body: JSON.stringify(auth),
     });
     assert.ok((await res.json()).gameId);
   }
@@ -136,4 +144,41 @@ test("Kun testmiljøet kan lukke spillet én gang pr. valgt udgivelse", async (t
   assert.equal(await launch("test", "42"), false);
   await create();
   assert.equal(await launch("test", "42"), true);
+});
+
+test("T26 konfigurationsfejl, vedvarende spærring og ændret PIN", async (t) => {
+  const dir = mkdtempSync(join(tmpdir(), "quiz-pin-"));
+  let server;
+  t.after(async () => {
+    await server?.mf.dispose();
+    rmSync(dir, { recursive: true, force: true });
+  });
+  async function launch(value) {
+    await server?.mf.dispose();
+    server = await local(8826, false, dir, { HOST_PIN: value });
+  }
+  async function post(data, path = "/auth") {
+    return (
+      await fetch(server.url + path, {
+        method: "POST",
+        headers: { origin: server.url },
+        body: JSON.stringify(data),
+      })
+    ).json();
+  }
+  for (const value of ["", pin.slice(1)]) {
+    await launch(value);
+    assert.equal((await post({ pin })).code, "CONFIG");
+  }
+  await launch(pin);
+  const a = await post({ pin });
+  assert.ok(a.session);
+  const other = "1" + pin.slice(1);
+  await launch(other);
+  assert.equal((await post(a, "/games")).code, "PIN");
+  const renewed = await post({ host: a.host, pin: other });
+  assert.ok((await post(renewed, "/games")).gameId);
+  for (let i = 0; i < 5; i++) await post({ pin });
+  await launch(other);
+  assert.equal((await post({ pin: other })).code, "LOCKED");
 });

@@ -1,6 +1,6 @@
 {
   "name": "kryds-quiz",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "",
   "scripts": {
     "validate:bank": "node scripts/build.js validate",

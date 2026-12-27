@@ -27,7 +27,7 @@
       "name": "kryds-quiz-test",
       "assets": {
         "directory": "./dist",
-        "run_worker_first": ["/health", "/games", "/join", "/ws"]
+        "run_worker_first": ["/auth", "/health", "/games", "/join", "/ws"]
       },
       "durable_objects": {
         "bindings": [

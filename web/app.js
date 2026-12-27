@@ -88,8 +88,124 @@ function navigate(hash) {
   location.hash = hash;
   location.reload();
 }
-async function post(path, data, fn) {
+function modal(title) {
+  const dialog = el("dialog");
+  dialog.setAttribute("aria-label", title);
+  const cancel = btn("Annuller", () => dialog.close());
+  dialog.append(el("h2", title));
+  dialog.onclose = () => dialog.remove();
+  document.body.append(dialog);
+  return { dialog, cancel };
+}
+function withHost(identity, success) {
+  if (!get("session") || identity !== get("host"))
+    return authenticate(identity, success);
+  post("/auth", { host: identity, session: get("session") }, success, (r) => {
+    if (r.code === "PIN") authenticate(identity, success);
+    else err.textContent = r.message;
+  });
+}
+function authenticate(identity, success, cancelled) {
+  if (document.querySelector("dialog[open]")) return;
+  const { dialog, cancel } = modal("Indtast værts-PIN");
+  const pin = input("Værts-PIN", "password"),
+    error = el("p");
+  pin.inputMode = "numeric";
+  pin.autocomplete = "off";
+  pin.maxLength = 6;
+  error.setAttribute("role", "alert");
+  const confirmPin = () => {
+    if (!/^\d{6}$/.test(pin.value)) {
+      error.textContent = "Indtast præcis seks cifre.";
+      return;
+    }
+    const value = pin.value;
+    pin.value = "";
+    post(
+      "/auth",
+      { host: identity, pin: value },
+      (result) => {
+        if (!dialog.open) return;
+        put("host", result.host);
+        put("session", result.session);
+        dialog.close("ok");
+        success();
+      },
+      (r) => {
+        error.textContent = r.message;
+        pin.focus();
+      },
+    );
+  };
+  pin.onkeydown = (e) => {
+    if (e.key === "Enter") confirmPin();
+  };
+  dialog.addEventListener("close", () => {
+    if (dialog.returnValue !== "ok") cancelled?.();
+  });
+  dialog.append(
+    pin,
+    error,
+    group(cancel, btn("Godkend", confirmPin, "primary")),
+  );
+  dialog.showModal();
+  pin.focus();
+}
+function createGame(replace) {
+  const retry = () => createGame();
+  if (!get("session")) return authenticate(get("host"), retry);
+  post(
+    "/games",
+    { host: get("host"), session: get("session"), replace },
+    (r) => {
+      put("last", r.gameId);
+      put("screen" + r.gameId, r.screen);
+      navigate("spil=" + r.gameId + "&vaert");
+    },
+    (r) => {
+      if (r.code === "PIN") return authenticate(get("host"), retry);
+      if (r.code !== "BUSY") {
+        err.textContent = r.message;
+        return;
+      }
+      const { dialog, cancel } = modal("Luk eksisterende spil og opret nyt");
+      dialog.append(
+        el(
+          "p",
+          "Det igangværende spil afsluttes for alle deltagere. Vil du lukke det og oprette et nyt?",
+        ),
+        group(
+          cancel,
+          btn(
+            "Luk og opret nyt",
+            () => {
+              dialog.close();
+              createGame(r.gameId);
+            },
+            "danger",
+          ),
+        ),
+      );
+      dialog.showModal();
+      cancel.focus();
+    },
+  );
+}
+async function post(path, data, fn, fail) {
   if (pending) return;
+  if (
+    path === "/auth" &&
+    !api.startsWith("https://") &&
+    !(
+      config.mode === "local" &&
+      ["127.0.0.1", "localhost"].includes(location.hostname)
+    )
+  ) {
+    const message = "Værtsadgang kræver HTTPS.";
+    if (fail) fail({ message });
+    else err.textContent = message;
+    return;
+  }
   pending = true;
   err.textContent = "";
   try {
@@ -101,12 +217,16 @@ async function post(path, data, fn) {
     });
     const result = await r.json();
     if (!r.ok) {
+      if (fail) return fail(result);
       err.textContent = result.message || "Prøv igen senere.";
       return;
     }
+    pending = false;
     fn(result);
   } catch {
-    err.textContent = "Forbindelsen eller lokal lagring svigtede. Prøv igen.";
+    const message = "Forbindelsen eller lokal lagring svigtede. Prøv igen.";
+    if (fail) fail({ message });
+    else err.textContent = message;
   } finally {
     pending = false;
   }
@@ -119,13 +239,6 @@ function home() {
   for (const v of ["×", "○", "", "○", "?", "×", "", "×", "○"])
     art.append(el("span", v, v === "×" ? "X" : v === "○" ? "O" : ""));
   const code = input("Privat gendannelseskode", "password");
-  const create = () =>
-    post("/games", { host: get("host") }, (r) => {
-      put("host", r.host);
-      put("last", r.gameId);
-      put("screen" + r.gameId, r.screen);
-      navigate("spil=" + r.gameId + "&vaert");
-    });
   left.append(
     el("p", "To hold · Ni felter", "eyebrow"),
     el("h1", "Kryds og tværs Quiz"),
@@ -137,13 +250,13 @@ function home() {
       "p",
       "Gem din private værtskode. Mister du både koden og browserdata, mister du adgang til din historik.",
     ),
-    group(btn("Opret spil", create, "primary")),
+    group(btn("Opret spil", () => createGame(), "primary")),
   );
   if (get("host"))
     left.append(
       group(
         btn("Vis gemt værtskode", () =>
-          prompt("Privat værtskode", get("host")),
+          withHost(get("host"), () => prompt("Privat værtskode", get("host"))),
         ),
       ),
     );
@@ -170,10 +283,12 @@ function home() {
             !confirm("Erstat den gemte værtskode?")
           )
             return;
-          put("host", v);
-          code.value = "";
-          err.textContent =
-            "Koden er gemt. Opret et spil, eller åbn deltagerlinket som vært.";
+          const restored = () => {
+            code.value = "";
+            err.textContent =
+              "Koden er gemt. Opret et spil, eller åbn deltagerlinket som vært.";
+          };
+          withHost(v, restored);
         }),
       ),
     ),
@@ -212,6 +327,7 @@ function send(type, payload = {}) {
   socket.send(
     JSON.stringify({
       type,
+      session: host ? get("session") : undefined,
       payload,
       gameId,
       roundId: g.roundId,
@@ -233,7 +349,14 @@ function connect() {
   const ws = (socket = new WebSocket(api.replace(/^http/, "ws") + "/ws"));
   last = Date.now();
   ws.onopen = () =>
-    ws.send(JSON.stringify({ type: "AUTH", gameId, token: token() }));
+    ws.send(
+      JSON.stringify({
+        type: "AUTH",
+        gameId,
+        token: token(),
+        session: host ? get("session") : undefined,
+      }),
+    );
   ws.onmessage = (e) => {
     if (ws !== socket) return;
     last = Date.now();
@@ -256,10 +379,26 @@ function connect() {
   ws.onclose = (e) => {
     if (ws !== socket) return;
     connection(false);
+    if (e.code === 4004 && host) {
+      closed = true;
+      status.textContent = "Værtsadgang kræves";
+      if (err.textContent.includes("konfigureret")) return;
+      authenticate(
+        get("host"),
+        () => {
+          closed = false;
+          connect();
+        },
+        () => location.assign("./"),
+      );
+      return;
+    }
     if (e.code === 4001) {
       closed = true;
       status.textContent = "Adgang lukket";
       err.textContent = "Spillet er lukket, eller adgangen er udløbet.";
+      root.replaceChildren();
+      $("#matchbar").hidden = true;
       return;
     }
     if (!g)
@@ -362,32 +501,40 @@ function settings() {
   return box;
 }
 function change() {
-  const box = details("Skift niveau eller udtømt felt");
+  const box = details("Skift kategori eller niveau");
   for (const f of g.fields) {
-    const choices = [["", "Felt " + (f.index + 1) + " · " + f.category, true]];
+    const choices = [
+      [
+        "",
+        "Felt " +
+          (f.index + 1) +
+          " · " +
+          f.category +
+          " · " +
+          lvl(f.level) +
+          (!cat(f)[f.level] ? " · udtømt" : ""),
+        true,
+      ],
+    ];
     for (const c of state.catalog)
       for (const l of levels) {
         if (!c[l] || g.fields.some((o) => o !== f && o.category === c.name))
           continue;
-        if (
-          cat(f)[f.level] &&
-          (f.category !== c.name ||
-            levels.indexOf(l) <= levels.indexOf(f.level))
-        )
-          continue;
+        if (f.category === c.name && f.level === l) continue;
         choices.push([
           JSON.stringify({ field: f.index, category: c.name, level: l }),
           c.name + " · " + lvl(l),
         ]);
       }
-    if (choices.length > 1)
-      box.append(
-        group(
-          select("Skift felt " + (f.index + 1), choices, "", (v) =>
-            send("CHANGE_FIELD", JSON.parse(v)),
-          ),
+    if (choices.length === 1)
+      choices.push(["-", "Ingen ledige alternativer", true]);
+    box.append(
+      group(
+        select("Skift felt " + (f.index + 1), choices, "", (v) =>
+          send("CHANGE_FIELD", JSON.parse(v)),
         ),
-      );
+      ),
+    );
   }
   return box;
 }
@@ -510,7 +657,10 @@ function render() {
     if (leader && !paused) {
       const controls = group();
       if (phase === "QUESTION")
-        controls.append(action("Vi har et svar", "ANSWER_READY"));
+        controls.append(
+          action("Vi har et svar", "ANSWER_READY"),
+          action("Ved ikke", "PASS", {}, ""),
+        );
       if (phase === "ANSWER_READY")
         controls.append(action("Se svar", "REVEAL"));
       if (phase === "REVEALED")
@@ -526,8 +676,12 @@ function render() {
   }
   if (phase === "SELECT_FIELD" && g.released) {
     const field = g.fields[g.released.field];
-    const reason =
-      g.released.reason === "UNDO" ? "Valget er fortrudt." : "Forkert svar.";
+    const reason = {
+      UNDO: "Valget er fortrudt.",
+      PASS: "Ved ikke.",
+      TIMEOUT: "Tiden er udløbet.",
+      WRONG: "Forkert svar.",
+    }[g.released.reason];
     const info = cat(field)[field.level]
       ? "Felt " + (field.index + 1) + " kan vælges igen."
       : "Felt " +
@@ -548,18 +702,33 @@ function render() {
             : "Holdlederen vælger et felt",
       ),
     );
+  const removing = (g.previous || phase) === "REMOVE_PIECE";
+  if (removing) {
+    const note = el(
+      "p",
+      "Hold " + g.active + " skal fjerne én af sine tre brikker",
+      "release",
+    );
+    note.setAttribute("role", "status");
+    left.append(note);
+  }
   for (const f of g.fields) {
     const i = f.index,
       free = cat(f)[f.level],
       enabled =
         leader &&
         ((phase === "SELECT_FIELD" && !f.piece && free) ||
-          (phase === "SELECT_PIECE" && f.piece === g.active));
+          (["SELECT_PIECE", "REMOVE_PIECE"].includes(phase) &&
+            f.piece === g.active));
     const tile = screen
       ? el("div")
       : action(
           "",
-          phase === "SELECT_PIECE" ? "MOVE_PIECE" : "SELECT_FIELD",
+          removing
+            ? "REMOVE_PIECE"
+            : phase === "SELECT_PIECE"
+              ? "MOVE_PIECE"
+              : "SELECT_FIELD",
           { field: i },
           "",
           !enabled,
@@ -573,6 +742,7 @@ function render() {
           : !free && !f.piece
             ? "empty"
             : "");
+    if (removing && f.piece === g.active) tile.classList.add("removable");
     const difficulty = lvl(f.level) + (!free ? " · udtømt" : "");
     const occupancy = f.piece ? "Hold " + f.piece : "Ledigt";
     if (screen) tile.setAttribute("role", "group");
@@ -581,6 +751,7 @@ function render() {
       [
         "Felt " + (i + 1),
         occupancy,
+        ...(removing && f.piece === g.active ? ["Kan fjernes"] : []),
         f.category,
         difficulty,
         ...(g.line?.includes(i) ? ["Vinderlinje"] : []),

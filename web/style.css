@@ -407,3 +407,27 @@ html:has(#matchbar > :not([hidden])) {
   border-radius: 6px;
   font-weight: 650;
 }
+
+.tile.removable {
+  outline: 4px dashed var(--ink);
+  outline-offset: -5px;
+  background: #fff1b8;
+}
+dialog {
+  width: min(92vw, 26rem);
+  border: 0;
+  border-radius: 1rem;
+  color: var(--ink);
+  padding: 1.3rem;
+}
+dialog::backdrop {
+  background: #0d2439aa;
+}
+dialog input {
+  width: 100%;
+  margin-bottom: 0.8rem;
+  letter-spacing: 0.25em;
+}
+dialog [role="alert"] {
+  color: var(--red);
+}

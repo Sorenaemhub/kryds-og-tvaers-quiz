@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { local } from "../scripts/local.js";
+import { server as local, pin } from "./fixture.js";
 import { chromium } from "playwright";
 test(
   "T11 – 30 deltagervisninger og fællesskærm i Chromium",
@@ -16,18 +16,26 @@ test(
       viewport: { width: 1600, height: 1200 },
     });
     await page.goto(url);
-    const result = await page.evaluate(async () => {
+    const result = await page.evaluate(async (pin) => {
       const post = async (path, data) =>
         (
           await fetch(path, { method: "POST", body: JSON.stringify(data) })
         ).json();
-      const { gameId, screen, host } = await post("/games", {});
+      const auth = await post("/auth", { pin });
+      const { gameId, screen, host } = await post("/games", auth);
       const sockets = new WebSocket(
         location.origin.replace("http", "ws") + "/ws",
       );
       let game;
       sockets.onopen = () =>
-        sockets.send(JSON.stringify({ type: "AUTH", gameId, token: host }));
+        sockets.send(
+          JSON.stringify({
+            type: "AUTH",
+            gameId,
+            token: host,
+            session: auth.session,
+          }),
+        );
       sockets.onmessage = (e) => {
         const m = JSON.parse(e.data);
         if (m.game) game = m.game;
@@ -89,6 +97,7 @@ test(
         sockets.send(
           JSON.stringify({
             type: "EDIT_SETUP",
+            session: auth.session,
             gameId,
             roundId: game.roundId,
             expectedVersion: game.version,
@@ -110,7 +119,7 @@ test(
           boards.map((r) => r.querySelector(".board").textContent),
         ).size,
       };
-    });
+    }, pin);
     console.log(result);
     assert.equal(result.unique, 1);
     assert.equal(result.samples, 3100);

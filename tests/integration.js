@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import WebSocket from "ws";
-import { local } from "../scripts/local.js";
+import { server as local, pin } from "./fixture.js";
 import { setTimeout as delay } from "node:timers/promises";
 async function until(fn) {
   for (let i = 0; i < 500; i++) {
@@ -36,9 +36,10 @@ test("T01 T02 T06 T08 T09 T11 – SQLite, WebSocket og belastning", async (t) =>
     ).status,
     403,
   );
+  let auth = await request("/auth", { pin });
   const games = await Promise.all([
-    request("/games", {}),
-    request("/games", {}),
+    request("/games", auth),
+    request("/games", auth),
   ]);
   assert.equal(games.filter((g) => g.host).length, 1);
   let { gameId, host, screen } = games.find((g) => g.host);
@@ -53,7 +54,11 @@ test("T01 T02 T06 T08 T09 T11 – SQLite, WebSocket og belastning", async (t) =>
       errors: [],
       send(m) {
         messages++;
-        ws.send(JSON.stringify(m));
+        ws.send(
+          JSON.stringify(
+            token === auth.host ? { ...m, session: auth.session } : m,
+          ),
+        );
       },
     };
     clients.push(c);
@@ -170,13 +175,130 @@ test("T01 T02 T06 T08 T09 T11 – SQLite, WebSocket og belastning", async (t) =>
   assert.ok(h2.g.remaining > 12000);
   await request("/health", null, 14400000);
   assert.equal((await join(0)).type, "ERROR");
-  const second = await request("/games", { host });
+  auth = await request("/auth", { host, pin });
+  const second = await request("/games", auth);
   gameId = second.gameId;
   const recovered = await connect(host);
   assert.equal(recovered.m.catalog[0].let, 1);
   h = recovered;
   await act(recovered, "END");
-  const other = await request("/games", {});
+  auth = await request("/auth", { pin });
+  const other = await request("/games", auth);
   gameId = other.gameId;
   assert.equal((await connect(other.host)).m.catalog[0].let, 2);
+});
+
+test("T22 T24 T25 sessionsbevis, kildeblokering, udløb og forældet bekræftelse", async (t) => {
+  const { mf, url } = await local(8825, true);
+  t.after(() => mf.dispose());
+  async function request(path, data, step = 0, source = "one") {
+    return (
+      await fetch(url + path, {
+        method: "POST",
+        headers: {
+          origin: url,
+          "x-step": String(step),
+          "x-test-source": source,
+        },
+        body: JSON.stringify(data),
+      })
+    ).json();
+  }
+  const login = (data = {}, step = 0, source) =>
+    request("/auth", { pin, ...data }, step, source);
+  assert.equal((await login({ pin: pin.slice(1) })).code, "INVALID");
+  const a = await login();
+  assert.ok(a.session);
+  const first = await request("/games", a);
+  assert.ok(first.gameId);
+  const wrong = "1" + pin.slice(1);
+  for (let i = 1; i <= 5; i++)
+    assert.equal(
+      (await login({ pin: wrong })).code,
+      i === 5 ? "LOCKED" : "INVALID",
+    );
+  assert.equal((await login()).code, "LOCKED");
+  const b = await login({}, 0, "two");
+  assert.ok(b.session);
+  assert.equal(
+    (await request("/games", { host: a.host, replace: first.gameId })).code,
+    "PIN",
+  );
+  assert.equal(
+    (await request("/games", { host: a.host, session: b.session })).code,
+    "PIN",
+  );
+  const busy = await request("/games", b);
+  assert.equal(busy.code, "BUSY");
+  assert.equal((await login({}, 890000)).code, "LOCKED");
+  assert.ok((await login({}, 11000)).session);
+  const second = await request("/games", { ...b, replace: busy.gameId });
+  assert.ok(second.gameId && second.gameId !== first.gameId);
+  assert.equal(
+    (await request("/games", { ...a, replace: first.gameId })).code,
+    "BUSY",
+  );
+  assert.equal(
+    (await request("/join", { gameId: first.gameId, team: "X", name: "Tabt" }))
+      .type,
+    "ERROR",
+  );
+  const join = await request(
+    "/join",
+    { gameId: second.gameId, name: "Anna", team: "X" },
+    13500000,
+  );
+  assert.ok(join.token);
+  const authSocket = async (session) => {
+    const ws = new WebSocket(url.replace("http", "ws") + "/ws", {
+      origin: url,
+    });
+    t.after(() => ws.terminate());
+    const reply = new Promise((resolve, reject) => {
+      ws.once("message", (m) => resolve(JSON.parse(m)));
+      ws.once("error", reject);
+    });
+    ws.once("open", () =>
+      ws.send(
+        JSON.stringify({
+          type: "AUTH",
+          gameId: second.gameId,
+          token: b.host,
+          session,
+        }),
+      ),
+    );
+    return { ws, msg: await reply };
+  };
+  assert.equal((await authSocket()).msg.code, "PIN");
+  const current = await authSocket(b.session);
+  assert.equal(current.msg.game.players.length, 1);
+  await request(
+    "/join",
+    { gameId: second.gameId, name: "Bo", team: "O" },
+    901000,
+  );
+  assert.equal(
+    (await request("/games", { ...b, replace: second.gameId })).code,
+    "PIN",
+  );
+  assert.equal((await authSocket(b.session)).msg.code, "PIN");
+  const renewed = await login({ host: b.host });
+  const { msg, ws } = await authSocket(renewed.session);
+  assert.equal(msg.game.players.length, 2);
+  const denied = new Promise((resolve) =>
+    ws.once("message", (m) => resolve(JSON.parse(m))),
+  );
+  ws.send(
+    JSON.stringify({
+      type: "END",
+      payload: {},
+      actionId: "end",
+      gameId: second.gameId,
+      roundId: msg.game.roundId,
+      expectedVersion: msg.game.version,
+    }),
+  );
+  assert.equal((await denied).code, "PIN");
+  assert.equal((await request("/games", renewed)).code, "BUSY");
 });

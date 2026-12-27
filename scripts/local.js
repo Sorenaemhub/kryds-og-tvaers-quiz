@@ -33,7 +33,7 @@ export async function local(port = 8787, test = false, storage, bindings = {}) {
     (test
       ? bundle.replace(
           "const ip =",
-          'offset += Number(req.headers.get("x-step")||0); const ip =',
+          'offset += Number(req.headers.get("x-step")||0); const ip = req.headers.get("x-test-source") ||',
         )
       : bundle);
   const mf = new Miniflare(
@@ -44,7 +44,12 @@ export async function local(port = 8787, test = false, storage, bindings = {}) {
       script,
       compatibilityDate: "2026-06-01",
       compatibilityFlags: ["nodejs_compat"],
-      bindings: { ORIGIN: url, MODE: "local", ...bindings },
+      bindings: {
+        ORIGIN: url,
+        MODE: "local",
+        HOST_PIN: process.env.HOST_PIN || "",
+        ...bindings,
+      },
       durableObjects: { GAME: { className: "GameRoom", useSQLite: true } },
       resourcePersistencePath: storage ?? (test ? undefined : localStore()),
       assets: {

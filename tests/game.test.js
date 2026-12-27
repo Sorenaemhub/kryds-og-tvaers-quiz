@@ -424,3 +424,108 @@ test("Testudgivelsen har 60 eksempelspørgsmål og separat Worker", () => {
   assert.equal(env.production.assets, undefined);
   build();
 });
+
+test("T20 Ved ikke afslutter én gang og bevarer to brikker", () => {
+  start();
+  for (const n of [0, 3, 1, 5]) {
+    field(n);
+    answer();
+  }
+  field(2);
+  const q = g.q.id;
+  act("PASS");
+  assert.equal(g.active, "O");
+  assert.equal(board(), "XX-O-O---");
+  assert.equal(g.deadline, undefined);
+  assert.throws(() => act("PASS", {}, "X"));
+  field(2);
+  assert.notEqual(g.q.id, q);
+  now = g.deadline;
+  assert.throws(() => act("PASS"));
+  g = tick(g, now);
+  assert.equal(g.active, "X");
+  field(4);
+  answer(false);
+  assert.equal(board(), "XX-O-O---");
+});
+test("T21 alle ni felter bevares ved gentagne valg og udtømning", () => {
+  start();
+  field(0);
+  answer();
+  const rest = structuredClone(g.fields.slice(1));
+  const catalog = structuredClone(b);
+  catalog.categories[9].kategori = "Historie";
+  function change(category, level) {
+    g = transition(
+      g,
+      {
+        type: "CHANGE_FIELD",
+        gameId: g.gameId,
+        roundId: g.roundId,
+        expectedVersion: g.version,
+        payload: { field: 0, category, level },
+      },
+      "host",
+      catalog,
+      u,
+      now,
+    );
+    assert.deepEqual(g.fields.slice(1), rest);
+    assert.equal(g.fields[0].piece, "X");
+    assert.equal(g.fields[0].category, category);
+    assert.equal(g.fields[0].level, level);
+    assert.equal(g.active, "O");
+  }
+  change("Historie", "middel");
+  change("Historie", "svaer");
+  change("Geografi", "let");
+  for (const q of b.categories[0].let) u.add(q.id);
+  change("Historie", "middel");
+  change("Historie", "svaer");
+  const saved = structuredClone(g);
+  assert.throws(() => change("Geografi", "let"));
+  assert.throws(() => change("Dyr", "let"));
+  assert.deepEqual(g, saved);
+});
+for (const team of ["X", "O"])
+  for (const reason of ["PASS", "WRONG", "TIMEOUT"]) {
+    test("T23 " + team + " fjerner én brik efter " + reason, () => {
+      start();
+      const other = team === "X" ? "O" : "X";
+      g.active = team;
+      for (const n of [0, 1, 8]) g.fields[n].piece = team;
+      for (const n of [3, 5]) g.fields[n].piece = other;
+      field(2);
+      if (reason === "TIMEOUT") {
+        now = g.deadline;
+        assert.throws(() => act("PASS"));
+        g = tick(g, now);
+      } else if (reason === "WRONG") answer(false);
+      else act("PASS");
+      assert.equal(g.phase, "REMOVE_PIECE");
+      assert.equal(g.active, team);
+      for (const k of ["target", "q", "deadline"])
+        assert.equal(g[k], undefined);
+      assert.throws(() => act("UNDO"));
+      assert.throws(() => field(4));
+      for (const n of [2, 3])
+        assert.throws(() => act("REMOVE_PIECE", { field: n }));
+      assert.throws(() => act("REMOVE_PIECE", { field: 8 }, other));
+      const leader = g.players.find((p) => p.team === team);
+      leader.online = false;
+      g = tick(g, now);
+      assert.equal(g.phase, "PAUSED");
+      g.players.find((p) => p.team === team).online = true;
+      act("RESUME");
+      assert.equal(g.phase, "REMOVE_PIECE");
+      act("REMOVE_PIECE", { field: 8 });
+      assert.throws(() => act("REMOVE_PIECE", { field: 1 }, team));
+      assert.equal(g.active, other);
+      assert.equal(board(), team + team + "-" + other + "-" + other + "---");
+      field(8);
+      act("PASS");
+      field(2);
+      answer();
+      assert.equal(g.winner, team);
+    });
+  }

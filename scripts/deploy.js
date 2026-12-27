@@ -69,7 +69,7 @@ writeFileSync(
   "dist/release.json",
   JSON.stringify({
     commit: env.GITHUB_SHA,
-    version: "1.0.3",
+    version: "1.0.4",
     bank: version,
   }),
 );
@@ -77,6 +77,7 @@ execFileSync(
   "node_modules/.bin/wrangler",
   [
     "deploy",
+    "--keep-vars",
     "--env",
     mode,
     "--var",
@@ -92,7 +93,12 @@ for (let attempt = 0; ; attempt++) {
     const result = await health();
     assert.equal(result.bank, version);
     assert.equal(result.mode, mode);
-    assert.equal(result.version, "1.0.3");
+    assert.equal(result.version, "1.0.4");
+    assert.equal(
+      result.hostConfigured,
+      true,
+      "Kontrollér HOST_PIN i Cloudflare",
+    );
 
     if (mode === "test") {
       const release = await fetch(c.worker + "/release.json", {

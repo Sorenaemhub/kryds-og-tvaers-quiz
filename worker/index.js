@@ -1,4 +1,4 @@
-import { createHash, randomBytes } from "node:crypto";
+import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
 import bank from "../.generated/bank.json";
 import {
   check,
@@ -15,8 +15,12 @@ const digest = (s) => createHash("sha256").update(s).digest("hex");
 const clock = () => Date.now();
 const failure = (e) => ({
   type: "ERROR",
-  code: e.code === "STALE" || e.code === "DENIED" ? e.code : "INVALID",
-  message: ["STALE", "INVALID", "DENIED"].includes(e.code)
+  code: ["STALE", "DENIED", "PIN", "CONFIG", "LOCKED"].includes(e.code)
+    ? e.code
+    : "INVALID",
+  message: ["STALE", "INVALID", "DENIED", "PIN", "CONFIG", "LOCKED"].includes(
+    e.code,
+  )
     ? e.message
     : "Kunne ikke behandle kaldet. Prøv igen.",
 });
@@ -24,9 +28,14 @@ export default {
   async fetch(req, env) {
     const path = new URL(req.url).pathname;
     const origin = req.headers.get("Origin");
+    if (
+      env.ORIGIN.startsWith("https://") &&
+      !["https:", "wss:"].includes(new URL(req.url).protocol)
+    )
+      return new Response(null, { status: 403 });
     if (origin !== env.ORIGIN && !(path === "/health" && !origin))
       return new Response("Adgang afvist", { status: 403 });
-    if (!["/games", "/join", "/health", "/ws"].includes(path))
+    if (!["/auth", "/games", "/join", "/health", "/ws"].includes(path))
       return new Response(null, { status: 404 });
     const headers = {
       "Access-Control-Allow-Origin": env.ORIGIN,
@@ -53,6 +62,13 @@ export class GameRoom {
     this.sql.exec(
       "CREATE TABLE IF NOT EXISTS snapshot(id INTEGER PRIMARY KEY, data TEXT); CREATE TABLE IF NOT EXISTS game(id INTEGER PRIMARY KEY, data TEXT); CREATE TABLE IF NOT EXISTS history(host TEXT,q TEXT,PRIMARY KEY(host,q)) WITHOUT ROWID; CREATE TABLE IF NOT EXISTS actions(sender TEXT,id TEXT,PRIMARY KEY(sender,id)) WITHOUT ROWID",
     );
+    this.sql.exec(
+      "CREATE TABLE IF NOT EXISTS sessions(proof TEXT PRIMARY KEY,host TEXT,expires INTEGER); CREATE TABLE IF NOT EXISTS attempts(source TEXT PRIMARY KEY, failures INTEGER,until_ms INTEGER); CREATE TABLE IF NOT EXISTS settings(id INTEGER PRIMARY KEY,salt TEXT)",
+    );
+    this.sql.exec("INSERT OR IGNORE INTO settings VALUES (1,?)", key());
+    this.salt = this.sql
+      .exec("SELECT salt FROM settings WHERE id=1")
+      .one().salt;
     this.data = JSON.parse(
       this.sql.exec("SELECT data FROM game WHERE id=1").toArray()[0]?.data ||
         "null",
@@ -120,8 +136,13 @@ export class GameRoom {
     for (const s of this.sockets()) s.close(4001, "Spillet er lukket");
     this.schedule();
   }
-  save(data, action, question) {
+  save(data, action, question, replace = false) {
+    const oldSockets = replace ? this.sockets() : [];
     this.store.transactionSync(() => {
+      if (replace) {
+        this.sql.exec("DELETE FROM actions");
+        this.sql.exec("DELETE FROM snapshot");
+      }
       if (action) this.sql.exec("INSERT INTO actions VALUES (?,?)", ...action);
       if (question)
         this.sql.exec("INSERT INTO history VALUES (?,?)", data.host, question);
@@ -146,6 +167,15 @@ export class GameRoom {
         JSON.stringify({ ...data, bank: undefined }),
       );
     });
+    if (replace) {
+      this.used = new Set(
+        this.sql
+          .exec("SELECT q FROM history WHERE host=?", data.host)
+          .toArray()
+          .map((r) => r.q),
+      );
+      for (const s of oldSockets) s.close(4001, "Spillet er lukket");
+    }
     if (question) this.used.add(question);
     this.data = data;
     this.schedule();
@@ -226,10 +256,111 @@ export class GameRoom {
       }
     }
   }
+  configured() {
+    return (
+      typeof this.env.HOST_PIN === "string" && /^\d{6}$/.test(this.env.HOST_PIN)
+    );
+  }
+  proof(session) {
+    check(
+      this.configured(),
+      "Værts-PIN er ikke konfigureret korrekt.",
+      "CONFIG",
+    );
+    check(
+      typeof session === "string" && /^[a-f0-9]{64}$/.test(session),
+      "Indtast værts-PIN",
+      "PIN",
+    );
+    return digest(session + ":" + this.env.HOST_PIN);
+  }
+  authorize(session, host, now) {
+    const proof = this.proof(session);
+    check(
+      this.sql
+        .exec(
+          "SELECT 1 FROM sessions WHERE proof=? AND host=? AND expires>?",
+          proof,
+          host,
+          now,
+        )
+        .toArray().length,
+      "Indtast værts-PIN",
+      "PIN",
+    );
+    return proof;
+  }
+  renew(proof, now) {
+    this.sql.exec(
+      "UPDATE sessions SET expires=? WHERE proof=?",
+      now + ttl,
+      proof,
+    );
+  }
+  authenticate(body, ip, now) {
+    check(
+      this.configured(),
+      "Værts-PIN er ikke konfigureret korrekt.",
+      "CONFIG",
+    );
+    if (body.session && typeof body.host === "string") {
+      this.authorize(body.session, digest(body.host), now);
+      return Response.json({ valid: true });
+    }
+    this.sql.exec("DELETE FROM sessions WHERE expires<=?", now);
+    this.sql.exec("DELETE FROM attempts WHERE until_ms<=?", now);
+    const source = digest(this.salt + ip);
+    const row = this.sql
+      .exec("SELECT * FROM attempts WHERE source=?", source)
+      .toArray()[0];
+    const locked = (ms) =>
+      check(
+        false,
+        "For mange forsøg. Vent " + Math.ceil(ms / 1000) + " sekunder.",
+        "LOCKED",
+      );
+    if (row?.failures >= 5) locked(row.until_ms - now);
+    const valid =
+      typeof body.pin === "string" &&
+      /^\d{6}$/.test(body.pin) &&
+      timingSafeEqual(
+        new TextEncoder().encode(body.pin),
+        new TextEncoder().encode(this.env.HOST_PIN),
+      );
+    if (!valid) {
+      const failures = (row?.failures || 0) + 1;
+      const duration = failures >= 5 ? 900000 : ttl;
+      this.sql.exec(
+        "INSERT OR REPLACE INTO attempts VALUES(?,?,?)",
+        source,
+        failures,
+        now + duration,
+      );
+      if (failures >= 5) locked(duration);
+      check(false, "Forkert PIN. Indtast seks cifre.");
+    }
+    check(
+      !body.host ||
+        (typeof body.host === "string" && /^[a-f0-9]{64}$/.test(body.host)),
+      "Ugyldig værtskode",
+    );
+    this.sql.exec("DELETE FROM attempts WHERE source=?", source);
+    const host = body.host || key(),
+      session = key();
+    this.sql.exec(
+      "INSERT INTO sessions VALUES(?,?,?)",
+      this.proof(session),
+      digest(host),
+      now + ttl,
+    );
+    return Response.json({ host, session });
+  }
   async fetch(req) {
     const path = new URL(req.url).pathname;
     try {
-      const ip = req.headers.get("CF-Connecting-IP") || "local";
+      const ip = digest(
+        this.salt + (req.headers.get("CF-Connecting-IP") || "local"),
+      );
       const now = clock();
       this.refresh(now);
       for (const [k, v] of this.limits)
@@ -242,7 +373,8 @@ export class GameRoom {
       );
       if (path === "/health" && req.method === "GET")
         return Response.json({
-          version: "1.0.3",
+          version: "1.0.4",
+          hostConfigured: this.configured(),
           bank: bank.version,
           mode: this.env.MODE,
           active:
@@ -271,34 +403,41 @@ export class GameRoom {
       const body = await req.json();
       const time = clock();
       this.refresh(time);
+      if (path === "/auth") return this.authenticate(body, ip, time);
       if (path === "/games") {
+        const secret = body.host;
+        const host = digest(typeof secret === "string" ? secret : "");
+        const proof = this.authorize(body.session, host, time);
+        if (
+          this.g &&
+          this.g.phase !== "FINISHED" &&
+          body.replace !== this.g.gameId
+        ) {
+          return Response.json(
+            { code: "BUSY", gameId: this.g.gameId },
+            { status: 409 },
+          );
+        }
         check(
-          !this.g || this.g.phase === "FINISHED",
-          "Der er allerede et spil i gang",
+          !body.replace || body.replace === this.g?.gameId,
+          "Spillet er ændret. Prøv igen.",
+          "STALE",
         );
-        check(
-          !body.host ||
-            (typeof body.host === "string" && /^[a-f0-9]{64}$/.test(body.host)),
-          "Ugyldig værtskode",
-        );
-        const secret = body.host || key(),
-          host = digest(secret),
-          screen = key(),
+        const screen = key(),
           gameId = key();
-        if (this.g) this.clear();
-        this.used = new Set(
-          this.sql
-            .exec("SELECT q FROM history WHERE host=?", host)
-            .toArray()
-            .map((r) => r.q),
+        this.save(
+          {
+            host,
+            screen: digest(screen),
+            tokens: {},
+            bank,
+            g: initial(gameId, key(), bank, time),
+          },
+          null,
+          null,
+          true,
         );
-        this.save({
-          host,
-          screen: digest(screen),
-          tokens: {},
-          bank,
-          g: initial(gameId, key(), bank, time),
-        });
+        this.renew(proof, time);
         return Response.json({ host: secret, screen, gameId });
       }
       check(
@@ -355,6 +494,7 @@ export class GameRoom {
               ? "screen"
               : this.data.tokens[h];
         check(a.user, "Ugyldig adgang");
+        if (a.user === "host") this.authorize(m.session, h, now);
         a.gameId = m.gameId;
         a.at = now;
         s.serializeAttachment(a);
@@ -374,6 +514,10 @@ export class GameRoom {
         typeof m.actionId === "string" &&
           /^[a-zA-Z0-9_-]{1,80}$/.test(m.actionId),
       );
+      const proof =
+        a.user === "host"
+          ? this.authorize(m.session, this.data.host, now)
+          : null;
       const pair = [a.user, m.actionId];
       if (
         this.sql
@@ -398,10 +542,13 @@ export class GameRoom {
         pair,
         m.type === "SELECT_FIELD" ? g.q.id : null,
       );
+      if (proof) this.renew(proof, now);
     } catch (e) {
       if (s.readyState !== 1) return;
       s.send(JSON.stringify(failure(e)));
-      if (!s.deserializeAttachment()?.user) s.close(4001, "Adgang afvist");
+      if (["PIN", "CONFIG"].includes(e.code))
+        s.close(4004, "Værtsadgang kræves");
+      else if (!s.deserializeAttachment()?.user) s.close(4001, "Adgang afvist");
       else if (this.g) this.send(s);
     }
   }

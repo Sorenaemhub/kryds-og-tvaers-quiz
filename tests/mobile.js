@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { chromium, webkit } from "playwright";
-import { local } from "../scripts/local.js";
+import { server as local, approve } from "./fixture.js";
 test(
   "T03 T06 T08 T09 T10 – mobilkamp og skærm",
   { timeout: 90000 },
@@ -40,6 +40,7 @@ test(
       );
     await h.goto(url);
     await click(h, "Opret spil");
+    await approve(h);
     const join = await h.getByText("Deltag selv").getAttribute("href");
     const view = await h.getByText("Fælles skærm").getAttribute("href");
     const code = await h.getByLabel("Privat værtskode").inputValue();
@@ -122,6 +123,7 @@ test(
     await other.getByText("Gendan værtsadgang").click();
     await other.getByPlaceholder("Privat gendannelseskode").fill(code);
     await click(other, "Importér kode");
+    await approve(other);
     await click(other, "Opret spil");
     await wait(other, "Gør klar til spil");
     for (let i = 1; i <= 9; i++) {

@@ -6,10 +6,11 @@ const setup = "SETUP",
   question = "QUESTION",
   ready = "ANSWER_READY",
   shown = "REVEALED",
+  remove = "REMOVE_PIECE",
   move = "SELECT_PIECE",
   paused = "PAUSED",
   done = "FINISHED";
-const live = [pick, question, ready, shown, move],
+const live = [pick, question, ready, shown, move, remove],
   playing = [...live, paused];
 export const schema = {
   EDIT_SETUP: ["host", [setup], ["fields", "minutes"]],
@@ -18,6 +19,8 @@ export const schema = {
   START: ["host", [setup], []],
   SWITCH_TEAM: ["player", [setup], ["team"]],
   SELECT_FIELD: ["leader", [pick], ["field"]],
+  PASS: ["leader", [question], []],
+  REMOVE_PIECE: ["leader", [remove], ["field"]],
   ANSWER_READY: ["leader", [question], []],
   REVEAL: ["leader", [ready], []],
   JUDGE: ["leader", [shown], ["correct"]],
@@ -115,6 +118,10 @@ function releaseField(g, now, reason) {
   if (reason === "UNDO") {
     g.fields.forEach((f, i) => (f.piece = g.before[i]));
     select(g);
+  } else if (board(g).filter((t) => t === g.active).length === 3) {
+    select(g);
+    g.phase = remove;
+    if (!connected(g, g.active)) pause(g, now);
   } else {
     next(g, now);
   }
@@ -137,7 +144,7 @@ export function tick(state, now) {
   const g = structuredClone(state);
   if (g.phase === done) return g;
   if (g.phase === question && g.deadline <= now) {
-    next(g, now);
+    releaseField(g, now, "TIMEOUT");
     g.timedOut = true;
   } else if (live.includes(g.phase) && !connected(g, g.active)) pause(g, now);
   if (g.phase !== state.phase) g.version++;
@@ -248,6 +255,14 @@ export function transition(state, a, user, b, u, now, random, round) {
       g.deadline = now + g.minutes * 60000;
       break;
     }
+    case "PASS":
+      releaseField(g, now, "PASS");
+      break;
+    case "REMOVE_PIECE":
+      check(f && f.piece === g.active, "Vælg en af holdets egne brikker");
+      f.piece = null;
+      next(g, now);
+      break;
     case "ANSWER_READY":
       g.remaining = g.deadline - now;
       delete g.deadline;
@@ -296,12 +311,7 @@ export function transition(state, a, user, b, u, now, random, round) {
           (g.phase === pick || g.previous === pick) &&
           available(b, u, p).length &&
           !g.fields.some((x) => x !== f && x.category === p.category),
-      );
-      check(
-        !available(b, u, f).length ||
-          (p.category === f.category &&
-            levels.indexOf(p.level) > levels.indexOf(f.level)),
-        "Du kan kun hæve niveauet her",
+        "Vælg en anden kategori eller et niveau med ubrugte spørgsmål. Hver kategori må kun bruges én gang.",
       );
       f.category = p.category;
       f.level = p.level;
