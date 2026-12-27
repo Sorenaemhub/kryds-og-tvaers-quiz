@@ -10,6 +10,10 @@ if (!config) {
   err.textContent = "Konfigurationen kunne ikke hentes. Genindlæs siden.";
   throw Error("Konfiguration mangler");
 }
+if (config.mode === "test") {
+  document.title += " · Test";
+  $("header a").append(" · Test");
+}
 const api = config.url || location.origin;
 const params = new URLSearchParams(location.hash.slice(1)),
   gameId = params.get("spil"),

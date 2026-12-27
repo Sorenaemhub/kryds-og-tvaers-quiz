@@ -2,11 +2,19 @@ import { bank } from "./bank.js";
 import { readdirSync, mkdirSync, writeFileSync, cpSync, rmSync } from "node:fs";
 import { levels } from "../shared/game.js";
 export function build(mode = "local", url = "") {
-  const prod = mode !== "local",
-    b = bank(prod);
-  console.log(mode, b.version);
-  if (prod && !/^https:\/\/[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev$/.test(url))
+  if (!["local", "test", "production"].includes(mode))
+    throw Error("Ukendt miljø");
+  const prod = mode === "production";
+  const name = prod ? "kryds-quiz-prod" : "kryds-quiz-test";
+  if (
+    mode === "local"
+      ? url !== ""
+      : !url.startsWith("https://" + name + ".") ||
+        !/^https:\/\/[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev$/.test(url)
+  )
     throw Error("Ugyldig Worker-adresse");
+  const b = bank(prod);
+  console.log(mode, b.version);
   const write = (path, data) => writeFileSync(path, JSON.stringify(data));
   mkdirSync(".generated", { recursive: true });
   write(".generated/bank.json", b);

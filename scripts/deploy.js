@@ -25,11 +25,11 @@ assert.equal(
   c.pages,
   "https://" + owner.toLowerCase() + ".github.io/" + repo + "/",
 );
-const origin = new URL(c.pages).origin;
+const origin = mode === "test" ? c.worker : new URL(c.pages).origin;
 const name = JSON.parse(readFileSync("wrangler.jsonc")).env[mode].name;
 assert.ok(c.worker.startsWith("https://" + name + "."));
 const version = build(mode, c.worker);
-assert.equal(version, bank(true).version);
+assert.equal(version, bank(mode === "production").version);
 const health = async () => {
   const r = await fetch(c.worker + "/health", {
     headers: { origin },
@@ -58,6 +58,14 @@ if (c.firstDeploy === true) {
   assert.equal(old.active, false, "Afvent udløb af det eksisterende spil");
   assert.equal(old.mode, mode);
 }
+writeFileSync(
+  "dist/release.json",
+  JSON.stringify({
+    commit: env.GITHUB_SHA,
+    version: "1.0.3",
+    bank: version,
+  }),
+);
 execFileSync(
   "node_modules/.bin/wrangler",
   [
@@ -71,18 +79,26 @@ execFileSync(
   ],
   { stdio: "inherit" },
 );
-const result = await health();
-assert.equal(result.bank, version);
-assert.equal(result.mode, mode);
-assert.equal(result.version, "1.0.3");
-writeFileSync(
-  "dist/release.json",
-  JSON.stringify({
-    commit: env.GITHUB_SHA,
-    version: result.version,
-    bank: version,
-  }),
-);
+for (let attempt = 0; ; attempt++) {
+  try {
+    const result = await health();
+    assert.equal(result.bank, version);
+    assert.equal(result.mode, mode);
+    assert.equal(result.version, "1.0.3");
+
+    if (mode === "test") {
+      const release = await fetch(c.worker + "/release.json", {
+        signal: AbortSignal.timeout(10000),
+        redirect: "error",
+      });
+      assert.equal((await release.json()).commit, env.GITHUB_SHA);
+    }
+    break;
+  } catch (error) {
+    if (attempt >= 15) throw error;
+    await new Promise((resolve) => setTimeout(resolve, 4000));
+  }
+}
 await new Promise((resolve, reject) => {
   const socket = new WebSocket(c.worker.replace("https:", "wss:") + "/ws", {
     origin,

@@ -397,3 +397,30 @@ for (const undo of [true, false]) {
     },
   );
 }
+
+import { build } from "../scripts/build.js";
+import { readFileSync } from "node:fs";
+test("Testudgivelsen har 60 eksempelspørgsmål og separat Worker", () => {
+  const url = "https://kryds-quiz-test.example.workers.dev";
+  assert.throws(() => build("production", url), /Worker-adresse/);
+  assert.throws(
+    () => build("test", url.replace("-test.", "-prod.")),
+    /Worker-adresse/,
+  );
+  assert.throws(() => build("demo", url), /miljø/);
+  assert.equal(build("test", url), b.version);
+  const read = (path) => JSON.parse(readFileSync(path));
+  assert.deepEqual(read("dist/config.json"), { mode: "test", url });
+  assert.deepEqual(read(".generated/bank.json"), b);
+  assert.equal(
+    read("dist/manifest.json").categories.reduce(
+      (n, c) => n + c.let + c.middel + c.svaer,
+      0,
+    ),
+    60,
+  );
+  const { env } = read("wrangler.jsonc");
+  assert.equal(env.test.assets.directory, "./dist");
+  assert.equal(env.production.assets, undefined);
+  build();
+});
