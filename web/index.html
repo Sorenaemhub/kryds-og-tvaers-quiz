@@ -10,9 +10,15 @@
     ><small id="status" role="status">Forbinder…</small>
   </header>
   <div id="error" role="alert"></div>
-  <div id="clock" hidden>
-    <span>Tid tilbage</span>
-    <strong id="timer" role="timer" aria-live="off"></strong>
+  <div id="matchbar">
+    <div id="player-status" role="status" aria-atomic="true" hidden>
+      <strong id="own-team"></strong>
+      <span id="turn"></span>
+    </div>
+    <div id="clock" hidden>
+      <span>Tid tilbage</span>
+      <strong id="timer" role="timer" aria-live="off"></strong>
+    </div>
   </div>
   <div id="result" class="sr-only" role="status" aria-atomic="true"></div>
   <main id="app"></main>

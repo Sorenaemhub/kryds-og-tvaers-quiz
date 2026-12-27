@@ -62,7 +62,7 @@ async function setup(t, port) {
     await all((p) => visible(p, "Hold X har turen"));
   }
   await start();
-  return { h, x, o, s, all, start };
+  return { h, x, o, s, a, b, all, start };
 }
 async function reveal(p) {
   await click(p, "Vi har et svar");
@@ -505,3 +505,74 @@ for (const undo of [true, false]) {
     },
   );
 }
+
+test("T19 eget hold og tur ved rulning, pause og genopkobling", async (t) => {
+  const { h, x, o, s, a, b, all } = await setup(t, 8819);
+  const players = [
+    [x, "X"],
+    [o, "O"],
+    [a, "X"],
+    [b, "O"],
+  ];
+  async function checkStatus(team) {
+    for (const p of [h, s]) {
+      assert.equal(await p.getByText(/^Du er på hold/).count(), 0);
+    }
+    await Promise.all(
+      players.map(async ([p, own]) => {
+        await visible(p, "Du er på hold " + own);
+        await visible(p, "Hold " + team + " har turen");
+        await p.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+        await p.evaluate(
+          () =>
+            new Promise((resolve) => requestAnimationFrame(() => resolve())),
+        );
+        for (const id of ["#own-team", "#turn"]) {
+          assert.ok(
+            await p.locator(id).evaluate((e) => {
+              const r = e.getBoundingClientRect();
+              return (
+                r.width > 0 &&
+                r.height > 0 &&
+                r.left >= 0 &&
+                r.right <= innerWidth &&
+                r.top >= 0 &&
+                r.bottom <= innerHeight &&
+                e.contains(
+                  document.elementFromPoint(
+                    r.left + r.width / 2,
+                    r.top + r.height / 2,
+                  ),
+                )
+              );
+            }),
+            id + " på hold " + own,
+          );
+        }
+      }),
+    );
+  }
+  await checkStatus("X");
+  for (const [p] of players)
+    await p.setViewportSize({ width: 320, height: 640 });
+  await checkStatus("X");
+  await choose(x, 0);
+  await all((p) => p.locator(".prompt").waitFor());
+  await checkStatus("X");
+  await reveal(x);
+  await all((p) => p.getByText(/^Facit/).waitFor());
+  await checkStatus("X");
+  await click(x, "Forkert svar");
+  await checkStatus("O");
+  await choose(o, 1);
+  await all((p) => p.locator(".prompt").waitFor());
+  await click(h, "Pause");
+  await all((p) => visible(p, "Pause · Hold O"));
+  await checkStatus("O");
+  await a.reload();
+  await visible(a, "Pause · Hold O");
+  await checkStatus("O");
+  await click(h, "Genoptag");
+  await button(o, "Vi har et svar").waitFor();
+  await checkStatus("O");
+});

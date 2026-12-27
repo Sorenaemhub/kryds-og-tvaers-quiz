@@ -279,29 +279,42 @@ label {
   background: white;
   white-space: normal;
 }
-#clock:not([hidden]) {
+#matchbar {
   position: sticky;
   top: 0;
   z-index: 2;
+  background: var(--ink);
+  color: white;
+  border-radius: 12px;
+}
+#matchbar:has(> :not([hidden])) {
+  margin-bottom: 0.75rem;
+}
+#player-status:not([hidden]),
+#clock:not([hidden]) {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
   gap: 0.1em 0.8em;
   padding: 0.35rem 0.7rem;
-  margin-bottom: 0.75rem;
-  background: var(--ink);
-  color: white;
-  border-radius: 12px;
   font-weight: 700;
+}
+#player-status:not([hidden]) {
+  background: var(--green);
+  border-radius: 12px;
+  text-align: center;
+}
+#turn:empty {
+  display: none;
 }
 #timer {
   font-size: clamp(1.5rem, 3vw, 2rem);
   font-variant-numeric: tabular-nums;
   color: #ffd473;
 }
-html:has(#clock:not([hidden])) {
-  scroll-padding-top: 6rem;
+html:has(#matchbar > :not([hidden])) {
+  scroll-padding-top: 8rem;
 }
 .victory {
   padding: 0.6em;

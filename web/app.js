@@ -450,6 +450,15 @@ function render() {
     left = el("div"),
     right = el("div"),
     board = el("div", null, "board");
+  const player = g.players.find((p) => p.id === user);
+  const ownTeam = player ? "Du er på hold " + player.team : "";
+  const turn = "Hold " + g.active + " har turen";
+  $("#player-status").hidden = !player;
+  if ($("#own-team").textContent !== ownTeam)
+    $("#own-team").textContent = ownTeam;
+  const personalTurn = player && !setup && !done ? turn : "";
+  if ($("#turn").textContent !== personalTurn)
+    $("#turn").textContent = personalTurn;
   const title = setup
     ? "Gør klar til spil"
     : done
@@ -458,7 +467,9 @@ function render() {
         : "Afsluttet uden vinder"
       : paused
         ? "Pause · Hold " + g.active
-        : "Hold " + g.active + " har turen";
+        : player
+          ? "Spilleplade"
+          : turn;
   const headline = el("h1", title, done && g.winner ? "victory" : "");
   const result = $("#result");
   const message = done ? title : "";
@@ -473,8 +484,7 @@ function render() {
         ? "Fælles skærm"
         : host
           ? "Værtsrum"
-          : g.players.find((p) => p.id === user)?.name +
-            (leader ? " · aktiv leder" : ""),
+          : player?.name + (leader ? " · aktiv leder" : ""),
       "eyebrow",
     ),
     headline,
